@@ -28,6 +28,12 @@ def save(p, obj):
 
 def main():
     now = dt.datetime.now(KST)
+    # 인스타 '행동 차단' 등으로 잠시 멈출 때: data/pause.json {"until": ISO시각, "reason": ...}
+    if os.path.exists('data/pause.json'):
+        until = dt.datetime.fromisoformat(load('data/pause.json')['until'])
+        if now < until:
+            print(f'일시 중지 중 ({until.isoformat()} 까지) → 게시 안 함')
+            return
     db_path = 'data/posts.json'
     db = load(db_path) if os.path.exists(db_path) else []
     did = 0
