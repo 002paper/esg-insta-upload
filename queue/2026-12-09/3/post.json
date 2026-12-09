@@ -25,7 +25,7 @@
   "day": 1,
   "slot": 3,
   "band": "저녁",
-  "publish_at": "2026-12-09T21:30:00+09:00",
+  "publish_at": "2026-12-09T21:33:00+09:00",
   "kind": "carousel",
   "theme": "photo",
   "style": "number",
@@ -39,10 +39,9 @@
     "#교토",
     "#지속가능성"
   ],
-  "approved": false,
-  "status": "held",
+  "approved": true,
+  "status": "scheduled",
   "count": 8,
-  "hold_reason": "내용 품질 문제로 보류(사용자 지적 12-09 21:14)",
   "story": [
     {
       "label": "무슨 일?",
@@ -103,5 +102,6 @@
   "photos": {
     "cover": "kyoto_bus",
     "end": "kyoto_station"
-  }
+  },
+  "approved_note": "사용자 승인 12-09 21:32 (지금 게시)"
 }
