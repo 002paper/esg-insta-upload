@@ -68,7 +68,7 @@ def main():
         'publish_at': f'{a.date}T{time}:00+09:00', 'kind': c.get('kind', 'carousel'),
         'theme': s['theme'], 'style': s['style'], 'cta': s['cta'],
         'caption_type': cap_type, 'hashtag_type': tag_type, 'hashtags': tags,
-        'title': ' '.join(c['title']), 'approved': bool(a.approved), 'status': 'scheduled',
+        'title': c['title'], 'title_text': ' '.join(c['title']), 'approved': bool(a.approved), 'status': 'scheduled',
     })
     # 요약 방식에 맞는 points 선택 (content 에 points_list / points_qa / points_number 가 있으면 사용)
     if c.get(f"points_{s['style']}"):
