@@ -19,12 +19,12 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VW, VH, FPS = 1080, 1920, 30
 CARD_W, CARD_H, CARD_X, CARD_Y = 960, 1200, 60, 200   # 슬라이드 카드 위치 (위·아래 인스타 UI 피함)
-SUB_Y = 1500                                          # 자막 중심 높이
+SUB_Y = 1530                                          # 자막 중심 높이
 GAP = 0.3                                             # 장 사이 쉼(초)
 FADE = 0.35                                           # 장 전환(초)
 TAIL = 1.5                                            # 마지막 장 여운(초)
 VOICE = os.environ.get('REEL_VOICE', 'ko-KR-SunHiNeural')
-RATE = os.environ.get('REEL_RATE', '+8%')
+RATE = os.environ.get('REEL_RATE', '+15%')
 FD = '/usr/share/fonts/opentype/noto/'
 CTA_LINE = '우리 팀에도 이런 이야기가 필요하다면, 프로필의 이메일 버튼으로 ESG 강의를 요청해 주세요.'
 
@@ -90,8 +90,12 @@ def sub_image(text):
 def tts(text, path):
     import edge_tts
     async def run():
-        await edge_tts.Communicate(text, VOICE, rate=RATE).save(path)
+        await edge_tts.Communicate(text, VOICE, rate=RATE).save(path + '.raw.mp3')
     asyncio.run(run())
+    # 앞뒤 무음 잘라내기 (장 사이 쉼은 GAP 으로 따로 줌)
+    trim = 'silenceremove=start_periods=1:start_threshold=-45dB'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path + '.raw.mp3', '-af',
+                    f'{trim},areverse,{trim},areverse', path], check=True)
 
 
 def duration(path):
