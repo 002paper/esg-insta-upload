@@ -1,0 +1,105 @@
+{
+  "topic": "HSBC 출장 항공편 내부 탄소가격",
+  "source_url": "https://esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases",
+  "tag": "ESG × MICE",
+  "title": [
+    "회사 출장 비행기표에",
+    "[[탄소값]]이 붙는다?"
+  ],
+  "subtitle": "HSBC가 출장 항공편에 내부 탄소가격을 매기는 이유",
+  "source": "출처 · ESG Today (2026.12.8)",
+  "photos": {
+    "cover": "plane_wing",
+    "end": "plane_sunset"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "plane_wing",
+      "q": "무슨 일이 생기나요?",
+      "head": "HSBC가 출장 항공편에 [[탄소값]]을 매겨요",
+      "body": [
+        "2027년 1월부터 2년 동안 시행해요.",
+        "영국항공, 캐세이퍼시픽, 셸과 함께해요."
+      ],
+      "num": "2027"
+    },
+    {
+      "label": "어떻게?",
+      "photo": "plane_sunset",
+      "q": "탄소값은 어떻게 정하나요?",
+      "head": "비행으로 나온 [[탄소량]]만큼 내요",
+      "body": [
+        "출장 예약 때 예상 배출량을 계산해요.",
+        "톤당 정해진 금액을 곱해 부서가 부담해요."
+      ],
+      "num": "tCO2e"
+    },
+    {
+      "label": "그 돈은?",
+      "photo": "plane_wing",
+      "q": "모은 돈은 어디에 쓰나요?",
+      "head": "친환경 항공유 [[SAF]]를 사요",
+      "body": [
+        "SAF는 폐식용유 등으로 만든 연료예요.",
+        "출장 배출량의 약 20%만큼 SAF를 사요."
+      ],
+      "num": "20%"
+    },
+    {
+      "label": "왜?",
+      "photo": "plane_sunset",
+      "q": "왜 이렇게까지 하나요?",
+      "head": "출장도 [[탄소중립]] 목표에 들어가요",
+      "body": [
+        "HSBC는 2050년 넷제로가 목표예요.",
+        "출장은 은행 배출량에서 큰 부분이에요."
+      ],
+      "num": "2050"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "plane_wing",
+      "q": "국내 MICE에는 어떤 의미일까요?",
+      "head": "출장·행사도 [[탄소 비용]]을 따져요",
+      "body": [
+        "기업이 저탄소 이동과 행사를 고르게 돼요.",
+        "여행사와 행사장은 탄소 정보를 준비해야 해요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "출장 한 번에도",
+      "[[탄소 가격표]]가 붙는 시대"
+    ],
+    "items": [
+      "HSBC, 2027년부터 출장 항공편에 탄소값",
+      "모은 돈으로 친환경 항공유 SAF 구매",
+      "출장 배출량의 약 20% 상쇄 목표"
+    ]
+  },
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-09-7",
+  "date": "2026-12-09",
+  "day": 1,
+  "slot": 7,
+  "band": "저녁",
+  "publish_at": "2026-12-09T22:45:00+09:00",
+  "kind": "carousel",
+  "cta": "A",
+  "caption_type": "short",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#ESG",
+    "#출장",
+    "#탄소중립",
+    "#여행",
+    "#지속가능성"
+  ],
+  "title_text": "회사 출장 비행기표에 [[탄소값]]이 붙는다?",
+  "approved": true,
+  "status": "scheduled",
+  "count": 8
+}

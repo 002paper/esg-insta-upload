@@ -46,31 +46,49 @@ def overlay(im, strength=1.0, blur=0):
 
 
 def tokens(text):
-    """'[[강조]] 일반' → [(단어, 강조여부)]"""
-    out, hl = [], False
-    for part in text.replace('[[', '\x00[[').replace(']]', ']]\x00').split('\x00'):
-        if part.startswith('[[') and part.endswith(']]'):
-            out += [(w, True) for w in part[2:-2].split(' ') if w]
+    """'[[강조]]는 일반' → 단어 목록. 단어 = [(조각, 강조여부), ...] (조사가 강조어에 붙어 있으면 띄우지 않음)"""
+    words, cur, hl, i = [], [], False, 0
+    buf = ''
+    def flush_seg():
+        nonlocal buf
+        if buf:
+            cur.append((buf, hl)); buf = ''
+    while i < len(text):
+        if text.startswith('[[', i):
+            flush_seg(); hl = True; i += 2; continue
+        if text.startswith(']]', i):
+            flush_seg(); hl = False; i += 2; continue
+        ch = text[i]
+        if ch == ' ':
+            flush_seg()
+            if cur:
+                words.append(cur); cur = []
         else:
-            out += [(w, False) for w in part.split(' ') if w]
-    return out
+            buf += ch
+        i += 1
+    flush_seg()
+    if cur:
+        words.append(cur)
+    return words
 
 
 def rich(d, x, y, text, font, maxw, color=WHITE, hcolor=LIME, gap=1.28):
     lines, cur, curw = [], [], 0
     sp = d.textlength(' ', font=font)
-    for w, h in tokens(text):
-        ww = d.textlength(w, font=font)
+    for w in tokens(text):
+        ww = sum(d.textlength(t, font=font) for t, _ in w)
         if cur and curw + sp + ww > maxw:
             lines.append(cur); cur, curw = [], 0
-        cur.append((w, h)); curw += (sp if curw else 0) + ww
+        cur.append(w); curw += (sp if curw else 0) + ww
     if cur:
         lines.append(cur)
     for ln in lines:
         xx = x
-        for w, h in ln:
-            d.text((xx, y), w, font=font, fill=hcolor if h else color)
-            xx += d.textlength(w, font=font) + sp
+        for w in ln:
+            for t, h in w:
+                d.text((xx, y), t, font=font, fill=hcolor if h else color)
+                xx += d.textlength(t, font=font)
+            xx += sp
         y += int(font.size * gap)
     return y
 
