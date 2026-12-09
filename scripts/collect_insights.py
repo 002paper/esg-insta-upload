@@ -51,6 +51,8 @@ def main():
     posts = load('data/posts.json', [])
     ins = load('data/insights.json', {})
     for p in posts:
+        if p.get("status") == "deleted":
+            continue
         mid = p.get('media_id')
         if not mid:
             continue

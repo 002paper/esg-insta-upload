@@ -45,6 +45,8 @@ def main():
     ins = load('data/insights.json', {})
     rows = []
     for p in posts:
+        if p.get("status") == "deleted":
+            continue
         m = ins.get(p.get('media_id'), {})
         if not m or (m.get('age_hours') or 0) < 48:
             continue
@@ -87,6 +89,8 @@ def export_csv():
     with open('data/posts.csv', 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(cols)
         for p in posts:
+            if p.get("status") == "deleted":
+                continue
             m = ins.get(p.get('media_id'), {})
             w.writerow([p.get('date'), p.get('id'), p.get('media_id'), (p.get('publish_at') or '')[11:16], p.get('band'),
                         '릴스' if p.get('kind') == 'reel' else '캐러셀', DESIGN.get(p.get('theme'), ''),
