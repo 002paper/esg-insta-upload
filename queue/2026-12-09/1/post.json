@@ -41,7 +41,7 @@
     "#기후위기"
   ],
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "points": [
     {
       "head": "무엇에 쓰나요",
@@ -68,5 +68,8 @@
       ]
     }
   ],
-  "count": 8
+  "count": 8,
+  "media_id": "18417472963090370",
+  "permalink": "https://www.instagram.com/p/DguPuk9jTlO/",
+  "published_at": "2026-12-09T09:21:57+0000"
 }
