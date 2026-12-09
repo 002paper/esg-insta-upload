@@ -16,7 +16,10 @@
   "duration": 45.2,
   "voice": "ko-KR-SunHiNeural",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "publish_at": "2026-12-09T22:30:00+09:00",
-  "approved_note": "사용자 승인 12-09 22:24 (9개 오늘 밤 게시)"
+  "approved_note": "사용자 승인 12-09 22:24 (9개 오늘 밤 게시)",
+  "media_id": "17927645124219871",
+  "permalink": "https://www.instagram.com/reel/DgutQd3hsoX/",
+  "published_at": "2026-12-09T13:40:34+0000"
 }
