@@ -1,12 +1,12 @@
 name: 무료 사진 가져오기 (Unsplash)
 
 # 캐러셀 배경용 무료 사진(Unsplash 라이선스)을 assets/photos/ 에 저장한다.
-# 입력 예: "kyoto_bus=PBv4sFLH2CQ kyoto_crowd=lTMOfXxfJnM"  (이름=Unsplash 사진 ID)
+# 입력 예: "kyoto_bus=photo-1734878249636-eb784545c883@PBv4sFLH2CQ"  (이름=CDN 사진 키@사진 페이지 ID)
 on:
   workflow_dispatch:
     inputs:
       photos:
-        description: "이름=사진ID 목록 (공백 구분)"
+        description: "이름=photo-키@페이지ID 목록 (공백 구분)"
         required: true
 
 permissions:
@@ -27,10 +27,10 @@ jobs:
         run: |
           mkdir -p assets/photos
           for pair in $PHOTOS; do
-            name="${pair%%=*}"; id="${pair#*=}"
-            if ! [[ "$name" =~ ^[a-z0-9_]+$ && "$id" =~ ^[A-Za-z0-9_-]+$ ]]; then echo "건너뜀: $pair"; continue; fi
-            curl -sSL --max-filesize 15000000 -o "assets/photos/$name.jpg" "https://unsplash.com/photos/$id/download?force=true&w=1600"
-            file "assets/photos/$name.jpg"
+            name="${pair%%=*}"; rest="${pair#*=}"; key="${rest%%@*}"; id="${rest#*@}"
+            if ! [[ "$name" =~ ^[a-z0-9_]+$ && "$key" =~ ^photo-[0-9a-f-]+$ && "$id" =~ ^[A-Za-z0-9_-]+$ ]]; then echo "건너뜀: $pair"; continue; fi
+            curl -sSL --max-filesize 15000000 -o "assets/photos/$name.jpg" "https://images.unsplash.com/$key?w=1600&q=85&fm=jpg"
+            if ! file "assets/photos/$name.jpg" | grep -q JPEG; then echo "이미지 아님: $name"; rm -f "assets/photos/$name.jpg"; continue; fi
             echo "$name.jpg https://unsplash.com/photos/$id (Unsplash License)" >> assets/photos/CREDITS.txt
           done
       - name: 기록
