@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESG 인스타 성과 대시보드</title></head>
+<body style="font-family:'Malgun Gothic',sans-serif;background:#f3f5fa;color:#1f2a3c;padding:40px">
+<p id="msg">대시보드를 불러오는 중입니다…</p>
+<script>
+(async function(){
+  var URL='https://raw.githubusercontent.com/002paper/esg-insta-upload/main/dashboard/index.html';
+  var html=null;
+  try{var r=await fetch(URL+'?t='+Date.now(),{cache:'no-store'}); if(r.ok){html=await r.text(); if(html.indexOf('dash-root')<0&&html.indexOf('eg-shell')<0) html=null;}}catch(e){}
+  if(html){try{localStorage.setItem('egDashCache',html);}catch(e){}}
+  else{try{html=localStorage.getItem('egDashCache');}catch(e){}}
+  if(!html){document.getElementById('msg').textContent='인터넷 연결을 확인한 뒤 창을 다시 열어 주세요.';return;}
+  document.open();document.write(html);document.close();
+})();
+</script></body></html>
