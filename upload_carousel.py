@@ -11,7 +11,7 @@ import argparse, json, os, sys, time, urllib.parse, urllib.request
 
 API = "https://graph.instagram.com/v24.0"  # 토큰 종류에 따라 main()에서 바뀜
 
-def call(method, path, token, **params):
+def call(method, path, token, _soft=False, **params):
     params["access_token"] = token
     data = urllib.parse.urlencode(params).encode()
     url = f"{API}/{path}"
@@ -24,6 +24,11 @@ def call(method, path, token, **params):
             return json.load(r)
     except urllib.error.HTTPError as e:
         body = e.read().decode(errors="replace")
+        if _soft:
+            try:
+                return json.loads(body)
+            except Exception:
+                return {"error": {"message": body}}
         sys.exit(f"API 오류 ({e.code}) {path}: {body}")
 
 def wait_ready(cid, token, label):
@@ -54,15 +59,29 @@ def main():
     urls = [f"{a.base_url}slide_{i:02d}.jpg" for i in range(1, a.count + 1)]
 
     global API
-    # IG로 시작하는 토큰 = 인스타 로그인 토큰, 그 외(EAA...) = 페이스북/시스템 사용자 토큰
-    if not token.startswith("IG"):
-        API = "https://graph.facebook.com/v24.0"
-    uid = a.ig_user_id or os.environ.get("IG_USER_ID")
-    if uid:
-        me = call("GET", uid, token, fields="username")
+    uid_hint = a.ig_user_id or os.environ.get("IG_USER_ID")
+    print(f"토큰 앞 2글자: {token[:2]} / 길이 {len(token)}")
+    me, uid = None, None
+    # 1) 인스타 로그인 토큰이면 graph.instagram.com/me 가 통함
+    API = "https://graph.instagram.com/v24.0"
+    r = call("GET", "me", token, _soft=True, fields="user_id,username")
+    if r and "error" not in r:
+        me, uid = r, r.get("user_id") or r.get("id")
     else:
-        me = call("GET", "me", token, fields="user_id,username")
-        uid = me.get("user_id") or me.get("id")
+        print("  graph.instagram.com/me 실패:", (r or {}).get("error", {}).get("message"))
+        # 2) 페이스북/시스템 사용자 토큰이면 graph.facebook.com + 인스타 계정 ID
+        API = "https://graph.facebook.com/v24.0"
+        r2 = call("GET", "me", token, _soft=True, fields="id,name")
+        print("  graph.facebook.com/me:", r2)
+        if uid_hint:
+            r3 = call("GET", uid_hint, token, _soft=True, fields="username")
+            print(f"  graph.facebook.com/{uid_hint}:", r3)
+            if r3 and "error" not in r3:
+                me, uid = r3, uid_hint
+        if not uid:
+            r4 = call("GET", "me/accounts", token, _soft=True, fields="name,instagram_business_account{id,username}")
+            print("  me/accounts:", r4)
+            sys.exit("인스타 계정을 찾지 못했어요. 위 로그를 확인하세요.")
     print(f"계정: @{me.get('username')} id={uid} (API {API})")
     lim = call("GET", f"{uid}/content_publishing_limit", token, fields="quota_usage,config")
     print("게시 한도:", json.dumps(lim.get("data", lim), ensure_ascii=False))
