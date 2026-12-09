@@ -25,5 +25,32 @@
       "#기후위기"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-09-2",
+    "date": "2026-12-09",
+    "day": 1,
+    "slot": 2,
+    "band": "저녁",
+    "publish_at": "2026-12-09T20:00:00+09:00",
+    "published_at": "2026-12-09T11:05:01+0000",
+    "media_id": "18163729624511996",
+    "permalink": "https://www.instagram.com/p/DgubhQeDmIT/",
+    "kind": "carousel",
+    "title": "작은 군의 관광재단, ESG 대상 받은 비결",
+    "topic": "강진군문화관광재단 전남광주 ESG 대상",
+    "theme": "navy",
+    "style": "qa",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#지속가능관광",
+      "#생태관광",
+      "#지역관광",
+      "#ESG경영",
+      "#ESG강의"
+    ],
+    "count": 7
   }
 ]

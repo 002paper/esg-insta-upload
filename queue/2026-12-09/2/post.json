@@ -41,7 +41,7 @@
     "#ESG강의"
   ],
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "points": [
     {
       "q": "어떤 상을 받았나요?",
@@ -65,5 +65,8 @@
       ]
     }
   ],
-  "count": 7
+  "count": 7,
+  "media_id": "18163729624511996",
+  "permalink": "https://www.instagram.com/p/DgubhQeDmIT/",
+  "published_at": "2026-12-09T11:05:01+0000"
 }
