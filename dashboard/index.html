@@ -127,7 +127,10 @@ body{background:#eef4f3 !important}
 .eg-seg button.on,.eg-btn.eg-go{background:#013a40 !important;color:#fff !important}
 .eg-refresh{background:#ff684a !important;color:#fff !important}
 .eg-pick{border:1px solid #dae9e6 !important;border-left:4px solid #23c983 !important}
-/* geometric motion */
+/* geometric motion (canvas) */
+.eg-bgnet{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none}
+.eg-hdnet{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.1),#000 55%);mask-image:linear-gradient(90deg,rgba(0,0,0,.1),#000 55%)}
+.eg-card{background:rgba(255,255,255,.84) !important}
 .eg-geo{position:absolute;right:0;top:0;height:100%;width:46%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%);z-index:0;pointer-events:none;opacity:.9}
 .eg-geo .ring{transform-box:fill-box;transform-origin:center;animation:egspin 60s linear infinite}
 .eg-geo .ring.r2{animation-duration:90s;animation-direction:reverse}
@@ -143,7 +146,7 @@ body{background:#eef4f3 !important}
 .eg-amb i.o{border-color:#ff684a;opacity:.14}
 @keyframes egfloat{from{transform:translate(0,0) rotate(0)}to{transform:translate(var(--x),var(--y)) rotate(var(--r))}}
 @media (prefers-reduced-motion:reduce){.eg-geo *,.eg-amb i{animation:none !important}}
-</style></head><body><div class="eg-amb" aria-hidden="true"><i class=" c" style="left:4%;top:62%;width:220px;height:220px;--x:40px;--y:-60px;--r:0deg;animation-duration:46s"></i><i class="c o" style="left:86%;top:12%;width:160px;height:160px;--x:-50px;--y:40px;--r:0deg;animation-duration:38s"></i><i class=" h" style="left:72%;top:70%;width:200px;height:200px;--x:-40px;--y:-50px;--r:60deg;animation-duration:52s"></i><i class=" c" style="left:30%;top:82%;width:90px;height:90px;--x:60px;--y:-40px;--r:0deg;animation-duration:30s"></i><i class=" h" style="left:12%;top:20%;width:120px;height:120px;--x:40px;--y:50px;--r:-90deg;animation-duration:44s"></i><i class="c o" style="left:55%;top:40%;width:60px;height:60px;--x:-30px;--y:30px;--r:0deg;animation-duration:26s"></i></div>
+</style></head><body>
 
 
 <div class="eg">
@@ -156,7 +159,7 @@ body{background:#eef4f3 !important}
   </aside>
 
   <div class="eg-main">
-    <header class="eg-head" id="top"><svg class="eg-geo" viewBox="0 0 800 260" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g class="ring"><circle cx="640" cy="130" r="118" fill="none" stroke="#23c983" stroke-opacity=".35" stroke-dasharray="2 10"/></g><g class="ring r2"><circle cx="640" cy="130" r="84" fill="none" stroke="#fff" stroke-opacity=".18" stroke-dasharray="40 14"/></g><g class="net"><g stroke="#bff3dc" stroke-opacity=".28" stroke-width="1"><line x1="391" y1="58" x2="464" y2="186"/><line x1="391" y1="58" x2="434" y2="169"/><line x1="391" y1="58" x2="279" y2="29"/><line x1="391" y1="58" x2="488" y2="37"/><line x1="391" y1="58" x2="306" y2="43"/><line x1="391" y1="58" x2="288" y2="181"/><line x1="464" y1="186" x2="434" y2="169"/><line x1="464" y1="186" x2="488" y2="37"/><line x1="109" y1="38" x2="119" y2="149"/><line x1="109" y1="38" x2="148" y2="131"/><line x1="109" y1="38" x2="123" y2="167"/><line x1="608" y1="44" x2="488" y2="37"/><line x1="608" y1="44" x2="624" y2="128"/><line x1="608" y1="44" x2="639" y2="51"/><line x1="608" y1="44" x2="702" y2="169"/><line x1="434" y1="169" x2="488" y2="37"/><line x1="434" y1="169" x2="288" y2="181"/><line x1="119" y1="149" x2="148" y2="131"/><line x1="119" y1="149" x2="120" y2="231"/><line x1="119" y1="149" x2="123" y2="167"/><line x1="279" y1="29" x2="148" y2="131"/><line x1="279" y1="29" x2="306" y2="43"/><line x1="279" y1="29" x2="288" y2="181"/><line x1="148" y1="131" x2="120" y2="231"/><line x1="148" y1="131" x2="288" y2="181"/><line x1="148" y1="131" x2="123" y2="167"/><line x1="488" y1="37" x2="624" y2="128"/><line x1="488" y1="37" x2="639" y2="51"/><line x1="306" y1="43" x2="288" y2="181"/><line x1="624" y1="128" x2="639" y2="51"/><line x1="624" y1="128" x2="702" y2="169"/><line x1="120" y1="231" x2="123" y2="167"/><line x1="639" y1="51" x2="702" y2="169"/><line x1="288" y1="181" x2="123" y2="167"/></g><circle class="nd" cx="391" cy="58" r="4" fill="#ff684a"/><circle class="nd" cx="464" cy="186" r="2.5" fill="#23c983"/><circle class="nd" cx="109" cy="38" r="2.5" fill="#23c983"/><circle class="nd" cx="608" cy="44" r="4" fill="#23c983"/><circle class="nd" cx="434" cy="169" r="2.5" fill="#23c983"/><circle class="nd" cx="119" cy="149" r="2.5" fill="#ff684a"/><circle class="nd" cx="279" cy="29" r="4" fill="#23c983"/><circle class="nd" cx="148" cy="131" r="2.5" fill="#23c983"/><circle class="nd" cx="488" cy="37" r="2.5" fill="#23c983"/><circle class="nd" cx="306" cy="43" r="4" fill="#23c983"/><circle class="nd" cx="624" cy="128" r="2.5" fill="#ff684a"/><circle class="nd" cx="120" cy="231" r="2.5" fill="#23c983"/><circle class="nd" cx="639" cy="51" r="4" fill="#23c983"/><circle class="nd" cx="288" cy="181" r="2.5" fill="#23c983"/><circle class="nd" cx="702" cy="169" r="2.5" fill="#23c983"/><circle class="nd" cx="123" cy="167" r="4" fill="#ff684a"/></g></svg>
+    <header class="eg-head" id="top">
       <h1>esgtour.official 성과 대시보드</h1>
       <p><span class="eg-badge" id="srcBadge">불러오는 중</span><span class="eg-sub">15일 게시 시간·디자인·게시글·해시태그 테스트 (2026-12-09 ~ 12-23)</span></p>
       <p class="eg-lede" data-read lang="ko">선택한 기간 기준, 반응이 가장 좋은 시간대는 <b data-draw="bestSlot" data-source="best" data-field="best_slot" data-row="0" class="dash-skeleton">—</b>, 디자인은 <b data-draw="bestDesign" data-source="best" data-field="best_design" data-row="0" class="dash-skeleton">—</b>이고, 이메일 문의 클릭은 누적 <b data-draw="kEmail2" data-source="kpis" data-field="email_taps" data-row="0" class="dash-skeleton">—</b>회입니다.</p>
@@ -800,7 +803,7 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209134748';
+const BUILD='20261209135139';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
@@ -808,4 +811,34 @@ setInterval(()=>{useGit();loadPick();loadPosted();},60*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){checkVersion();useGit();loadPick();loadPosted();}});
 }
 
+</script><script>
+(function(){
+function net(cv,opt){
+  const ctx=cv.getContext('2d'); let W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1),pts=[],hex=[];
+  function size(){const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(W*H/opt.density); pts=[];for(let i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*opt.speed,vy:(Math.random()-.5)*opt.speed,r:Math.random()<.15?3.2:1.8,c:Math.random()<.12?opt.c2:opt.c1,ph:Math.random()*6});
+    hex=[];for(let i=0;i<opt.hex;i++)hex.push({x:Math.random()*W,y:Math.random()*H,s:60+Math.random()*140,a:Math.random()*6,va:(Math.random()-.5)*.0015,vx:(Math.random()-.5)*.08,vy:(Math.random()-.5)*.08,k:i%3});}
+  size(); addEventListener('resize',size);
+  let last=0;
+  function frame(t){requestAnimationFrame(frame); if(document.hidden||t-last<33)return; last=t;
+    ctx.clearRect(0,0,W,H);
+    for(const h of hex){h.a+=h.va*33;h.x+=h.vx;h.y+=h.vy;if(h.x<-200)h.x=W+200;if(h.x>W+200)h.x=-200;if(h.y<-200)h.y=H+200;if(h.y>H+200)h.y=-200;
+      ctx.beginPath(); if(h.k===2){ctx.arc(h.x,h.y,h.s*.8,0,7);} else for(let i=0;i<7;i++){const a=h.a+i*Math.PI/3;ctx[i?'lineTo':'moveTo'](h.x+h.s*Math.cos(a),h.y+h.s*Math.sin(a));}
+      ctx.strokeStyle=h.k===1?opt.c2a:opt.c1a; ctx.lineWidth=1.4; if(h.k===2)ctx.setLineDash([3,9]); ctx.stroke(); ctx.setLineDash([]);}
+    const L=opt.link;
+    for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+    ctx.lineWidth=1;
+    for(let i=0;i<pts.length;i++){const a=pts[i];for(let j=i+1;j<pts.length;j++){const b=pts[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;if(d<L*L){ctx.strokeStyle='rgba('+opt.line+','+(opt.lo*(1-Math.sqrt(d)/L)).toFixed(3)+')';ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}
+    for(const p of pts){p.ph+=.05;ctx.globalAlpha=opt.po*(.55+.45*Math.sin(p.ph));ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill();}
+    ctx.globalAlpha=1;}
+  requestAnimationFrame(frame);
+}
+function go(){
+  const bg=document.createElement('canvas');bg.className='eg-bgnet';bg.setAttribute('aria-hidden','true');document.body.prepend(bg);
+  net(bg,{density:16000,speed:.35,link:150,line:'1,58,64',lo:.35,po:.9,c1:'#23c983',c2:'#ff684a',c1a:'rgba(1,58,64,.16)',c2a:'rgba(255,104,74,.20)',hex:9});
+  const hd=document.querySelector('.eg-main>header'); if(hd){const c=document.createElement('canvas');c.className='eg-hdnet';c.setAttribute('aria-hidden','true');hd.prepend(c);
+  net(c,{density:5000,speed:.45,link:120,line:'191,243,220',lo:.45,po:1,c1:'#5fe0a8',c2:'#ff8a6e',c1a:'rgba(191,243,220,.16)',c2a:'rgba(255,138,110,.18)',hex:4});}
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
 </script></body></html>
