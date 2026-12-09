@@ -9,7 +9,7 @@
 """
 import argparse, json, os, sys, time, urllib.parse, urllib.request
 
-API = "https://graph.instagram.com/v24.0"
+API = "https://graph.instagram.com/v24.0"  # 토큰 종류에 따라 main()에서 바뀜
 
 def call(method, path, token, **params):
     params["access_token"] = token
@@ -40,6 +40,7 @@ def wait_ready(cid, token, label):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base-url", required=True, help="slide_01.jpg 등이 올라가 있는 공개 주소 (끝에 /)")
+    ap.add_argument("--ig-user-id", help="인스타 계정 ID (시스템 사용자 토큰일 때 필요)")
     ap.add_argument("--count", type=int, default=8)
     ap.add_argument("--caption", default="caption_post.txt")
     ap.add_argument("--publish", action="store_true", help="실제 게시 (확인 질문 있음)")
@@ -52,9 +53,17 @@ def main():
     caption = open(a.caption, encoding="utf-8").read().strip()
     urls = [f"{a.base_url}slide_{i:02d}.jpg" for i in range(1, a.count + 1)]
 
-    me = call("GET", "me", token, fields="user_id,username,account_type")
-    uid = me.get("user_id") or me.get("id")
-    print(f"계정: @{me.get('username')} ({me.get('account_type')}) id={uid}")
+    global API
+    # IG로 시작하는 토큰 = 인스타 로그인 토큰, 그 외(EAA...) = 페이스북/시스템 사용자 토큰
+    if not token.startswith("IG"):
+        API = "https://graph.facebook.com/v24.0"
+    uid = a.ig_user_id or os.environ.get("IG_USER_ID")
+    if uid:
+        me = call("GET", uid, token, fields="username")
+    else:
+        me = call("GET", "me", token, fields="user_id,username")
+        uid = me.get("user_id") or me.get("id")
+    print(f"계정: @{me.get('username')} id={uid} (API {API})")
     lim = call("GET", f"{uid}/content_publishing_limit", token, fields="quota_usage,config")
     print("게시 한도:", json.dumps(lim.get("data", lim), ensure_ascii=False))
 
