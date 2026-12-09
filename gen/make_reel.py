@@ -2,15 +2,16 @@
 """캐러셀 → 릴스(숏폼) 영상 만들기
 
 사용:
-  python3 gen/make_reel.py <캐러셀 폴더> <출력 폴더> [--no-tts]
+  python3 gen/make_reel.py <캐러셀 폴더> <출력 폴더> [--no-tts] [--subs]
 
 캐러셀 폴더: slide_01.jpg ... + post.json (+ 있으면 reel.json)
-출력 폴더:  reel.mp4 (1080x1920, 30fps, 나레이션+자막), cover.jpg, narration.txt, post.json(kind=reel, 승인 전)
+출력 폴더:  reel.mp4 (1080x1920, 30fps, 나레이션), cover.jpg, narration.txt, post.json(kind=reel, 승인 전)
 
 나레이션 대본
   - <캐러셀 폴더>/reel.json 의 "narration": ["1장 대사", "2장 대사", ...] 를 우선 사용
   - 없으면 post.json(제목·story·takeaway)에서 자동으로 만든다. 마지막 장은 강의 문의 안내.
 음성: Microsoft Edge 신경망 TTS(edge-tts), 기본 ko-KR-SunHiNeural.
+자막: 기본은 넣지 않음(사용자 기준 12-09: 나레이션만, 자막 불필요). --subs 를 주면 화면 아래에 자막을 넣는다.
 --no-tts: 음성 없이 길이만 추정해 화면 확인용 영상을 만든다.
 """
 import asyncio, glob, json, os, re, shutil, subprocess, sys, tempfile
@@ -133,6 +134,10 @@ def ease(t):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     no_tts = '--no-tts' in sys.argv
+    with_subs = '--subs' in sys.argv
+    global CARD_Y
+    if not with_subs:  # 자막 자리가 필요 없으면 카드를 화면 가운데로
+        CARD_Y = (VH - CARD_H) // 2
     src, out = args[0], args[1]
     os.makedirs(out, exist_ok=True)
     slides = sorted(glob.glob(os.path.join(src, 'slide_*.jpg')))
@@ -179,7 +184,7 @@ def main():
 
     # 3) 자막 일정: 대사 안에서 글자 수 비율로 나눔
     subs = []  # (시작, 끝, 이미지)
-    for i, text in enumerate(lines):
+    for i, text in enumerate(lines if with_subs else []):
         cs = chunks(text)
         if not cs:
             continue
