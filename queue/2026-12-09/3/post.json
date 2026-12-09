@@ -1,0 +1,73 @@
+{
+  "topic": "교토 관광객 버스 이중요금제",
+  "source_url": "https://soranews24.com/2026/12/09/kyoto-officially-approves-dual-pricing-on-buses-tourists-to-pay-more-to-combat-overtourism",
+  "tag": "OVERTOURISM",
+  "title": "관광객은 360엔, 주민은 200엔",
+  "subtitle": "교토가 시내버스 이중요금제를 확정했어요. 오버투어리즘 대응의 새 방식",
+  "source": "출처 · SoraNews24 (2026.12.9), 교토시의회 12.8 의결",
+  "summary": [
+    "교토시의회가 12월 8일 시내버스 이중요금제를 의결했어요.",
+    "교토시 밖에서 온 사람은 230엔 → 360엔으로 올라요.",
+    "교토 주민은 등록된 결제수단으로 200엔에 타요.",
+    "시행은 2027 회계연도(2027.4~2028.3) 중으로 예상돼요."
+  ],
+  "takeaway": {
+    "title": [
+      "우리 관광지라면",
+      "무엇을 배울까"
+    ],
+    "items": [
+      "관광객 부담금은 주민 혜택과 함께 설계하기",
+      "내국인·외국인 구분보다 '주민 vs 방문객' 기준",
+      "걷은 돈의 쓰임을 투명하게 공개하기"
+    ]
+  },
+  "id": "2026-12-09-3",
+  "date": "2026-12-09",
+  "day": 1,
+  "slot": 3,
+  "band": "저녁",
+  "publish_at": "2026-12-09T21:30:00+09:00",
+  "kind": "carousel",
+  "theme": "terra",
+  "style": "number",
+  "cta": "B",
+  "caption_type": "short",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#ESG",
+    "#여행",
+    "#일본여행",
+    "#교토",
+    "#지속가능성"
+  ],
+  "approved": true,
+  "status": "scheduled",
+  "points": [
+    {
+      "num": "360엔",
+      "label": "VISITOR",
+      "head": "비주민 버스요금",
+      "body": [
+        "기존 230엔에서 130엔(약 56%) 올라요."
+      ]
+    },
+    {
+      "num": "200엔",
+      "label": "RESIDENT",
+      "head": "주민 버스요금",
+      "body": [
+        "기존보다 30엔 낮아져요. 관광 불편에 대한 보상이에요."
+      ]
+    },
+    {
+      "num": "2027",
+      "label": "START",
+      "head": "시행 예상 시기",
+      "body": [
+        "2027 회계연도(2027.4~2028.3) 중 시행이 예상돼요."
+      ]
+    }
+  ],
+  "count": 7
+}
