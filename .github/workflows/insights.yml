@@ -1,0 +1,35 @@
+name: 반응 수집·분석
+
+# 한국시간 06:50, 14:50, 23:50 에 게시물 반응을 모으고 분석한다.
+on:
+  schedule:
+    - cron: "50 21,5,14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 수집
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841475342656451"
+        run: python3 scripts/collect_insights.py
+      - name: 분석
+        run: python3 scripts/analyze.py
+      - name: 기록
+        run: |
+          git config user.name "esg-bot"
+          git config user.email "esg-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "반응 데이터 갱신"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

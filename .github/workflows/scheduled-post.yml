@@ -1,0 +1,41 @@
+name: 예약 게시 (대기열)
+
+# 10분마다 queue/ 에서 게시 시각이 지난 '승인된' 게시물만 올린다.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "게시하지 않고 확인만"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 대기열 확인·게시
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841475342656451"  # esgtour.official
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
+          python3 scripts/publish_queue.py $ARGS
+      - name: 결과 기록
+        run: |
+          git config user.name "esg-bot"
+          git config user.email "esg-bot@users.noreply.github.com"
+          git add queue data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "게시 결과 기록"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
