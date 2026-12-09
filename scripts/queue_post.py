@@ -33,7 +33,13 @@ def plan_slot(date, slot):
                 return d['day'], next(s for s in d['slots'] if s['slot'] == slot)
         if 'default_slots' in plan:  # final.json: 매일 같은 확정 규칙
             return None, next(s for s in plan['default_slots'] if s['slot'] == slot)
-    sys.exit(f'{date} 계획이 없습니다.')
+    # 계획표 밖 날짜: 같은 규칙으로 디자인·캡션·해시태그 테스트를 이어감
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import make_plan
+    import datetime as dt
+    idx = (dt.date.fromisoformat(date) - dt.date(2026, 12, 9)).days
+    d = make_plan.build('2026-12-09', idx + 1)['days'][idx]
+    return None, next(s for s in d['slots'] if s['slot'] == slot)
 
 
 def main():
