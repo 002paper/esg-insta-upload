@@ -352,7 +352,12 @@ class Deck:
 def main(path):
     post = json.load(open(path, encoding='utf-8'))
     out = os.path.dirname(os.path.abspath(path))
-    slides = Deck(post).build()
+    if post.get('theme') == 'photo':
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from photo_deck import PhotoDeck
+        slides = PhotoDeck(post, F, wrap, HANDLE, BRAND).build(CTA[post.get('cta', 'A')])
+    else:
+        slides = Deck(post).build()
     for f in os.listdir(out):
         if f.startswith('slide_') and f.endswith('.jpg'):
             os.remove(os.path.join(out, f))

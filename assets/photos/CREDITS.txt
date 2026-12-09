@@ -1,5 +1,0 @@
-kyoto_bus.jpg https://unsplash.com/photos/PBv4sFLH2CQ (Unsplash License)
-kyoto_bus_inside.jpg https://unsplash.com/photos/paSI8-ZaZdA (Unsplash License)
-kyoto_station.jpg https://unsplash.com/photos/rCeJ7mosUNc (Unsplash License)
-kyoto_crowd.jpg https://unsplash.com/photos/lTMOfXxfJnM (Unsplash License)
-kyoto_street.jpg https://unsplash.com/photos/hHWCppLAxmU (Unsplash License)

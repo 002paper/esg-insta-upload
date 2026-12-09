@@ -1,0 +1,229 @@
+"""사진 배경형 캐러셀 (theme: photo)
+
+참고 스타일: 행사 홍보 포스트. 사진 전면 배경 + 어두운 그라데이션,
+흰색 굵은 고딕 제목, 형광 연두 강조(단어·라벨 상자), 인용형 보조문.
+
+post.json:
+  photos: {"cover": "kyoto_bus", ...}  → assets/photos/<이름>.jpg
+  story[i].photo: 장별 사진 이름 (없으면 cover 사진)
+  제목·head 안의 [[단어]] 는 연두색 강조
+"""
+import os
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+W, H, M = 1080, 1350, 80
+LIME = (182, 242, 58)
+WHITE = (255, 255, 255)
+SOFTW = (225, 228, 222)
+DARK = (14, 17, 14)
+
+
+def load_photo(name):
+    p = os.path.join(ROOT, 'assets', 'photos', f'{name}.jpg')
+    if not name or not os.path.exists(p):
+        return Image.new('RGB', (W, H), (30, 38, 32))
+    im = Image.open(p).convert('RGB')
+    s = max(W / im.width, H / im.height)
+    im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+    x, y = (im.width - W) // 2, (im.height - H) // 2
+    return im.crop((x, y, x + W, y + H))
+
+
+def overlay(im, strength=1.0, blur=0):
+    if blur:
+        im = im.filter(ImageFilter.GaussianBlur(blur))
+    im = ImageEnhance.Brightness(im).enhance(0.85)
+    g = Image.new('L', (1, H))
+    for y in range(H):
+        t = y / H
+        # 위는 살짝, 가운데 아래로 갈수록 진하게
+        a = 120 + 110 * max(0, (t - 0.25) / 0.75)
+        g.putpixel((0, y), int(min(255, a * strength)))
+    g = g.resize((W, H))
+    black = Image.new('RGB', (W, H), DARK)
+    return Image.composite(black, im, g)
+
+
+def tokens(text):
+    """'[[강조]] 일반' → [(단어, 강조여부)]"""
+    out, hl = [], False
+    for part in text.replace('[[', '\x00[[').replace(']]', ']]\x00').split('\x00'):
+        if part.startswith('[[') and part.endswith(']]'):
+            out += [(w, True) for w in part[2:-2].split(' ') if w]
+        else:
+            out += [(w, False) for w in part.split(' ') if w]
+    return out
+
+
+def rich(d, x, y, text, font, maxw, color=WHITE, hcolor=LIME, gap=1.28):
+    lines, cur, curw = [], [], 0
+    sp = d.textlength(' ', font=font)
+    for w, h in tokens(text):
+        ww = d.textlength(w, font=font)
+        if cur and curw + sp + ww > maxw:
+            lines.append(cur); cur, curw = [], 0
+        cur.append((w, h)); curw += (sp if curw else 0) + ww
+    if cur:
+        lines.append(cur)
+    for ln in lines:
+        xx = x
+        for w, h in ln:
+            d.text((xx, y), w, font=font, fill=hcolor if h else color)
+            xx += d.textlength(w, font=font) + sp
+        y += int(font.size * gap)
+    return y
+
+
+def plain(d, x, y, items, font, maxw, color, gap=1.55, wrapf=None):
+    for s in items:
+        for ln in wrapf(d, s, font, maxw):
+            d.text((x, y), ln, font=font, fill=color)
+            y += int(font.size * gap)
+        y += int(font.size * 0.35)
+    return y
+
+
+class PhotoDeck:
+    def __init__(self, post, F, wrap, handle, brand):
+        self.p, self.F, self.wrap = post, F, wrap
+        self.handle, self.brand = handle, brand
+        self.style = post.get('style', 'list')
+        self.photos = post.get('photos', {})
+
+    def chrome(self, d, n, total):
+        F = self.F
+        d.text((M, 64), self.brand, font=F('k', 28), fill=WHITE)
+        fo = F('b', 26); w = d.textlength(self.handle, font=fo)
+        d.text((W - M - w, 66), self.handle, font=fo, fill=SOFTW)
+        # 진행 막대
+        bw = (W - 2 * M - (total - 1) * 8) / total
+        for i in range(total):
+            x = M + i * (bw + 8)
+            d.rectangle((x, 120, x + bw, 126), fill=LIME if i < n else (90, 96, 88))
+        if n < total:
+            a = '넘겨서 보기  →'; fo = F('b', 28); w = d.textlength(a, font=fo)
+            d.text((W - M - w, H - 96), a, font=fo, fill=LIME)
+        d.text((M, H - 96), f'{n:02d} / {total:02d}', font=F('b', 28), fill=SOFTW)
+
+    def label(self, d, x, y, text, filled=True, size=30):
+        fo = self.F('k', size); w = d.textlength(text, font=fo)
+        if filled:
+            d.rectangle((x, y, x + w + 36, y + size + 26), fill=LIME)
+            d.text((x + 18, y + 9), text, font=fo, fill=DARK)
+        else:
+            d.rounded_rectangle((x, y, x + w + 40, y + size + 24), radius=(size + 24) // 2, outline=LIME, width=3)
+            d.text((x + 20, y + 9), text, font=fo, fill=LIME)
+        return y + size + 26
+
+    def cover(self, n, total):
+        F, p = self.F, self.p
+        im = overlay(load_photo(self.photos.get('cover')), 1.0)
+        d = ImageDraw.Draw(im)
+        self.chrome(d, n, total)
+        self.label(d, M, 170, p.get('tag', 'ESG × TOURISM'), filled=False, size=26)
+        # 제목은 아래쪽에 크게
+        lines = p['title']
+        fo = F('k', 96)
+        while fo.size > 60 and any(d.textlength(s.replace('[[', '').replace(']]', ''), font=fo) > W - 2 * M for s in lines):
+            fo = F('k', fo.size - 4)
+        sub = p.get('subtitle', '')
+        subf = F('b', 36)
+        sub_lines = self.wrap(d, sub, subf, W - 2 * M - 30)
+        block_h = len(lines) * int(fo.size * 1.22) + 40 + len(sub_lines) * int(subf.size * 1.5)
+        y = H - 170 - block_h
+        for s in lines:
+            y = rich(d, M, y, s, fo, W - 2 * M, gap=1.22)
+        y += 30
+        d.rectangle((M, y + 4, M + 8, y + len(sub_lines) * int(subf.size * 1.5) - 6), fill=LIME)
+        for ln in sub_lines:
+            d.text((M + 30, y), ln, font=subf, fill=SOFTW); y += int(subf.size * 1.5)
+        if p.get('source'):
+            fo2 = F('r', 22); w = d.textlength(p['source'], font=fo2)
+            d.text((W - M - w, 180), p['source'], font=fo2, fill=SOFTW)
+        return im
+
+    def story(self, n, total, i, st):
+        F = self.F
+        im = overlay(load_photo(st.get('photo') or self.photos.get('cover')), 1.12, blur=2)
+        d = ImageDraw.Draw(im)
+        self.chrome(d, n, total)
+        maxw = W - 2 * M
+        # 본문 높이 계산 후 아래쪽 정렬
+        probe = ImageDraw.Draw(Image.new('RGB', (W, H)))
+
+        def draw(dr, y):
+            y0 = y
+            y = self.label(dr, M, y, f"{i + 1:02d}  {st.get('label', '')}") + 40
+            if self.style == 'number' and st.get('num'):
+                fo = F('k', 210)
+                while dr.textlength(st['num'], font=fo) > maxw and fo.size > 90:
+                    fo = F('k', fo.size - 10)
+                dr.text((M - 6, y - int(fo.size * 0.2)), st['num'], font=fo, fill=LIME)
+                y += int(fo.size * 1.0) + 10
+            if self.style == 'qa' and st.get('q'):
+                y = rich(dr, M, y, 'Q. ' + st['q'], F('k', 58), maxw, gap=1.3) + 26
+                body_items = st['body']
+                dr.text((M, y), 'A.', font=F('k', 44), fill=LIME)
+                y = plain(dr, M + 70, y + 2, body_items, F('b', 38), maxw - 70, SOFTW, wrapf=self.wrap)
+            else:
+                y = rich(dr, M, y, st['head'], F('k', 64), maxw, gap=1.28) + 30
+                y = plain(dr, M, y, ['“' + st['body'][0] + '”'] + st['body'][1:], F('b', 38), maxw, SOFTW, wrapf=self.wrap)
+            return y - y0
+
+        h = draw(probe, 0)
+        draw(d, max(200, H - 160 - h))
+        return im
+
+    def takeaway(self, n, total):
+        F, p = self.F, self.p
+        tk = p.get('takeaway', {})
+        im = overlay(load_photo(self.photos.get('end') or self.photos.get('cover')), 1.3, blur=6)
+        d = ImageDraw.Draw(im)
+        self.chrome(d, n, total)
+        y = self.label(d, M, 200, '한 문장으로 정리') + 50
+        for s in tk.get('title', []):
+            y = rich(d, M, y, s, F('k', 70), W - 2 * M, gap=1.25)
+        y += 50
+        for k, s in enumerate(tk.get('items', [])[:3]):
+            d.text((M, y), f'{k + 1}', font=F('k', 54), fill=LIME)
+            yy = plain(d, M + 70, y + 8, [s], F('b', 38), W - 2 * M - 70, WHITE, wrapf=self.wrap)
+            y = max(yy, y + 80) + 20
+        return im
+
+    def cta(self, n, total, cta):
+        F = self.F
+        im = overlay(load_photo(self.photos.get('end') or self.photos.get('cover')), 1.45, blur=8)
+        d = ImageDraw.Draw(im)
+        self.chrome(d, n, total)
+        y = self.label(d, M, 200, cta['tag'], filled=False, size=26) + 50
+        for s in cta['title']:
+            d.text((M, y), s, font=F('k', 80), fill=WHITE); y += 104
+        y += 20
+        y = plain(d, M, y, cta['body'], F('b', 36), W - 2 * M, SOFTW, wrapf=self.wrap) + 40
+        # 프로필 카드
+        d.rounded_rectangle((M, y, W - M, y + 300), radius=28, fill=(250, 250, 248))
+        d.ellipse((M + 44, y + 44, M + 154, y + 154), fill=DARK)
+        d.text((M + 66, y + 80), 'ESG', font=F('k', 32), fill=LIME)
+        d.text((M + 184, y + 58), self.handle, font=F('k', 36), fill=DARK)
+        d.text((M + 184, y + 108), 'ESG 강의 · 지속가능 관광', font=F('r', 28), fill=(90, 90, 90))
+        bw = (W - 2 * M - 88 - 20) // 2; bx = M + 44; by = y + 190
+        d.rounded_rectangle((bx, by, bx + bw, by + 74), radius=14, fill=(232, 232, 228))
+        t = '팔로우'; d.text((bx + bw / 2 - d.textlength(t, font=F('b', 30)) / 2, by + 18), t, font=F('b', 30), fill=DARK)
+        bx2 = bx + bw + 20
+        d.rounded_rectangle((bx2, by, bx2 + bw, by + 74), radius=14, fill=LIME)
+        t = '이메일'; d.text((bx2 + bw / 2 - d.textlength(t, font=F('k', 30)) / 2, by + 18), t, font=F('k', 30), fill=DARK)
+        d.text((M, y + 340), cta['action'], font=F('k', 38), fill=LIME)
+        return im
+
+    def build(self, cta):
+        story = self.p.get('story', [])[:6]
+        has_tk = bool(self.p.get('takeaway'))
+        total = 1 + len(story) + (1 if has_tk else 0) + 1
+        out = [self.cover(1, total)]
+        for i, st in enumerate(story):
+            out.append(self.story(2 + i, total, i, st))
+        if has_tk:
+            out.append(self.takeaway(total - 1, total))
+        out.append(self.cta(total, total, cta))
+        return out
