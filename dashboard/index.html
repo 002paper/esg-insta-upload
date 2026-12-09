@@ -668,7 +668,7 @@ async function loadPosted(){
         const a=document.createElement(href.startsWith('https://')?'a':'span'); a.textContent=p.title||p.topic||p.id;
         if(href.startsWith('https://')){a.href=href;a.target='_blank';a.rel='noopener';}
         const sm=document.createElement('small'); sm.textContent=(p.topic&&p.topic!==p.title)?p.topic:''; t.append(a,sm);
-        td([c.design_name||c.design,c.summary_style].filter(Boolean).join(' · ')||'—');
+        td(p.kind==='reel'?'릴스(숏폼)':([c.design_name||c.design,c.summary_style].filter(Boolean).join(' · ')||'—'));
         for(const v of [k.reach,k.likes,k.comments,k.saves,k.shares,k.pv,k.fo]) td(v===null?'—':v.toLocaleString('ko-KR'),v===null?'num na':'num');
         td(sc===null?'—':sc.toFixed(1),sc===null?'num na':'num sc');
         body.append(tr);
@@ -762,7 +762,7 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209130945';
+const BUILD='20261209132019';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
