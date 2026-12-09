@@ -230,7 +230,7 @@ class PhotoDeck:
         t = '팔로우'; d.text((bx + bw / 2 - d.textlength(t, font=F('b', 30)) / 2, by + 18), t, font=F('b', 30), fill=DARK)
         bx2 = bx + bw + 20
         d.rounded_rectangle((bx2, by, bx2 + bw, by + 74), radius=14, fill=LIME)
-        t = '이메일'; d.text((bx2 + bw / 2 - d.textlength(t, font=F('k', 30)) / 2, by + 18), t, font=F('k', 30), fill=DARK)
+        t = '연락처'; d.text((bx2 + bw / 2 - d.textlength(t, font=F('k', 30)) / 2, by + 18), t, font=F('k', 30), fill=DARK)
         d.text((M, y + 340), cta['action'], font=F('k', 38), fill=LIME)
         return im
 
