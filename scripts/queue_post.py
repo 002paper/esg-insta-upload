@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""사용자가 고른 주제를 예약 대기열에 넣는다.
+
+  python3 scripts/queue_post.py --date 2026-12-10 --slot 1 content.json [--time 07:30]
+
+content.json (제가 기사로 작성):
+  topic, source_url, tag, title[], subtitle, source, summary[], points[], takeaway{},
+  caption_short, caption_long, hashtags_broad[5], hashtags_niche[5]
+시간·디자인·CTA·캡션·해시태그 유형은 plan/schedule.json (16일째부터 plan/final.json)에서 정한다.
+approved 는 사용자가 이 주제를 직접 골랐을 때만 --approved 로 켠다.
+"""
+import argparse, json, os, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CTA_LINE = {
+    'A': '📩 기업·기관·지자체 ESG 강의와 워크숍 문의는 프로필의 [이메일] 버튼으로 바로 보내주세요.',
+    'B': '📩 우리 팀에도 이런 이야기가 필요하다면, 프로필 [이메일] 버튼으로 ESG 강의를 요청해 주세요.',
+}
+DEFAULT_TAGS = {
+    'broad': ['#ESG', '#지속가능성', '#친환경', '#여행', '#환경'],
+    'niche': ['#지속가능관광', '#ESG경영', '#그린투어리즘', '#친환경여행', '#ESG강의'],
+}
+
+
+def plan_slot(date, slot):
+    for f in ['plan/schedule.json', 'plan/final.json']:
+        p = os.path.join(ROOT, f)
+        if not os.path.exists(p):
+            continue
+        plan = json.load(open(p, encoding='utf-8'))
+        for d in plan.get('days', []):
+            if d['date'] == date:
+                return d['day'], next(s for s in d['slots'] if s['slot'] == slot)
+        if 'default_slots' in plan:  # final.json: 매일 같은 확정 규칙
+            return None, next(s for s in plan['default_slots'] if s['slot'] == slot)
+    sys.exit(f'{date} 계획이 없습니다.')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--date', required=True)
+    ap.add_argument('--slot', type=int, required=True)
+    ap.add_argument('--time', help='계획 시간 대신 쓸 시간 (HH:MM)')
+    ap.add_argument('--approved', action='store_true', help='사용자가 직접 고른 주제일 때만')
+    ap.add_argument('content')
+    a = ap.parse_args()
+
+    c = json.load(open(a.content, encoding='utf-8'))
+    day, s = plan_slot(a.date, a.slot)
+    time = a.time or s['time']
+    cap_type, tag_type = s['caption'], s['hashtag']
+    tags = c.get(f'hashtags_{tag_type}') or DEFAULT_TAGS[tag_type]
+    tags = tags[:5]  # 인스타 정책: 게시물당 해시태그 최대 5개
+    body = c['caption_short'] if cap_type == 'short' else c['caption_long']
+    caption = f"{body.strip()}\n\n{CTA_LINE[s['cta']]}\n\n{' '.join(tags)}"
+
+    folder = os.path.join(ROOT, 'queue', a.date, str(a.slot))
+    os.makedirs(folder, exist_ok=True)
+    post = {k: v for k, v in c.items() if not k.startswith(('caption_', 'hashtags_'))}
+    post.update({
+        'id': f'{a.date}-{a.slot}', 'date': a.date, 'day': day, 'slot': a.slot, 'band': s['band'],
+        'publish_at': f'{a.date}T{time}:00+09:00', 'kind': c.get('kind', 'carousel'),
+        'theme': s['theme'], 'style': s['style'], 'cta': s['cta'],
+        'caption_type': cap_type, 'hashtag_type': tag_type, 'hashtags': tags,
+        'title': ' '.join(c['title']), 'approved': bool(a.approved), 'status': 'scheduled',
+    })
+    # 요약 방식에 맞는 points 선택 (content 에 points_list / points_qa / points_number 가 있으면 사용)
+    if c.get(f"points_{s['style']}"):
+        post['points'] = c[f"points_{s['style']}"]
+    for k in ['points_list', 'points_qa', 'points_number']:
+        post.pop(k, None)
+    pj = os.path.join(folder, 'post.json')
+    json.dump(post, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+    open(os.path.join(folder, 'caption.txt'), 'w', encoding='utf-8').write(caption + '\n')
+    subprocess.run([sys.executable, os.path.join(ROOT, 'gen', 'make_carousel.py'), pj], check=True)
+    print(f"{a.date} {time} 슬롯{a.slot}: {s['theme']}/{s['style']}/CTA {s['cta']}/{cap_type}/{tag_type} 승인={post['approved']}")
+
+
+if __name__ == '__main__':
+    main()
