@@ -52,5 +52,32 @@
       "#ESG강의"
     ],
     "count": 7
+  },
+  {
+    "id": "2026-12-09-3",
+    "date": "2026-12-09",
+    "day": 1,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-09T21:33:00+09:00",
+    "published_at": "2026-12-09T12:35:00+0000",
+    "media_id": "17918945796490930",
+    "permalink": "https://www.instagram.com/p/Dgul0cgIPsQ/",
+    "kind": "carousel",
+    "title_text": "교토 버스, 관광객은 왜 더 내게 될까?",
+    "topic": "교토 관광객 버스 이중요금제",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "short",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#여행",
+      "#일본여행",
+      "#교토",
+      "#지속가능성"
+    ],
+    "count": 8
   }
 ]

@@ -40,7 +40,7 @@
     "#지속가능성"
   ],
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "count": 8,
   "story": [
     {
@@ -103,5 +103,8 @@
     "cover": "kyoto_bus",
     "end": "kyoto_station"
   },
-  "approved_note": "사용자 승인 12-09 21:32 (지금 게시)"
+  "approved_note": "사용자 승인 12-09 21:32 (지금 게시)",
+  "media_id": "17918945796490930",
+  "permalink": "https://www.instagram.com/p/Dgul0cgIPsQ/",
+  "published_at": "2026-12-09T12:35:00+0000"
 }
