@@ -7,8 +7,8 @@ on:
     types: [opened]
   workflow_dispatch:
     inputs:
-      date: { description: "후보 날짜 (YYYY-MM-DD)", required: true }
-      picks: { description: "번호 3개 (예: 1,2,5)", required: true }
+      date: { description: "후보 묶음 id (일간 YYYY-MM-DD, 주간 WYYYY-MM-DD)", required: true }
+      picks: { description: "번호 (일간 3개, 주간 21개)", required: true }
 
 permissions:
   contents: write
@@ -32,7 +32,7 @@ jobs:
           IN_PICKS: ${{ inputs.picks }}
         run: |
           if [ -n "$IN_DATE" ]; then D="$IN_DATE"; P="$IN_PICKS"; else
-            D=$(echo "$TITLE" | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' | head -1)
+            D=$(echo "$TITLE" | grep -oE 'W?[0-9]{4}-[0-9]{2}-[0-9]{2}' | head -1)
             P=$(echo "$TITLE" | sed -E 's/.*://' | tr -d ' ' | grep -oE '[0-9]+(,[0-9]+)*' | head -1)
           fi
           echo "date=$D" >> $GITHUB_OUTPUT; echo "picks=$P" >> $GITHUB_OUTPUT

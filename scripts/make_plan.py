@@ -10,10 +10,10 @@ TIMES = {'아침': ['07:30', '08:30'], '점심': ['12:10', '13:10'], '저녁': [
 THEMES = ['olive', 'navy', 'terra', 'mono']
 STYLES = ['list', 'qa', 'number']
 
-def build(start):
+def build(start, ndays=DAYS):
     s = dt.date.fromisoformat(start)
     days, k = [], 0
-    for d in range(DAYS):
+    for d in range(ndays):
         date = s + dt.timedelta(days=d)
         pick = {'아침': d % 2, '점심': (d + 1) % 2, '저녁': (d // 2) % 2}
         slots = []
