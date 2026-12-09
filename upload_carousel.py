@@ -79,8 +79,19 @@ def main():
             if r3 and "error" not in r3:
                 me, uid = r3, uid_hint
         if not uid:
-            r4 = call("GET", "me/accounts", token, _soft=True, fields="name,instagram_business_account{id,username}")
-            print("  me/accounts:", r4)
+            # 시스템 사용자 토큰: 비즈니스에 연결된 인스타 계정 목록에서 찾기
+            biz = call("GET", "me/assigned_business_asset_groups", token, _soft=True)
+            r5 = call("GET", "me", token, _soft=True, fields="instagram_accounts{id,username},accounts{instagram_business_account{id,username}}")
+            print("  me 연결 자산:", r5)
+            cands = []
+            for acc in (r5.get("accounts", {}) or {}).get("data", []):
+                iba = acc.get("instagram_business_account")
+                if iba: cands.append(iba)
+            for ia in (r5.get("instagram_accounts", {}) or {}).get("data", []):
+                cands.append(ia)
+            if cands:
+                me, uid = cands[0], cands[0]["id"]
+        if not uid:
             sys.exit("인스타 계정을 찾지 못했어요. 위 로그를 확인하세요.")
     print(f"계정: @{me.get('username')} id={uid} (API {API})")
     lim = call("GET", f"{uid}/content_publishing_limit", token, fields="quota_usage,config")
