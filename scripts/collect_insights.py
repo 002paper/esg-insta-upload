@@ -100,7 +100,7 @@ def main():
         try:
             r = ig.call('GET', f'{ig.UID}/insights', metric='online_followers', period='lifetime')
             acc['online_followers'] = r.get('data', [{}])[0].get('values', [{}])[-1].get('value')
-        except ig.ApiError:
+        except (ig.ApiError, KeyError, IndexError):
             pass
     except ig.ApiError as e:
         print('계정 지표 실패:', e)
