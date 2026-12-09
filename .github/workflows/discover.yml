@@ -1,0 +1,20 @@
+name: 계정 정보 조회 (읽기 전용)
+on:
+  workflow_dispatch:
+    inputs:
+      usernames:
+        description: '쉼표로 구분한 계정 이름'
+        required: true
+      snowball:
+        description: '게시물에 언급된 계정 추가 조회 개수'
+        default: '0'
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/discover.py "$NAMES" --snowball "$SNOW"
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          NAMES: ${{ inputs.usernames }}
+          SNOW: ${{ inputs.snowball }}
