@@ -22,6 +22,7 @@ jobs:
       - name: 업로드
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841475342656451"  # esgtour.official
         run: |
           BASE="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/${{ inputs.folder }}/"
           ARGS="--base-url $BASE --count ${{ inputs.count }} --caption caption_post.txt"
