@@ -1,51 +1,445 @@
 {
- "date": "2026-12-09",
- "slots": [
-  "18:00",
-  "20:00",
-  "21:30"
+ "id": "W2026-12-10",
+ "mode": "weekly",
+ "date": "2026-12-10",
+ "need": 21,
+ "schedule": [
+  {
+   "date": "2026-12-10",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "19:00"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "07:30"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "13:10"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "21:30"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "21:30"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "07:30"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "13:10"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:00"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "19:00"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "07:30"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:10"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "21:30"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "21:30"
+  }
  ],
- "status": "selected",
+ "status": "open",
  "items": [
   {
    "no": 1,
-   "title": "교토, 관광객 버스요금 360엔 이중요금제 확정 (주민 200엔)",
-   "summary": "오버투어리즘 대응 사례",
-   "source": "SoraNews24",
-   "url": "https://soranews24.com/2026/12/09/kyoto-officially-approves-dual-pricing-on-buses-tourists-to-pay-more-to-combat-overtourism"
+   "title": "평창 공공기관 4곳 ESG경영협의체, 농가-관광 잇는 협력 성과 공유",
+   "summary": "지역 공공기관이 함께 만드는 농촌관광 ESG",
+   "source": "강원일보",
+   "url": "https://kwnews.co.kr/article/20261208501101"
   },
   {
    "no": 2,
-   "title": "에어아시아, 2027년 1월부터 국제선 탄소 요금 의무 부과",
-   "summary": "여행비에 붙는 탄소 비용",
-   "source": "Travel PR News",
-   "url": "https://travelprnews.com/article/news-recap-4-december-2026-airasia-adds-carbon-charges-as-thailand-uses-weekday-deals-to-spread-travel-demand/"
+   "title": "유럽 2027년 여행비 오른다: 새 관광세·수수료 줄줄이 시행",
+   "summary": "여행 상품가에 붙는 '지속가능성 비용'",
+   "source": "VIN News",
+   "url": "https://vinnews.com/2026/12/07/europe-travel-costs-set-to-rise-in-2027-as-new-fees-and-taxes-take-effect/"
   },
   {
    "no": 3,
+   "title": "제주관광공사, 비양도 '섬을 가볍게' 환경여행 시작",
+   "summary": "쓰레기 줍고 철새 보는 체험형 친환경 여행",
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612071642011/"
+  },
+  {
+   "no": 4,
+   "title": "IMO, 선박 온실가스 감축 새 규칙 합의에 한발 다가서",
+   "summary": "크루즈·여객선 여행에 미칠 영향",
+   "source": "Cyprus Shipping News",
+   "url": "https://cyprusshippingnews.com/2026/12/09/imo-moves-towards-convergence-on-new-rules-to-cut-ship-emissions"
+  },
+  {
+   "no": 5,
    "title": "경북문화관광공사, 한국ESG대상 2년 연속 대상",
    "summary": "관광 공공기관 ESG 경영 모범 사례",
    "source": "파이낸셜뉴스",
    "url": "https://www.fnnews.com/news/202612090717350479"
   },
   {
-   "no": 4,
-   "title": "강진군문화관광재단, 전남광주 ESG 대상",
-   "summary": "생태관광·소외계층 여행 프로그램",
-   "source": "전남뉴스",
-   "url": "https://www.jnnews.co.kr/news/view.php?idx=436665"
+   "no": 6,
+   "title": "HSBC, 출장 항공편에 내부 탄소가격 매겨 SAF 구매",
+   "summary": "기업 출장(MICE)도 탄소 비용을 따지는 시대",
+   "source": "ESG Today",
+   "url": "https://esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases"
   },
   {
-   "no": 5,
+   "no": 7,
+   "title": "제주 렌터카도 전기차로, 2027년부터 전환지원금 확대",
+   "summary": "관광 교통의 탈탄소 전환",
+   "source": "뉴에라코리아",
+   "url": "https://newerakorea.com/news/2026/11/mcee-bc2a0e0daa9d0c9a"
+  },
+  {
+   "no": 8,
    "title": "그레나다 리조트, 그린글로브 최고등급 '플래티넘'",
    "summary": "친환경 호텔 인증 읽는 법",
    "source": "Caribbean Journal",
    "url": "https://www.caribjournal.com/2026/12/08/grenada-green-globe/"
+  },
+  {
+   "no": 9,
+   "title": "장애인·고령자도 언제나 여행을, '열린관광지' 30곳 선정",
+   "summary": "무장애 관광, 관광의 사회(S) 책임",
+   "source": "네이트뉴스",
+   "url": "https://news.nate.com/view/20261119n09496"
+  },
+  {
+   "no": 10,
+   "title": "오버투어리즘과 싸우는 인기 여행지, 대신 갈 곳은?",
+   "summary": "관광객 분산이 곧 지속가능 관광",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/01/these-popular-tourist-destinations-are-battling-overtourism-heres-where-to-go-instead"
+  },
+  {
+   "no": 11,
+   "title": "SAF 내년 의무화, 국내 항공사 연료비 부담 커진다",
+   "summary": "항공권 가격과 친환경 연료의 관계",
+   "source": "EBN",
+   "url": "https://kr.investing.com/news/stock-market-news/article-2112486"
+  },
+  {
+   "no": 12,
+   "title": "암스테르담, 2027년 숙박 관광세 최대 16%로",
+   "summary": "관광세로 오버투어리즘 관리하는 도시",
+   "source": "Travel And Tour World",
+   "url": "https://www.travelandtourworld.com/news/article/amsterdam-visitors-see-an-extra-e3-50-on-a-e100-room-under-the-new-16-tourist-tax-in-2027/"
+  },
+  {
+   "no": 13,
+   "title": "지리산권 ESG 가치여행 인증플랫폼 12월까지 운영",
+   "summary": "친환경 여행을 인증하면 혜택을 주는 방식",
+   "source": "웹이코노미",
+   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2377927"
+  },
+  {
+   "no": 14,
+   "title": "USTOA·Tourism Cares, 여행업체용 오버투어리즘 가이드 발표",
+   "summary": "여행사가 할 수 있는 실천 체크리스트",
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/02/ustoa-tourism-cares-overtourism-guide"
+  },
+  {
+   "no": 15,
+   "title": "제주, 2030년 신차 100% 전기차 목표",
+   "summary": "탄소중립 관광섬 전략",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611270955014805"
+  },
+  {
+   "no": 16,
+   "title": "호텔업계에 '환경영향 줄이기'를 넘어 재생으로 가라는 요구",
+   "summary": "리제너러티브(재생) 관광이란",
+   "source": "Travel Weekly",
+   "url": "https://travelweekly.co.uk/news/hospitality-industry-urged-to-go-beyond-reducing-its-environmental-impact"
+  },
+  {
+   "no": 17,
+   "title": "경남관광재단, ESG경영 실천의 날 운영",
+   "summary": "관광재단의 일상 ESG 실천법",
+   "source": "경남매일",
+   "url": "https://www.gnmaeil.com/news/articleView.html?idxno=597471"
+  },
+  {
+   "no": 18,
+   "title": "EU 배출권거래제 확대, 유럽 휴가 노선 항공료 상승 우려",
+   "summary": "탄소 규제가 여행비에 미치는 영향",
+   "source": "Travel And Tour World",
+   "url": "https://travelandtourworld.com/news/article/eu-ets-expansion-puts-germany-and-other-european-holiday-routes-at-risk-of-higher-fares"
+  },
+  {
+   "no": 19,
+   "title": "대한항공, 국내 최초 국산 지속가능항공유 상용 운항",
+   "summary": "국산 SAF가 여는 친환경 항공 여행",
+   "source": "이데일리",
+   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02676486638992568"
+  },
+  {
+   "no": 20,
+   "title": "새 기후 연구, 유럽 관광 성수기 달력이 바뀐다",
+   "summary": "기후변화가 바꾸는 여행 시기",
+   "source": "Travel And Tour World",
+   "url": "https://travelandtourworld.com/news/article/europe-faces-a-tourism-calendar-overhaul-as-new-climate-study-reveals-future-risks"
+  },
+  {
+   "no": 21,
+   "title": "한국관광공사 제1회 무장애 관광 거버넌스 총회",
+   "summary": "모두를 위한 관광 협력 체계",
+   "source": "오토레이싱",
+   "url": "https://www.autoracing.co.kr/news/articleView.html?idxno=46717"
+  },
+  {
+   "no": 22,
+   "title": "영국 잉글랜드 방문객 부담금 법안, 2차 독회 통과",
+   "summary": "영국도 관광세 도입하나",
+   "source": "Travel Extra",
+   "url": "https://travelextra.ie/westminster-visitor-levy-bill-2026-27-passes-second-reading"
+  },
+  {
+   "no": 23,
+   "title": "국립공원 탐방로 13곳 예약제 해제",
+   "summary": "탐방객 관리와 자연 보호 사이 균형",
+   "source": "코리아이글뉴스",
+   "url": "https://www.koreaeaglenews.com/news/articleView.html?idxno=108717"
+  },
+  {
+   "no": 24,
+   "title": "미 의회, 캘리포니아 항만 선박 배출규제 철회 표결",
+   "summary": "크루즈 항구 대기오염 규제의 후퇴",
+   "source": "LAist",
+   "url": "https://laist.com/news/climate-environment/senate-votes-to-revoke-california-law-port-ship-pollution"
+  },
+  {
+   "no": 25,
+   "title": "동해시, 2026 열린관광지 조성사업 최종 선정",
+   "summary": "무장애 관광도시 만들기",
+   "source": "내외일보",
+   "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2262675"
+  },
+  {
+   "no": 26,
+   "title": "빈, 2027년 7월부터 숙박세 8%로 인상 계획",
+   "summary": "유럽 도시 관광세 경쟁",
+   "source": "Pixidia",
+   "url": "https://pixidia.com/en/vienna-tourist-tax-2027-8-percent-weekend/"
+  },
+  {
+   "no": 27,
+   "title": "페어몬트 서울, 전 객실 대나무 원료 친환경 휴지 도입",
+   "summary": "호텔 객실 속 작은 ESG",
+   "source": "이뉴스투데이",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2387471"
+  },
+  {
+   "no": 28,
+   "title": "GSTC·GTI, 지속가능한 섬 관광 위해 손잡아",
+   "summary": "국제 지속가능관광 기준(GSTC) 알기",
+   "source": "Travel Daily News",
+   "url": "https://www.traveldailynews.com/regional-news/europe/sustainable-island-tourism-gstc-gti-partnership/"
+  },
+  {
+   "no": 29,
+   "title": "호텔 일회용품 금지, 업계에 미친 파장",
+   "summary": "객실 어메니티 규제 이후 달라진 것",
+   "source": "넥스트이코노미",
+   "url": "http://www.nexteconomy.co.kr/news/articleView.html?idxno=23229"
+  },
+  {
+   "no": 30,
+   "title": "벨리즈 관광청, 하마나시 리조트를 2026 지속가능관광 챔피언으로",
+   "summary": "소규모 리조트의 지속가능 경영",
+   "source": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414382/0/en/hamanasi-adventure-dive-resort-named-2026-sustainable-tourism-champion-of-the-year-by-the-belize-tourism-board.html"
+  },
+  {
+   "no": 31,
+   "title": "한국관광공사·한국관광협회중앙회, 관광업계 ESG 경영 협약",
+   "summary": "중소 관광업체 ESG 지원",
+   "source": "트래블아이",
+   "url": "https://traveli.net/news/view.php?no=12903"
+  },
+  {
+   "no": 32,
+   "title": "스페인, 오버투어리즘 단속 앞장… 지역별 관광객 상한",
+   "summary": "관광객 수 제한 정책의 명암",
+   "source": "Travel And Tour World",
+   "url": "https://www.travelandtourworld.com/news/article/spain-leads-global-overtourism-crackdown-as-rising-regions-enforce-strict-caps/"
+  },
+  {
+   "no": 33,
+   "title": "지리산 친환경 여행하면 최대 2만원 지원",
+   "summary": "친환경 여행 인센티브 사례",
+   "source": "네이트뉴스",
+   "url": "https://m.news.nate.com/view/20261119n01026"
+  },
+  {
+   "no": 34,
+   "title": "IHG, 2027년 미국 첫 '저탄소 파이오니어' 호텔 개장",
+   "summary": "저탄소 호텔은 무엇이 다른가",
+   "source": "Travel And Tour World",
+   "url": "https://www.travelandtourworld.com/news/article/ihg-hotels-resorts-to-open-first-us-low-carbon-pioneers-hotel-in-2027/"
+  },
+  {
+   "no": 35,
+   "title": "항공업계, 유가·환율에 SAF까지 내년 비용 부담 가중",
+   "summary": "친환경 전환 비용은 누가 내나",
+   "source": "시대일보",
+   "url": "https://www.sidae.com/article/2026111117310712567"
+  },
+  {
+   "no": 36,
+   "title": "포르투갈, 관광세 1박 €5 상한 검토",
+   "summary": "관광세 설계의 형평성",
+   "source": "Travel And Tour World",
+   "url": "https://travelandtourworld.com/news/article/portugal-eyes-major-tourist-tax-overhaul-with-proposed-e5-cap-on-travel-charges"
+  },
+  {
+   "no": 37,
+   "title": "가평군, 대표 관광지 3곳 무장애 열린관광지로 개편",
+   "summary": "지자체 무장애 관광 실천",
+   "source": "한국사회복지저널",
+   "url": "https://www.ksw-news.com/news/articleView.html?idxno=3057610"
+  },
+  {
+   "no": 38,
+   "title": "빈의 궁전 호텔, 지속가능성은 지하실에서 시작된다",
+   "summary": "보이지 않는 곳의 호텔 친환경 설비",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/christopherelliott/2026/12/06/at-this-palace-hotel-in-vienna-sustainability-starts-in-the-basement/"
+  },
+  {
+   "no": 39,
+   "title": "한국관광공사, 2026년 '이원적 관광' 트렌드 발표",
+   "summary": "여행 트렌드 속 지속가능성 키워드",
+   "source": "퍼블릭뉴스통신",
+   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3057784"
+  },
+  {
+   "no": 40,
+   "title": "미국 7개 주 숙박세 인상, 2027 여행비 부담",
+   "summary": "미국의 관광세 흐름",
+   "source": "Travel And Tour World",
+   "url": "https://www.travelandtourworld.com/news/article/us-tourism-taxes-rise-across-seven-states-as-new-hotel-fees-threaten-travel-in-2027/"
+  },
+  {
+   "no": 41,
+   "title": "마데이라 푼샬, 2027년 1월 관광세 €4 계획",
+   "summary": "섬 관광지의 관광세",
+   "source": "Pixidia",
+   "url": "https://pixidia.com/en/funchal-tourist-tax-2027/"
+  },
+  {
+   "no": 42,
+   "title": "워릭 호텔, 그린글로브 인증 유럽 도시 호텔 4곳으로 확대",
+   "summary": "호텔 체인의 인증 확대 전략",
+   "source": "Travel PR News",
+   "url": "https://travelprnews.com/article/warwick-expands-green-globe-certified-european-portfolio-to-four-city-hotels/"
+  },
+  {
+   "no": 43,
+   "title": "호텔 1만 객실, 그린 등급 도입",
+   "summary": "호텔 친환경 등급제 확산",
+   "source": "ESG News",
+   "url": "https://www.esgnews.earth/latest-news/10000-hotel-keys-adopt-green-ratings/23409.html"
+  },
+  {
+   "no": 44,
+   "title": "이탈리아, 크리스마스 인파 대비 당일 방문객 요금 인상",
+   "summary": "당일치기 관광객 관리법",
+   "source": "Travel And Tour World",
+   "url": "https://www.travelandtourworld.com/news/article/italy-considers-higher-day-visitor-fees-to-control-excessive-christmas-crowd/"
+  },
+  {
+   "no": 45,
+   "title": "메인주 포틀랜드, 크루즈 스크러버 배출수 방류 금지",
+   "summary": "항구 도시의 해양환경 보호",
+   "source": "WMTW",
+   "url": "https://www.wmtw.com/article/portland-councilors-to-consider-cruise-ship-scrubber-discharge-ban/74439254"
+  },
+  {
+   "no": 46,
+   "title": "노르웨이 게이랑에르 피오르, 2026 크루즈 배출 규제",
+   "summary": "세계유산 피오르의 무배출 항해",
+   "source": "Pierstop",
+   "url": "https://pierstop.com/blog/geiranger-emissions-guide-2026"
+  },
+  {
+   "no": 47,
+   "title": "파리 사례로 본 오버투어리즘이 바꾸는 세계 여행",
+   "summary": "대도시 관광 관리",
+   "source": "Travel And Tour World",
+   "url": "https://www.travelandtourworld.com/news/article/paris-reveals-how-overtourism-is-reshaping-global-travel/"
+  },
+  {
+   "no": 48,
+   "title": "세계 지속가능 여행·환대 어워드 2026 투표 시작",
+   "summary": "지속가능 관광 우수 사례 찾기",
+   "source": "Travel Daily News",
+   "url": "https://www.traveldailynews.com/special-interest-travel/sustainable-tourism/world-sustainable-travel-hospitality-awards-2026-voting/"
+  },
+  {
+   "no": 49,
+   "title": "독일 막시밀리안 호텔, 300년 역사와 지속가능 환대",
+   "summary": "오래된 호텔의 친환경 전환",
+   "source": "EIN Presswire",
+   "url": "https://www.einpresswire.com/article/960641825/hotel-maximilian-s-over-300-years-of-german-heritage-shaped-by-sustainable-hospitality"
+  },
+  {
+   "no": 50,
+   "title": "일본, 2026년 7월부터 출국세 3배(3,000엔)로",
+   "summary": "관광세를 지역 분산·관광지 관리에 쓰는 법",
+   "source": "Travel And Tour World",
+   "url": "https://www.travelandtourworld.com/news/article/japan-to-triple-departure-tax-in-2026-a-fiscal-shift-to-combat-overtourism-and-fund-regional-sustainability-for-international-travellers/"
   }
- ],
- "selected": [
-  2,
-  4,
-  1
  ]
 }
