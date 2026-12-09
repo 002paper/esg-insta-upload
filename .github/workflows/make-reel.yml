@@ -2,7 +2,10 @@ name: 릴스 만들기 (캐러셀 → 숏폼)
 
 # 캐러셀 폴더(slide_*.jpg + post.json)로 1080x1920 릴스 영상(나레이션+자막)을 만든다.
 # 결과: <출력 폴더>/reel.mp4, cover.jpg, narration.txt, caption.txt, post.json(승인 전, 게시 안 함)
+# 또는 reel_request.txt 에 "캐러셀폴더 [출력폴더]" 한 줄을 적어 푸시하면 자동 실행.
 on:
+  push:
+    paths: ["reel_request.txt"]
   workflow_dispatch:
     inputs:
       folder:
@@ -35,8 +38,9 @@ jobs:
         env:
           FOLDER: ${{ inputs.folder }}
           OUT: ${{ inputs.out }}
-          REEL_VOICE: ${{ inputs.voice }}
+          REEL_VOICE: ${{ inputs.voice || 'ko-KR-SunHiNeural' }}
         run: |
+          if [ -z "$FOLDER" ] && [ -f reel_request.txt ]; then read -r FOLDER OUT < reel_request.txt; fi
           if ! [[ "$FOLDER" =~ ^(queue|samples)/[A-Za-z0-9_./-]+$ && "$FOLDER" != *..* ]]; then echo "폴더 이름 확인"; exit 1; fi
           [ -z "$OUT" ] && OUT="${FOLDER%/}-reel"
           if ! [[ "$OUT" =~ ^(queue|samples)/[A-Za-z0-9_./-]+$ && "$OUT" != *..* ]]; then echo "출력 폴더 이름 확인"; exit 1; fi
