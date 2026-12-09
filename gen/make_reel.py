@@ -41,7 +41,7 @@ def clean(s):
 def auto_narration(post, n):
     """post.json 으로 장별 대사를 만든다 (reel.json 이 없을 때)."""
     lines = []
-    title = post.get('title_text') or clean(' '.join(post.get('title', [])))
+    title = clean(post.get('title_text') or ' '.join(post.get('title', [])))
     lines.append(title)
     for st in post.get('story', []):
         s = clean(st.get('head', ''))

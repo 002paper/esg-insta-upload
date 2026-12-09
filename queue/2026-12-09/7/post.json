@@ -86,7 +86,7 @@
   "day": 1,
   "slot": 7,
   "band": "저녁",
-  "publish_at": "2026-12-09T22:45:00+09:00",
+  "publish_at": "2026-12-09T23:00:00+09:00",
   "kind": "carousel",
   "cta": "A",
   "caption_type": "short",
@@ -98,7 +98,7 @@
     "#여행",
     "#지속가능성"
   ],
-  "title_text": "회사 출장 비행기표에 [[탄소값]]이 붙는다?",
+  "title_text": "회사 출장 비행기표에 탄소값이 붙는다?",
   "approved": true,
   "status": "scheduled",
   "count": 8

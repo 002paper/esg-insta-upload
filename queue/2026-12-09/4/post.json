@@ -85,7 +85,7 @@
   "day": 1,
   "slot": 4,
   "band": "저녁",
-  "publish_at": "2026-12-09T22:45:00+09:00",
+  "publish_at": "2026-12-09T22:25:00+09:00",
   "kind": "carousel",
   "cta": "A",
   "caption_type": "short",
@@ -97,7 +97,7 @@
     "#여행",
     "#지속가능성"
   ],
-  "title_text": "쓰레기 줍는 여행, [[왜]] 무료일까?",
+  "title_text": "쓰레기 줍는 여행, 왜 무료일까?",
   "approved": true,
   "status": "scheduled",
   "count": 8

@@ -73,7 +73,7 @@ def main():
         # 12-09 사용자 확정: 사진 배경 + 숫자형이 기본 디자인 (content 에 theme/style 이 있으면 그것 사용)
         'theme': c.get('theme', 'photo'), 'style': c.get('style', 'number'), 'cta': s['cta'],
         'caption_type': cap_type, 'hashtag_type': tag_type, 'hashtags': tags,
-        'title': c['title'], 'title_text': ' '.join(c['title']), 'approved': bool(a.approved), 'status': 'scheduled',
+        'title': c['title'], 'title_text': ' '.join(c['title']).replace('[[', '').replace(']]', ''), 'approved': bool(a.approved), 'status': 'scheduled',
     })
     # 요약 방식에 맞는 points 선택 (content 에 points_list / points_qa / points_number 가 있으면 사용)
     if c.get(f"points_{post['style']}"):
