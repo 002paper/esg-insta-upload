@@ -61,6 +61,9 @@ body{margin:0;background:var(--color-bg);padding:20px;font-family:var(--font-ant
 @container (max-width:980px){.eg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.eg-col.c3{grid-column:1/-1}}
 @container (max-width:640px){.eg-shell{flex-direction:column}.eg-side{flex-direction:row;padding:10px 16px;flex:0 0 auto;justify-content:flex-start}.eg-side .eg-spacer{display:none}.eg-grid{grid-template-columns:1fr}}
 
+.eg-posted-t td.ttl a{color:inherit;text-decoration:none;font-weight:600}.eg-posted-t td.ttl a:hover{text-decoration:underline}
+.eg-posted-t td.ttl small{display:block;color:var(--color-fg-muted);font-weight:400}.eg-posted-t td.na{color:var(--color-fg-muted)}
+.eg-posted-t td.when{white-space:nowrap}.eg-posted-t td.sc{font-weight:700}
 .eg [hidden]{display:none!important}
 .eg-refresh{background:linear-gradient(90deg,#84fab0,#8fd3f4);border:0;color:#1f2a3c;font-weight:600}
 .eg-updated{font-size:12px;color:var(--color-fg-muted)}
@@ -128,7 +131,13 @@ body{margin:0;background:var(--color-bg);padding:20px;font-family:var(--font-ant
       <p><span class="eg-badge" id="srcBadge">불러오는 중</span><span class="eg-sub">15일 게시 시간·디자인·게시글·해시태그 테스트 (2026-12-09 ~ 12-23)</span></p>
       <p class="eg-lede" data-read lang="ko">선택한 기간 기준, 반응이 가장 좋은 시간대는 <b data-draw="bestSlot" data-source="best" data-field="best_slot" data-row="0" class="dash-skeleton">—</b>, 디자인은 <b data-draw="bestDesign" data-source="best" data-field="best_design" data-row="0" class="dash-skeleton">—</b>이고, 이메일 문의 클릭은 누적 <b data-draw="kEmail2" data-source="kpis" data-field="email_taps" data-row="0" class="dash-skeleton">—</b>회입니다.</p>
     </header>
-    <section class="eg-card eg-pick" id="pick" data-v="home">
+    <section class="eg-card eg-posted" id="posted" data-v="home">
+      <div class="eg-pick-head"><div><h3>올린 콘텐츠 성과 <span class="eg-pick-date" id="postedCount"></span></h3>
+      <p class="eg-sub" id="postedNote">최신 게시물부터 보여줍니다. 제목을 누르면 인스타그램 게시물이 열립니다.</p></div></div>
+      <div class="eg-wrap"><table class="eg-table eg-posted-t"><thead><tr><th>게시</th><th>제목</th><th>디자인</th><th class="num">도달</th><th class="num">좋아요</th><th class="num">댓글</th><th class="num">저장</th><th class="num">공유</th><th class="num">프로필</th><th class="num">팔로우</th><th class="num">반응점수</th></tr></thead>
+      <tbody id="postedBody"><tr><td colspan="11" class="eg-empty">불러오는 중입니다.</td></tr></tbody></table></div>
+    </section>
+<section class="eg-card eg-pick" id="pick" data-v="home">
       <div class="eg-pick-head"><div><h3>게시할 주제 고르기 <span class="eg-pick-date" data-draw="pickDate"></span></h3>
       <p class="eg-sub" id="pickDesc">후보 중 3개를 고르면 자동 게시됩니다.</p></div>
       <div class="eg-pick-act"><span class="eg-pick-count" id="pickCount">0 / 3 선택</span><button class="eg-btn eg-go" id="pickGo" disabled>선택 확정하고 게시 예약</button></div></div>
@@ -294,7 +303,7 @@ dash.calc('bySlot', {
   inputs: ['posts'], title: '시간대별 평균', description: '시간대별 게시 수, 평균 도달, 평균 반응 점수.',
   fn: (posts) => d3.groups(posts, (r) => r.slot).map(([slot, rs]) => ({
     slot, posts: rs.length, avg_reach: Math.round(d3.mean(rs, (r) => +r.reach)),
-    score: +d3.mean(rs, (r) => (r.saves * 3 + r.shares * 3 + r.profile_visits * 4 + r.comments * 2 + +r.likes) / r.reach * 100).toFixed(1)
+    score: +(d3.mean(rs, (r) => r.reach > 0 ? (r.saves * 3 + r.shares * 3 + r.profile_visits * 4 + r.comments * 2 + +r.likes) / r.reach * 100 : undefined) || 0).toFixed(1)
   })).sort((a, b) => d3.ascending(a.slot, b.slot))
 });
 dash.calc('byDesign', {
@@ -303,9 +312,9 @@ dash.calc('byDesign', {
     const reach = d3.sum(rs, (r) => +r.reach), sum = (k) => d3.sum(rs, (r) => +r[k]);
     return { design, design_name: rs[0].design_name, posts: rs.length, saves: sum('saves'),
       avg_reach: Math.round(reach / rs.length),
-      save_rate: +(sum('saves') / reach * 100).toFixed(1), share_rate: +(sum('shares') / reach * 100).toFixed(1),
-      pv_rate: +(sum('profile_visits') / reach * 100).toFixed(1),
-      score: +d3.mean(rs, (r) => (r.saves * 3 + r.shares * 3 + r.profile_visits * 4 + r.comments * 2 + +r.likes) / r.reach * 100).toFixed(1) };
+      save_rate: reach ? +(sum('saves') / reach * 100).toFixed(1) : 0, share_rate: reach ? +(sum('shares') / reach * 100).toFixed(1) : 0,
+      pv_rate: reach ? +(sum('profile_visits') / reach * 100).toFixed(1) : 0,
+      score: +(d3.mean(rs, (r) => r.reach > 0 ? (r.saves * 3 + r.shares * 3 + r.profile_visits * 4 + r.comments * 2 + +r.likes) / r.reach * 100 : undefined) || 0).toFixed(1) };
   }).sort((a, b) => d3.ascending(a.design, b.design))
 });
 dash.calc('byTag', {
@@ -612,7 +621,7 @@ function readFile(inp,key){const fl=inp.files[0];if(!fl)return;fl.text().then(t=
   dash.set(files.posts||[],files.daily||[]);setBadge(true,'직접 불러온 데이터',`불러온 파일: ${Object.keys(files).join(', ')}`);});}
 $('#fPosts').addEventListener('change',e=>readFile(e.target,'posts'));
 $('#fDaily').addEventListener('change',e=>readFile(e.target,'daily'));
-$('#useGit').addEventListener('click',useGit); $('#reload').addEventListener('click',useGit);
+$('#useGit').addEventListener('click',useGit); $('#reload').addEventListener('click',()=>{useGit();loadPosted();});
 $$('.eg-seg').forEach(seg=>seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
   dash.filter(seg.dataset.filter,seg.dataset.filter==='days'?+b.dataset.val:b.dataset.val);}));
@@ -629,6 +638,49 @@ $$('.eg-nav').forEach(n=>n.addEventListener('click',()=>show(n.dataset.nav)));
 document.addEventListener('click',e=>{const tr=e.target.closest('tr[data-href]');if(tr)window.open(tr.dataset.href,'_blank','noopener');});
 let w=innerWidth; addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;dash.run();}});
 show('home'); useGit();
+
+// ---------- posted performance ----------
+async function loadPosted(){
+  const body=$('#postedBody');
+  for(const br of BRANCHES){
+    try{
+      const base=`https://raw.githubusercontent.com/${REPO}/${br}/data/`;
+      const get=(n,t)=>fetch(base+n+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?(t?r.text():r.json()):null).catch(()=>null);
+      const [pj,ins,csv]=await Promise.all([get('posts.json'),get('insights.json'),get('posts.csv',1)]);
+      if(!Array.isArray(pj)) continue;
+      const rows=csv?d3.csvParse(csv):[]; const byId={}; rows.forEach(r=>{byId[r.media_id||r.post_id]=r;});
+      const posted=pj.filter(p=>p.media_id||p.permalink).sort((a,b)=>String(b.published_at||b.publish_at).localeCompare(String(a.published_at||a.publish_at)));
+      body.replaceChildren();
+      $('#postedCount').textContent=posted.length?`${posted.length}개`:'';
+      if(!posted.length){const tr=document.createElement('tr');const td=document.createElement('td');td.colSpan=11;td.className='eg-empty';td.textContent='아직 게시된 콘텐츠가 없습니다.';tr.append(td);body.append(tr);return;}
+      let any=false;
+      for(const p of posted){
+        const c=byId[p.media_id]||byId[p.id]||{}; const m=(ins&&ins[p.media_id])||{};
+        const val=(a,b)=>{const v=m[a]; if(v!==null&&v!==undefined&&v!=='') return +v; const w=c[b||a]; return (w!==undefined&&w!=='')?+w:null;};
+        const k={reach:val('reach'),likes:val('likes'),comments:val('comments'),saves:val('saved','saves'),shares:val('shares'),pv:val('profile_visits'),fo:val('follows')};
+        if(k.reach!==null) any=true;
+        const sc=k.reach?((k.saves||0)*3+(k.shares||0)*3+(k.pv||0)*4+(k.comments||0)*2+(k.likes||0))/k.reach*100:null;
+        const tr=document.createElement('tr');
+        const td=(txt,cls)=>{const e=document.createElement('td');if(cls)e.className=cls;e.textContent=txt;tr.append(e);return e;};
+        const d=new Date(p.published_at?String(p.published_at).replace(/([+-]\d\d)(\d\d)$/,'$1:$2'):p.publish_at);
+        td(isNaN(d)?(p.date||''):d.toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Seoul'}),'when');
+        const t=td('','ttl'); const href=String(p.permalink||c.permalink||'');
+        const a=document.createElement(href.startsWith('https://')?'a':'span'); a.textContent=p.title||p.topic||p.id;
+        if(href.startsWith('https://')){a.href=href;a.target='_blank';a.rel='noopener';}
+        const sm=document.createElement('small'); sm.textContent=(p.topic&&p.topic!==p.title)?p.topic:''; t.append(a,sm);
+        td([c.design_name||c.design,c.summary_style].filter(Boolean).join(' · ')||'—');
+        for(const v of [k.reach,k.likes,k.comments,k.saves,k.shares,k.pv,k.fo]) td(v===null?'—':v.toLocaleString('ko-KR'),v===null?'num na':'num');
+        td(sc===null?'—':sc.toFixed(1),sc===null?'num na':'num sc');
+        body.append(tr);
+      }
+      $('#postedNote').textContent=any?'최신 게시물부터 보여줍니다. 제목을 누르면 인스타그램 게시물이 열립니다. 반응점수 = (저장×3+공유×3+프로필방문×4+댓글×2+좋아요)÷도달×100'
+        :'게시물은 올라갔지만 인사이트 숫자가 아직 수집되지 않아 —로 표시됩니다. 수집되면 자동으로 채워집니다.';
+      return;
+    }catch(e){}
+  }
+  body.replaceChildren(); const tr=document.createElement('tr');const td=document.createElement('td');td.colSpan=11;td.className='eg-empty';td.textContent='게시물 목록을 불러오지 못했습니다. 새로고침을 눌러 주세요.';tr.append(td);body.append(tr);
+}
+loadPosted();
 
 // ---------- topic pick ----------
 const pick={data:null,sel:[],branch:''};
@@ -707,12 +759,12 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209123331';
+const BUILD='20261209124128';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
-setInterval(()=>{useGit();loadPick();},60*60*1000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){checkVersion();useGit();loadPick();}});
+setInterval(()=>{useGit();loadPick();loadPosted();},60*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){checkVersion();useGit();loadPick();loadPosted();}});
 }
 
 </script></body></html>
