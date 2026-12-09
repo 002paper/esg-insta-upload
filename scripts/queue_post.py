@@ -66,20 +66,21 @@ def main():
     post.update({
         'id': f'{a.date}-{a.slot}', 'date': a.date, 'day': day, 'slot': a.slot, 'band': s['band'],
         'publish_at': f'{a.date}T{time}:00+09:00', 'kind': c.get('kind', 'carousel'),
-        'theme': s['theme'], 'style': s['style'], 'cta': s['cta'],
+        # 12-09 사용자 확정: 사진 배경 + 숫자형이 기본 디자인 (content 에 theme/style 이 있으면 그것 사용)
+        'theme': c.get('theme', 'photo'), 'style': c.get('style', 'number'), 'cta': s['cta'],
         'caption_type': cap_type, 'hashtag_type': tag_type, 'hashtags': tags,
         'title': c['title'], 'title_text': ' '.join(c['title']), 'approved': bool(a.approved), 'status': 'scheduled',
     })
     # 요약 방식에 맞는 points 선택 (content 에 points_list / points_qa / points_number 가 있으면 사용)
-    if c.get(f"points_{s['style']}"):
-        post['points'] = c[f"points_{s['style']}"]
+    if c.get(f"points_{post['style']}"):
+        post['points'] = c[f"points_{post['style']}"]
     for k in ['points_list', 'points_qa', 'points_number']:
         post.pop(k, None)
     pj = os.path.join(folder, 'post.json')
     json.dump(post, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     open(os.path.join(folder, 'caption.txt'), 'w', encoding='utf-8').write(caption + '\n')
     subprocess.run([sys.executable, os.path.join(ROOT, 'gen', 'make_carousel.py'), pj], check=True)
-    print(f"{a.date} {time} 슬롯{a.slot}: {s['theme']}/{s['style']}/CTA {s['cta']}/{cap_type}/{tag_type} 승인={post['approved']}")
+    print(f"{a.date} {time} 슬롯{a.slot}: {post['theme']}/{post['style']}/CTA {s['cta']}/{cap_type}/{tag_type} 승인={post['approved']}")
 
 
 if __name__ == '__main__':
