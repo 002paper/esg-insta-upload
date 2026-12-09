@@ -651,7 +651,7 @@ async function loadPosted(){
       if(!Array.isArray(pj)) continue;
       const rows=csv?d3.csvParse(csv):[]; const byId={}; rows.forEach(r=>{byId[r.media_id||r.post_id]=r;});
       const inCsv=(p)=>!rows.length||byId[p.media_id]||byId[p.id];
-      const posted=pj.filter(p=>(p.media_id||p.permalink)&&!p.deleted&&inCsv(p)).sort((a,b)=>String(b.published_at||b.publish_at).localeCompare(String(a.published_at||a.publish_at)));
+      const posted=pj.filter(p=>(p.media_id||p.permalink)&&!p.deleted&&p.status!=='deleted').sort((a,b)=>String(b.published_at||b.publish_at).localeCompare(String(a.published_at||a.publish_at)));
       body.replaceChildren();
       $('#postedCount').textContent=posted.length?`${posted.length}개`:'';
       if(!posted.length){const tr=document.createElement('tr');const td=document.createElement('td');td.colSpan=11;td.className='eg-empty';td.textContent='아직 게시된 콘텐츠가 없습니다.';tr.append(td);body.append(tr);return;}
@@ -771,7 +771,7 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209133049';
+const BUILD='20261209133458';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
