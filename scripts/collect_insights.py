@@ -62,6 +62,22 @@ def main():
         acc['daily'] = [d for d in acc['daily'] if d['date'] != today]
         acc['daily'].append({'date': today, **{k: info.get(k) for k in ['followers_count', 'follows_count', 'media_count']}})
         acc['username'] = info.get('username')
+        # 오늘 프로필 조회·이메일 버튼 탭 (계정 인사이트)
+        try:
+            since = int(dt.datetime.combine(now.date(), dt.time(), KST).timestamp())
+            r = ig.call('GET', f'{ig.UID}/insights', metric='profile_views', period='day', metric_type='total_value', since=since)
+            acc['daily'][-1]['profile_views'] = r['data'][0]['total_value']['value']
+        except (ig.ApiError, KeyError, IndexError):
+            pass
+        try:
+            r = ig.call('GET', f'{ig.UID}/insights', metric='profile_links_taps', period='day', metric_type='total_value',
+                        breakdown='contact_button_type', since=since)
+            taps = {}
+            for b in r['data'][0]['total_value'].get('breakdowns', [{}])[0].get('results', []):
+                taps[b['dimension_values'][0]] = b['value']
+            acc['daily'][-1]['email_taps'] = taps.get('EMAIL', 0)
+        except (ig.ApiError, KeyError, IndexError):
+            pass
         # 팔로워가 언제 접속하는지 (팔로워 100명 이상부터 제공)
         try:
             r = ig.call('GET', f'{ig.UID}/insights', metric='online_followers', period='lifetime')

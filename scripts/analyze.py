@@ -73,5 +73,35 @@ def main():
     print(json.dumps(summary.get('recommend', {}), ensure_ascii=False))
 
 
+DESIGN = {'olive': 'D1', 'navy': 'D2', 'terra': 'D3', 'mono': 'D4'}
+
+
+def export_csv():
+    """대시보드용 CSV: data/posts.csv, data/account_daily.csv"""
+    import csv
+    posts = load('data/posts.json', [])
+    ins = load('data/insights.json', {})
+    cols = ['date', 'post_id', 'media_id', 'slot', 'band', 'format', 'design', 'design_name', 'summary_style',
+            'cta', 'caption_style', 'hashtag_set', 'topic', 'reach', 'likes', 'comments', 'saves', 'shares',
+            'profile_visits', 'follows', 'permalink']
+    with open('data/posts.csv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f); w.writerow(cols)
+        for p in posts:
+            m = ins.get(p.get('media_id'), {})
+            w.writerow([p.get('date'), p.get('id'), p.get('media_id'), (p.get('publish_at') or '')[11:16], p.get('band'),
+                        '릴스' if p.get('kind') == 'reel' else '캐러셀', DESIGN.get(p.get('theme'), ''),
+                        LABEL.get(p.get('theme'), ''), LABEL.get(p.get('style'), ''), p.get('cta'),
+                        LABEL.get(p.get('caption_type'), ''), {'broad': 'H1 대형', 'niche': 'H2 니치'}.get(p.get('hashtag_type'), ''),
+                        p.get('topic') or p.get('title'), m.get('reach'), m.get('likes'), m.get('comments'), m.get('saved'),
+                        m.get('shares'), m.get('profile_visits'), m.get('follows'), p.get('permalink')])
+    acc = load('data/account.json', {'daily': []})
+    leads = load('data/leads.json', {})  # 실제 강의 문의 건수 (사용자가 알려주면 기록)
+    with open('data/account_daily.csv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f); w.writerow(['date', 'followers', 'profile_views', 'email_taps', 'lecture_inquiries'])
+        for d in acc['daily']:
+            w.writerow([d['date'], d.get('followers_count'), d.get('profile_views'), d.get('email_taps'), leads.get(d['date'], 0)])
+
+
 if __name__ == '__main__':
+    export_csv()
     main()
