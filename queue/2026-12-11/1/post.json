@@ -1,0 +1,105 @@
+{
+  "topic": "지리산권 ESG 가치여행 인증",
+  "source_url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2377927",
+  "tag": "ESG × TOURISM",
+  "title": [
+    "텀블러 쓰고 인증하면",
+    "[[상품권]]을 준다고?"
+  ],
+  "subtitle": "지리산권 ESG 가치여행 인증플랫폼",
+  "source": "출처 · 웹이코노미 (2026.12)",
+  "photos": {
+    "cover": "jiri_bridge",
+    "end": "pc_mountain_field"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "jiri_bridge",
+      "q": "어떤 프로그램인가요?",
+      "head": "지리산권 [[ESG 가치여행]]을 인증해요",
+      "body": [
+        "경상남도와 경남관광재단이 12월까지 운영해요.",
+        "하동·산청·함양·거창·합천·구례 6곳이 대상이에요."
+      ],
+      "num": "6개 지역"
+    },
+    {
+      "label": "무엇을?",
+      "photo": "pc_mountain_field",
+      "q": "무엇을 인증하나요?",
+      "head": "방문·친환경·지역 소비 [[3가지]]",
+      "body": [
+        "텀블러 쓰기, 쓰레기 줍기, 대중교통도 인증돼요.",
+        "지역 식당·숙소·체험을 이용해도 돼요."
+      ],
+      "num": "3가지"
+    },
+    {
+      "label": "어떻게?",
+      "photo": "jiri_bridge",
+      "q": "어떻게 인증해요?",
+      "head": "QR을 찍거나 [[GPS]]로 확인해요",
+      "body": [
+        "플랫폼에 가입하고 활동을 올리면 돼요.",
+        "관광지 약 300곳은 GPS로 방문을 확인해요."
+      ],
+      "num": "300곳"
+    },
+    {
+      "label": "혜택",
+      "photo": "pc_mountain_field",
+      "q": "무엇을 받나요?",
+      "head": "온누리상품권 [[최대 2만 원]]",
+      "body": [
+        "참여 실적에 따라 5천 원 또는 2만 원을 줘요.",
+        "추첨으로 기념품도 받아요."
+      ],
+      "num": "2만 원"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "jiri_bridge",
+      "q": "우리 관광지에는 어떤 의미일까요?",
+      "head": "착한 행동에 [[보상]]을 주는 설계",
+      "body": [
+        "친환경 실천이 지역 소비로 이어져요.",
+        "참여 기록이 곧 ESG 성과 데이터가 돼요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "착한 여행에",
+      "[[보상]]을 더하다"
+    ],
+    "items": [
+      "지리산권 6개 지역, 12월까지 운영",
+      "방문·친환경·지역 소비 3가지 인증",
+      "실적 따라 온누리상품권 최대 2만 원"
+    ]
+  },
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-11-1",
+  "date": "2026-12-11",
+  "day": 3,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2026-12-11T07:30:00+09:00",
+  "kind": "carousel",
+  "cta": "B",
+  "caption_type": "short",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#지속가능관광",
+    "#ESG여행",
+    "#가치여행",
+    "#경남여행",
+    "#ESG강의"
+  ],
+  "title_text": "텀블러 쓰고 인증하면 상품권을 준다고?",
+  "approved": true,
+  "status": "scheduled",
+  "count": 8
+}
