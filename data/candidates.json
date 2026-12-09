@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-09",
+ "slots": [
+  "18:00",
+  "20:00",
+  "21:30"
+ ],
+ "status": "open",
+ "items": [
+  {
+   "no": 1,
+   "title": "교토, 관광객 버스요금 360엔 이중요금제 확정 (주민 200엔)",
+   "summary": "오버투어리즘 대응 사례",
+   "source": "SoraNews24",
+   "url": "https://soranews24.com/2026/12/09/kyoto-officially-approves-dual-pricing-on-buses-tourists-to-pay-more-to-combat-overtourism",
+   "preview": "drafts/2026-12-09/1/preview.png",
+   "cover": "drafts/2026-12-09/1/slide_01.jpg"
+  },
+  {
+   "no": 2,
+   "title": "에어아시아, 2027년 1월부터 국제선 탄소 요금 의무 부과",
+   "summary": "여행비에 붙는 탄소 비용",
+   "source": "Travel PR News",
+   "url": "https://travelprnews.com/article/news-recap-4-december-2026-airasia-adds-carbon-charges-as-thailand-uses-weekday-deals-to-spread-travel-demand/",
+   "preview": "drafts/2026-12-09/2/preview.png",
+   "cover": "drafts/2026-12-09/2/slide_01.jpg"
+  },
+  {
+   "no": 3,
+   "title": "경북문화관광공사, 한국ESG대상 2년 연속 대상",
+   "summary": "관광 공공기관 ESG 경영 모범 사례",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612090717350479",
+   "preview": "drafts/2026-12-09/3/preview.png",
+   "cover": "drafts/2026-12-09/3/slide_01.jpg"
+  },
+  {
+   "no": 4,
+   "title": "강진군문화관광재단, 전남광주 ESG 대상",
+   "summary": "생태관광·소외계층 여행 프로그램",
+   "source": "전남뉴스",
+   "url": "https://www.jnnews.co.kr/news/view.php?idx=436665",
+   "preview": "drafts/2026-12-09/4/preview.png",
+   "cover": "drafts/2026-12-09/4/slide_01.jpg"
+  },
+  {
+   "no": 5,
+   "title": "그레나다 리조트, 그린글로브 최고등급 '플래티넘'",
+   "summary": "친환경 호텔 인증 읽는 법",
+   "source": "Caribbean Journal",
+   "url": "https://www.caribjournal.com/2026/12/08/grenada-green-globe/",
+   "preview": "drafts/2026-12-09/5/preview.png",
+   "cover": "drafts/2026-12-09/5/slide_01.jpg"
+  }
+ ]
+}
