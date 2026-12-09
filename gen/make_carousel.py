@@ -57,10 +57,10 @@ THEMES = {
 CTA = {
     'A': dict(tag='ESG LECTURE', title=['우리 조직에도', 'ESG 강의가', '필요하다면'],
               body=['관광·지역·기업 맞춤 ESG 강의와', '워크숍을 진행합니다.'],
-              action='프로필 → 이메일 버튼으로 바로 문의'),
+              action='프로필 → 연락처 버튼으로 바로 문의'),
     'B': dict(tag='CONTACT', title=['오늘 내용,', '우리 팀과', '함께 나눠볼까요?'],
               body=['임직원·공무원·관광업 종사자 대상', 'ESG 실무 강의 요청을 받고 있어요.'],
-              action='프로필의 [이메일] 버튼 한 번이면 끝'),
+              action='프로필의 [연락처] 버튼 한 번이면 끝'),
 }
 
 
@@ -269,7 +269,7 @@ class Deck:
         for s in c['title']:
             d.text((M, y), s, font=F(t['head'], 84), fill=t['light']); y += 110
         y = block(d, M, y + 30, c['body'], F(t['body'], 36), t['light'], W - 2 * M, 1.55) + 50
-        # 프로필 이메일 버튼 모양
+        # 프로필 연락처 버튼 모양
         d = self.card(im, (M, y, W - M, y + 330), t['light'], 41)
         d.ellipse((M + 50, y + 50, M + 160, y + 160), fill=t['bg'])
         d.text((M + 76, y + 70), 'ESG', font=F('k', 30), fill=t['light'])
@@ -281,7 +281,7 @@ class Deck:
         d.text((bx + bw / 2 - d.textlength('팔로우', font=F('b', 30)) / 2, by + 18), '팔로우', font=F('b', 30), fill=t['ink'])
         bx2 = bx + bw + 20
         d.rounded_rectangle((bx2, by, bx2 + bw, by + 76), radius=14, fill=t['bg'])
-        d.text((bx2 + bw / 2 - d.textlength('이메일', font=F('b', 30)) / 2, by + 18), '이메일', font=F('b', 30), fill=t['light'])
+        d.text((bx2 + bw / 2 - d.textlength('연락처', font=F('b', 30)) / 2, by + 18), '연락처', font=F('b', 30), fill=t['light'])
         # 손가락 대신 화살표 표시
         d.polygon([(bx2 + bw - 40, by + 100), (bx2 + bw - 60, by + 130), (bx2 + bw - 20, by + 130)], fill=t['bg'])
         d = ImageDraw.Draw(im)

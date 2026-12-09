@@ -27,7 +27,7 @@ TAIL = 1.5                                            # 마지막 장 여운(초
 VOICE = os.environ.get('REEL_VOICE', 'ko-KR-SunHiNeural')
 RATE = os.environ.get('REEL_RATE', '+15%')
 FD = '/usr/share/fonts/opentype/noto/'
-CTA_LINE = '우리 팀에도 이런 이야기가 필요하다면, 프로필의 이메일 버튼으로 ESG 강의를 요청해 주세요.'
+CTA_LINE = '우리 팀에도 이런 이야기가 필요하다면, 프로필의 연락처 버튼으로 ESG 강의를 요청해 주세요.'
 
 
 def font(size):

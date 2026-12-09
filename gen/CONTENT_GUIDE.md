@@ -28,3 +28,6 @@
 - 슬라이드당 2문장 이내, 강조 단어는 [[단어]] (연두색)
 - 사진: 주제마다 Unsplash 무료 사진(Unsplash+ 제외)을 고르고 fetch-photos.yml 로 assets/photos/<이름>.jpg 에 저장
   - content 에 photos: {cover, end}, story[i].photo 로 지정. 사진이 없으면 어두운 단색 배경이 들어감
+
+## CTA 문구 (2026-12-09 사용자 규칙)
+- 마지막 장·릴스 나레이션·캡션 모두 "프로필 → 연락처 버튼"으로 안내. 인스타에는 "이메일 버튼"이 없음.

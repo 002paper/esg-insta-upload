@@ -13,8 +13,8 @@ import argparse, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CTA_LINE = {
-    'A': '📩 기업·기관·지자체 ESG 강의와 워크숍 문의는 프로필의 [이메일] 버튼으로 바로 보내주세요.',
-    'B': '📩 우리 팀에도 이런 이야기가 필요하다면, 프로필 [이메일] 버튼으로 ESG 강의를 요청해 주세요.',
+    'A': '📩 기업·기관·지자체 ESG 강의와 워크숍 문의는 프로필의 [연락처] 버튼으로 바로 보내주세요.',
+    'B': '📩 우리 팀에도 이런 이야기가 필요하다면, 프로필 [연락처] 버튼으로 ESG 강의를 요청해 주세요.',
 }
 DEFAULT_TAGS = {
     'broad': ['#ESG', '#지속가능성', '#친환경', '#여행', '#환경'],
