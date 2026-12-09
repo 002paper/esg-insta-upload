@@ -13,6 +13,19 @@ def load(p, default):
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else default
 
 
+ERRS = []
+
+
+def basic(mid):
+    # 인사이트 권한 없이도 되는 기본값 (좋아요·댓글)
+    try:
+        r = ig.call('GET', mid, fields='like_count,comments_count')
+        return {'likes': r.get('like_count'), 'comments': r.get('comments_count')}
+    except ig.ApiError as e:
+        ERRS.append(f'기본값 {mid}: {e}')
+        return {}
+
+
 def media_insights(mid):
     out = {}
     try:
@@ -20,8 +33,8 @@ def media_insights(mid):
         for m in r.get('data', []):
             out[m['name']] = m['values'][0]['value'] if m.get('values') else m.get('total_value', {}).get('value')
         return out
-    except ig.ApiError:
-        pass
+    except ig.ApiError as e:
+        ERRS.append(f'인사이트 {mid}: {e}')
     for m in METRICS:  # 지원 안 하는 지표가 섞이면 하나씩
         try:
             r = ig.call('GET', f'{mid}/insights', metric=m)
@@ -46,13 +59,16 @@ def main():
         if mid in ins and age_h > 24 * 7 + 12:
             continue
         m = media_insights(mid)
+        for k, v in basic(mid).items():
+            if m.get(k) is None:
+                m[k] = v
         m['age_hours'] = round(age_h, 1)
         m['updated_at'] = now.isoformat(timespec='minutes')
         hist = ins.get(mid, {}).get('history', [])
         hist.append({k: m.get(k) for k in ['age_hours', 'reach', 'saved', 'shares', 'profile_visits', 'follows']})
         m['history'] = hist[-60:]
         ins[mid] = m
-        print(p.get('id'), m.get('reach'), '도달')
+        print(p.get('id'), '도달', m.get('reach'), '좋아요', m.get('likes'), '댓글', m.get('comments'))
     json.dump(ins, open('data/insights.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
     acc = load('data/account.json', {'daily': []})
@@ -86,6 +102,8 @@ def main():
             pass
     except ig.ApiError as e:
         print('계정 지표 실패:', e)
+    for e in ERRS[:5]:
+        print('오류:', e)
     json.dump(acc, open('data/account.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
