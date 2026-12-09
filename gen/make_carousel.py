@@ -118,6 +118,8 @@ def fit_title(d, items, kind, size, maxw, minsize=48):
 
 class Deck:
     def __init__(self, post):
+        if isinstance(post.get('title'), str):
+            post['title'] = [post['title']]
         self.p = post
         self.t = THEMES[post.get('theme', 'olive')]
         self.style = post.get('style', 'list')
@@ -286,7 +288,57 @@ class Deck:
         d.text((M, y + 370), c['action'], font=F('b', 36), fill=t['light'])
         return im
 
+    def story_slide(self, n, total, i, st, dark):
+        """이야기형 장: 단계 라벨 + 완결된 문장 제목 + 설명. 요약 방식(style)에 따라 표현만 바뀜."""
+        t = self.t
+        im = self.canvas(dark, 10 + i); d = ImageDraw.Draw(im)
+        self.chrome(d, n, total, dark)
+        tc = t['light'] if dark else t['ink']
+        sc = t['light'] if dark else t['soft']
+        ac = t['light'] if dark else t['accent']
+        if not dark:  # 밝은 장 본문은 더 진하게 (가독성)
+            sc = tuple(int(a * 0.7 + b * 0.3) for a, b in zip(t['ink'], t['soft']))
+        label = st.get('label', f'{i + 1}')
+        self.pill(d, M, 170, f'{i + 1:02d}  {label}', ac)
+        maxw = W - 2 * M
+        probe = ImageDraw.Draw(Image.new('RGB', (W, H)))
+
+        def body(dr, y):
+            y0 = y
+            if self.style == 'number' and st.get('num'):
+                fo = fit_title(dr, [st['num']], 'k', 200, maxw, 90)
+                dr.text((M - 4, y - int(fo.size * 0.18)), st['num'], font=fo, fill=ac)
+                y += int(fo.size * 1.05)
+                dr.line((M, y, W - M, y), fill=sc, width=2)
+                y += 40
+            head = st['q'] if self.style == 'qa' and st.get('q') else st['head']
+            if self.style == 'qa' and st.get('q'):
+                dr.text((M, y), 'Q.', font=F('k', 56), fill=ac)
+                y = block(dr, M + 90, y, [head], F(t['head'], 54), tc, maxw - 90, 1.35) + 36
+                dr.text((M, y - 2), 'A.', font=F('k', 56), fill=ac)
+                y = block(dr, M + 90, y + 6, st['body'], F(t['body'], 38), sc, maxw - 90, 1.62)
+            else:
+                y = block(dr, M, y, [head], F(t['head'], 60), tc, maxw, 1.32) + 40
+                dr.line((M, y, M + 110, y), fill=ac, width=6)
+                y = block(dr, M, y + 46, st['body'], F(t['body'], 38), sc, maxw, 1.62)
+            return y - y0
+
+        h = body(probe, 0)
+        body(d, max(270, 250 + (1200 - 250 - h) // 2 - 30))
+        return im
+
     def build(self):
+        if self.p.get('story'):
+            story = self.p['story'][:6]
+            has_tk = bool(self.p.get('takeaway'))
+            total = 1 + len(story) + (1 if has_tk else 0) + 1
+            slides = [self.cover(1, total)]
+            for i, st in enumerate(story):
+                slides.append(self.story_slide(2 + i, total, i, st, dark=(i % 2 == 0)))
+            if has_tk:
+                slides.append(self.takeaway(total - 1, total))
+            slides.append(self.cta(total, total))
+            return slides
         pts = self.p.get('points', [])[:5]
         total = 2 + len(pts) + 1 + 1
         slides = [self.cover(1, total), self.summary(2, total)]

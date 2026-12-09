@@ -50,7 +50,7 @@ def main():
         base = f'https://raw.githubusercontent.com/{REPO}/{SHA}/{folder}/'
         urls = [f'{base}slide_{i:02d}.jpg' for i in range(1, n + 1)]
         caption = open(f'{folder}/caption.txt', encoding='utf-8').read().strip()
-        print(f'{folder}: "{post.get("title")}" 게시 ({n}장, 예약 {post["publish_at"]})')
+        print(f'{folder}: "{post.get("title_text") or post.get("title")}" 게시 ({n}장, 예약 {post["publish_at"]})')
         if DRY:
             print('  --dry-run 이라 게시하지 않음')
             continue
@@ -68,7 +68,7 @@ def main():
         save(p, post)
         db.append({k: post.get(k) for k in [
             'id', 'date', 'day', 'slot', 'band', 'publish_at', 'published_at', 'media_id', 'permalink', 'kind',
-            'title', 'topic', 'theme', 'style', 'cta', 'caption_type', 'hashtag_type', 'hashtags', 'count']})
+            'title_text', 'topic', 'theme', 'style', 'cta', 'caption_type', 'hashtag_type', 'hashtags', 'count']})
         print('  완료:', link)
         did += 1
     save(db_path, db)
