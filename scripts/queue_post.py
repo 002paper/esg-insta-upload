@@ -23,6 +23,10 @@ DEFAULT_TAGS = {
 
 
 def plan_slot(date, slot):
+    # 하루 4개 이상일 때: 4번째부터는 1~3번 슬롯의 테스트 조건을 돌려 쓴다
+    if slot > 3:
+        day, s = plan_slot(date, (slot - 1) % 3 + 1)
+        return day, dict(s, slot=slot)
     for f in ['plan/schedule.json', 'plan/final.json']:
         p = os.path.join(ROOT, f)
         if not os.path.exists(p):
