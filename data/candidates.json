@@ -89,7 +89,7 @@
    "time": "21:30"
   }
  ],
- "status": "open",
+ "status": "selected",
  "items": [
   {
    "no": 1,
@@ -441,5 +441,28 @@
    "source": "Travel And Tour World",
    "url": "https://www.travelandtourworld.com/news/article/japan-to-triple-departure-tax-in-2026-a-fiscal-shift-to-combat-overtourism-and-fund-regional-sustainability-for-international-travellers/"
   }
+ ],
+ "selected": [
+  3,
+  1,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12,
+  13,
+  15,
+  14,
+  18,
+  19,
+  20,
+  21,
+  23,
+  25,
+  28,
+  32,
+  44
  ]
 }
