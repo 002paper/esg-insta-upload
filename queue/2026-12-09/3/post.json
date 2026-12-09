@@ -41,8 +41,8 @@
     "#교토",
     "#지속가능성"
   ],
-  "approved": true,
-  "status": "scheduled",
+  "approved": false,
+  "status": "held",
   "points": [
     {
       "num": "360엔",
@@ -69,5 +69,6 @@
       ]
     }
   ],
-  "count": 7
+  "count": 7,
+  "hold_reason": "내용 품질 문제로 보류(사용자 지적 12-09 21:14)"
 }
