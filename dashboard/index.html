@@ -61,6 +61,7 @@ body{margin:0;background:var(--color-bg);padding:20px;font-family:var(--font-ant
 @container (max-width:980px){.eg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.eg-col.c3{grid-column:1/-1}}
 @container (max-width:640px){.eg-shell{flex-direction:column}.eg-side{flex-direction:row;padding:10px 16px;flex:0 0 auto;justify-content:flex-start}.eg-side .eg-spacer{display:none}.eg-grid{grid-template-columns:1fr}}
 
+.eg-pick.eg-pick-done-card{padding-top:14px;padding-bottom:14px}.eg-pick.eg-pick-done-card .eg-pick-head{margin:0}
 .eg-posted-t td.ttl a{color:inherit;text-decoration:none;font-weight:600}.eg-posted-t td.ttl a:hover{text-decoration:underline}
 .eg-posted-t td.ttl small{display:block;color:var(--color-fg-muted);font-weight:400}.eg-posted-t td.na{color:var(--color-fg-muted)}
 .eg-posted-t td.when{white-space:nowrap}.eg-posted-t td.sc{font-weight:700}
@@ -649,7 +650,8 @@ async function loadPosted(){
       const [pj,ins,csv]=await Promise.all([get('posts.json'),get('insights.json'),get('posts.csv',1)]);
       if(!Array.isArray(pj)) continue;
       const rows=csv?d3.csvParse(csv):[]; const byId={}; rows.forEach(r=>{byId[r.media_id||r.post_id]=r;});
-      const posted=pj.filter(p=>p.media_id||p.permalink).sort((a,b)=>String(b.published_at||b.publish_at).localeCompare(String(a.published_at||a.publish_at)));
+      const inCsv=(p)=>!rows.length||byId[p.media_id]||byId[p.id];
+      const posted=pj.filter(p=>(p.media_id||p.permalink)&&!p.deleted&&inCsv(p)).sort((a,b)=>String(b.published_at||b.publish_at).localeCompare(String(a.published_at||a.publish_at)));
       body.replaceChildren();
       $('#postedCount').textContent=posted.length?`${posted.length}개`:'';
       if(!posted.length){const tr=document.createElement('tr');const td=document.createElement('td');td.colSpan=11;td.className='eg-empty';td.textContent='아직 게시된 콘텐츠가 없습니다.';tr.append(td);body.append(tr);return;}
@@ -665,10 +667,11 @@ async function loadPosted(){
         const d=new Date(p.published_at?String(p.published_at).replace(/([+-]\d\d)(\d\d)$/,'$1:$2'):p.publish_at);
         td(isNaN(d)?(p.date||''):d.toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Seoul'}),'when');
         const t=td('','ttl'); const href=String(p.permalink||c.permalink||'');
-        const a=document.createElement(href.startsWith('https://')?'a':'span'); a.textContent=p.title||p.topic||p.id;
+        const a=document.createElement(href.startsWith('https://')?'a':'span'); a.textContent=p.title||p.title_text||p.topic||p.id;
         if(href.startsWith('https://')){a.href=href;a.target='_blank';a.rel='noopener';}
-        const sm=document.createElement('small'); sm.textContent=(p.topic&&p.topic!==p.title)?p.topic:''; t.append(a,sm);
-        td(p.kind==='reel'?'릴스(숏폼)':([c.design_name||c.design,c.summary_style].filter(Boolean).join(' · ')||'—'));
+        const sm=document.createElement('small'); sm.textContent=(p.topic&&p.topic!==(p.title||p.title_text))?p.topic:''; t.append(a,sm);
+        const TH={olive:'올리브 종이',navy:'딥네이비·민트',terracotta:'테라코타',mono:'흑백 미니멀',photo:'사진 배경'},ST={list:'리스트형',qa:'Q&A형',number:'숫자 카드형'};
+        td(p.kind==='reel'?'릴스(숏폼)':([c.design_name||TH[p.theme]||c.design||p.theme,c.summary_style||ST[p.style]||p.style].filter(Boolean).join(' · ')||'—'));
         for(const v of [k.reach,k.likes,k.comments,k.saves,k.shares,k.pv,k.fo]) td(v===null?'—':v.toLocaleString('ko-KR'),v===null?'num na':'num');
         td(sc===null?'—':sc.toFixed(1),sc===null?'num na':'num sc');
         body.append(tr);
@@ -702,6 +705,12 @@ function renderPick(){
   $('#pickDesc').textContent=m.weekly?`이번 주 후보 ${c.items.length}개 중 ${m.need}개(하루 3개 × ${Math.ceil(m.need/3)}일)를 고르면, 고른 순서대로 일정에 배정되고 캐러셀이 만들어져 자동 게시됩니다.`:`후보 ${c.items.length}개 중 ${m.need}개를 고르면, 고른 순서대로 아래 시간에 캐러셀이 만들어져 자동 게시됩니다.`;
   $$('[data-draw="pickDate"]').forEach(e=>e.textContent=m.weekly?`${(m.sched[0]||{}).date||''} ~ ${(m.sched[m.sched.length-1]||{}).date||''}`:`${c.date||''} · 게시 시간 ${m.sched.map(x=>x.time).join(', ')}`);
   const done=c.status==='selected';
+  const pk=$('#pick'); pk.classList.toggle('eg-pick-done-card',done);
+  [$('#pickList'),$('#pickGo'),$('#pickNote'),$('#pickWarn')].forEach(e=>{if(e&&done)e.hidden=true; else if(e&&e.id!=='pickWarn')e.hidden=false;});
+  if(done){const n=(Array.isArray(c.selected)?c.selected.length:pick.sel.length)||m.need;
+    $('#pickDesc').textContent=`${m.weekly?'이번 주':'오늘'} 주제 ${n}개 선택 완료 · ${c.build&&c.build!=='done'?'캐러셀 만드는 중':'게시 예약 완료'}. 다음 후보가 올라오면 여기에 다시 나타납니다.`;
+    $('#pickCount').textContent=''; try{localStorage.removeItem(SK(m.id));}catch(e){}
+    return;}
   c.items.forEach(it=>{
     const b=document.createElement('button'); b.type='button'; const idx=pick.sel.indexOf(it.no);
     b.className='eg-cand'+(idx>=0?' on':''); if(done)b.disabled=true;
@@ -762,7 +771,7 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209132019';
+const BUILD='20261209133049';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
