@@ -151,8 +151,8 @@ body{margin:0;background:var(--color-bg);padding:20px;font-family:var(--font-ant
       <button class="eg-btn eg-refresh" id="reload">⟳ 데이터 새로고침</button><span class="eg-updated" id="updatedAt"></span>
     </div>
     <section class="eg-card eg-datapanel" id="datapanel" hidden>
-      <div class="eg-tok"><h3>깃허브 연결 (처음 한 번만) <span id="tokState"></span></h3>
-      <p class="eg-sub">주제 선택을 자동으로 예약하려면 이 PC의 대시보드가 깃허브에 글을 남길 수 있어야 합니다. 아래 순서로 한 번만 연결하면 됩니다.</p>
+      <div class="eg-tok"><h3>깃허브 자동 연결 (선택 사항) <span id="tokState"></span></h3>
+      <p class="eg-sub">연결하지 않아도 주제 선택은 됩니다(확정하면 깃허브 창이 열리고 Create 한 번). 그 클릭까지 없애고 싶을 때만 아래 순서로 한 번 연결하세요.</p>
       <ol class="eg-steps"><li><a href="https://github.com/settings/personal-access-tokens/new?name=ESG%20dashboard&amp;description=ESG%20dashboard%20topic%20pick&amp;issues=write" target="_blank" rel="noopener">깃허브 토큰 만들기 화면 열기</a></li>
       <li>Repository access에서 Only select repositories → esg-insta-upload 선택</li>
       <li>Permissions에서 Issues를 Read and write로 (다른 권한은 그대로)</li>
@@ -690,7 +690,10 @@ function pickMeta(c){
   const id=c.id||c.date; const weekly=c.mode==='weekly'||need>3;
   return {need,sched,id,weekly};
 }
-function slotLabel(m,i){const s=m.sched[i]; if(!s) return (i+1)+'번째'; return m.weekly?`${(s.date||'').slice(5).replace('-','/')} ${s.time||''}`:(s.time||'');}
+const SK=(id)=>'egPickSel:'+id;
+function saveSel(){try{if(pick.data)localStorage.setItem(SK(pickMeta(pick.data).id),JSON.stringify(pick.sel));}catch(e){}}
+function loadSel(id){try{const v=JSON.parse(localStorage.getItem(SK(id))||'[]');return Array.isArray(v)?v:[];}catch(e){return [];}}
+function slotLabel(m,i){const s=m.sched[i]; if(!s) return m.weekly?'추가 일정':(i+1)+'번째'; return m.weekly?`${(s.date||'').slice(5).replace('-','/')} ${s.time||''}`:(s.time||'');}
 function renderPick(){
   const list=$('#pickList'); list.replaceChildren();
   const c=pick.data;
@@ -715,18 +718,18 @@ function renderPick(){
     src.append((it.source||'').replace(/^출처\s*·\s*/,''));
     side.appendChild(src);
     b.append(ck,no,body,side);
-    b.addEventListener('click',()=>{const i=pick.sel.indexOf(it.no); if(i>=0)pick.sel.splice(i,1); else if(pick.sel.length<m.need)pick.sel.push(it.no); renderPick();});
+    b.addEventListener('click',()=>{const i=pick.sel.indexOf(it.no); if(i>=0)pick.sel.splice(i,1); else if(m.weekly||pick.sel.length<m.need)pick.sel.push(it.no); saveSel(); renderPick();});
     list.appendChild(b);
   });
-  $('#pickCount').textContent=done?(c.build&&c.build!=='done'?'선택 완료 · 캐러셀 제작 중':'예약 완료'):pick.sel.length+' / '+m.need+' 선택';
+  $('#pickCount').textContent=done?(c.build&&c.build!=='done'?'선택 완료 · 캐러셀 제작 중':'예약 완료'):pick.sel.length+' / '+m.need+' 선택'+(pick.sel.length<m.need?` · ${m.need-pick.sel.length}개 더 골라 주세요`:pick.sel.length>m.need?` · ${pick.sel.length-m.need}개 추가(하루 4개 이상으로 일정 늘림)`:'');
   if(pick.sent&&!done)return;
-  $('#pickGo').disabled=done||pick.sel.length!==m.need; $('#pickGo').textContent=done?'선택 완료':'선택 확정하고 게시 예약';
+  $('#pickGo').disabled=done||pick.sel.length<m.need; $('#pickGo').textContent=done?'선택 완료':'선택 확정하고 게시 예약';
 }
 async function loadPick(){
   for(const br of BRANCHES){
     try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/${br}/data/candidates.json?t=${Date.now()}`,{cache:'no-store'}); if(!r.ok)continue;
       const j=await r.json(); try{const id=j.id||j.date; const r2=await fetch(`https://raw.githubusercontent.com/${REPO}/${br}/data/candidates/${id}.json?t=${Date.now()}`,{cache:'no-store'}); if(r2.ok){const d=await r2.json(); if(d.status)j.status=d.status; if(Array.isArray(d.selected))j.selected=d.selected; if(d.build)j.build=d.build;}}catch(e){}
-      if(!pick.data||(pick.data.id||pick.data.date)!==(j.id||j.date))pick.sel=[]; pick.data=j; pick.branch=br; if(j.status==='selected'&&Array.isArray(j.selected))pick.sel=j.selected.slice(); renderPick(); return;}catch(e){}
+      if(!pick.data||(pick.data.id||pick.data.date)!==(j.id||j.date))pick.sel=loadSel(j.id||j.date); pick.data=j; pick.branch=br; if(j.status==='selected'&&Array.isArray(j.selected))pick.sel=j.selected.slice(); renderPick(); return;}catch(e){}
   }
   pick.data=null; renderPick();
 }
@@ -738,12 +741,12 @@ $('#tokSave').addEventListener('click',()=>{const v=$('#tokInput').value.trim();
 $('#tokClear').addEventListener('click',()=>{setTok('');tokState();});
 tokState();
 async function sendPick(){
-  if(!pick.data)return; const m=pickMeta(pick.data); if(pick.sel.length!==m.need)return;
+  if(!pick.data)return; const m=pickMeta(pick.data); if(pick.sel.length<m.need){$('#pickNote').className='eg-pick-warn';$('#pickNote').textContent=`${m.need-pick.sel.length}개 더 골라 주세요.`;return;}
   const nums=pick.sel.join(','), date=m.id;
   const lines=pick.sel.map((n,i)=>{const it=pick.data.items.find(x=>x.no===n)||{};return `- ${slotLabel(m,i)} 후보 ${n}: ${it.title||''}`;});
   const title=`[선택] ${date}: ${nums}`, body=`SELECT ${date} ${nums}\n\n${lines.join('\n')}\n\n(대시보드에서 보냄)`;
   const note=$('#pickNote'); const tok=getTok();
-  if(!tok){note.className='eg-pick-warn';note.textContent='처음 한 번만 깃허브 연결이 필요합니다. 왼쪽 "데이터" 메뉴에서 연결해 주세요.';show('data');return;}
+  if(!tok){const u=`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;window.open(u,'_blank','noopener');note.className='eg-pick-done';note.textContent='깃허브 창이 열렸습니다. 초록색 "Create" 버튼만 누르면 예약됩니다. (고른 내용은 이 PC에 저장돼 있어요)';pick.sent=false;setTimeout(loadPick,120000);return;}
   $('#pickGo').disabled=true; $('#pickGo').textContent='예약 보내는 중…';
   try{
     const r=await fetch(`https://api.github.com/repos/${REPO}/issues`,{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({title,body})});
@@ -759,7 +762,7 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209124128';
+const BUILD='20261209130945';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
