@@ -503,12 +503,12 @@ dash.draw('slotProg', (el) => {
 // ---------- line ----------
 dash.draw('lineReach', (el) => {
   if (egState(el, ['dailyReach']) !== 'ok') return;
-  const rows = dash.data('dailyReach').data.map((r) => ({ ...r, d: d3.utcParse('%Y-%m-%d')(r.date) }));
+  const rows = dash.data('dailyReach').data.map((r) => ({ ...r, d: d3.utcParse('%Y-%m-%d')(String(r.date||'').slice(0,10)) })).filter((r) => r.d);
   el.replaceChildren();
   const W = el.clientWidth || 300, H = 180, m = { t: 10, r: 10, b: 22, l: 38 };
   const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', '일별 도달 추이');
   const x = d3.scaleUtc(d3.extent(rows, (r) => r.d), [m.l, W - m.r]);
-  const y = d3.scaleLinear([0, d3.max(rows, (r) => r.reach) * 1.1], [H - m.b, m.t]).nice();
+  const y = d3.scaleLinear([0, (d3.max(rows, (r) => r.reach) || 1) * 1.1], [H - m.b, m.t]).nice();
   svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 80))).tickFormat(d3.utcFormat('%m/%d')));
   svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').style('stroke-dasharray', '2,3'));
   const fill = egGrad(svg, 'egLineA', ['#ff684a', 'rgba(251,194,235,0)'], true);
@@ -800,7 +800,7 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209134652';
+const BUILD='20261209134748';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
