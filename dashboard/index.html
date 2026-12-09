@@ -62,6 +62,8 @@ body{margin:0;background:var(--color-bg);padding:20px;font-family:var(--font-ant
 @container (max-width:640px){.eg-shell{flex-direction:column}.eg-side{flex-direction:row;padding:10px 16px;flex:0 0 auto;justify-content:flex-start}.eg-side .eg-spacer{display:none}.eg-grid{grid-template-columns:1fr}}
 
 .eg [hidden]{display:none!important}
+.eg-refresh{background:linear-gradient(90deg,#84fab0,#8fd3f4);border:0;color:#1f2a3c;font-weight:600}
+.eg-updated{font-size:12px;color:var(--color-fg-muted)}
 .eg-pick{margin-bottom:var(--cds-gap-lg);border:2px solid #b9a7e6}
 .eg-pick-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:flex-start}
 .eg-pick-date{font-weight:400;color:var(--color-fg-muted);font-size:13px;margin-left:6px}
@@ -137,7 +139,7 @@ body{margin:0;background:var(--color-bg);padding:20px;font-family:var(--font-ant
 <div class="eg-tools" id="tools">
       <div class="eg-seg" data-filter="days"><button data-val="7">최근 7일</button><button data-val="15">15일</button><button data-val="0" class="on">전체</button></div>
       <div class="eg-seg" data-filter="format"><button data-val="" class="on">전체</button><button data-val="캐러셀">캐러셀</button><button data-val="릴스">릴스</button></div>
-      <button class="eg-btn" id="reload">새로고침</button>
+      <button class="eg-btn eg-refresh" id="reload">⟳ 데이터 새로고침</button><span class="eg-updated" id="updatedAt"></span>
     </div>
     <section class="eg-card eg-datapanel" id="datapanel" hidden>
       <div class="eg-tok"><h3>깃허브 연결 (처음 한 번만) <span id="tokState"></span></h3>
@@ -589,6 +591,7 @@ const REPO='002paper/esg-insta-upload', BRANCHES=['main','claude/project-thread-
 const $=(s)=>document.querySelector(s), $$=(s)=>document.querySelectorAll(s);
 function setBadge(real,text,note){const b=$('#srcBadge');b.textContent=text;b.classList.toggle('real',real);$('#srcNote').textContent=note;}
 function noData(note){dash.set([],[]);setBadge(false,'실제 데이터 · 아직 게시물 없음',note);}
+function stamp(){const e=$('#updatedAt'); if(e) e.textContent='마지막 갱신 '+new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'})+' · 1시간마다 자동';}
 async function useGit(){
   setBadge(false,'불러오는 중','깃허브에서 데이터를 읽는 중입니다.');
   for(const br of BRANCHES){
@@ -596,7 +599,7 @@ async function useGit(){
       const base=`https://raw.githubusercontent.com/${REPO}/${br}/data/`;
       const [p,d]=await Promise.all(['posts.csv','account_daily.csv'].map(n=>fetch(base+n+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.text();})));
       const posts=d3.csvParse(p), daily=d3.csvParse(d);
-      dash.set(posts,daily);
+      dash.set(posts,daily); stamp();
       if(posts.length){setBadge(true,'실제 데이터',`깃허브(${br}) · 게시물 ${posts.length}개 · ${new Date().toLocaleString('ko-KR')} 불러옴`);}
       else{setBadge(false,'실제 데이터 · 아직 게시물 없음',`깃허브(${br})에 연결됐지만 아직 게시된 글이 없습니다. 첫 게시(오늘 18:00) 후 인사이트가 수집되면 숫자가 채워집니다.`);}
       return;
@@ -704,11 +707,11 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209084438';
+const BUILD='20261209123331';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
-setInterval(()=>{useGit();loadPick();},10*60*1000);
+setInterval(()=>{useGit();loadPick();},60*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){checkVersion();useGit();loadPick();}});
 }
 
