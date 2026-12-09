@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "publish_date": "2026-12-09",
  "pick": 3,
- "status": "open",
+ "status": "selected",
  "slots": [
   "18:00",
   "20:00",
@@ -635,5 +635,10 @@
     ]
    }
   }
+ ],
+ "selected": [
+  2,
+  4,
+  1
  ]
 }

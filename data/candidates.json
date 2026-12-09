@@ -5,7 +5,7 @@
   "20:00",
   "21:30"
  ],
- "status": "open",
+ "status": "selected",
  "items": [
   {
    "no": 1,
@@ -52,5 +52,10 @@
    "preview": "drafts/2026-12-09/5/preview.png",
    "cover": "drafts/2026-12-09/5/slide_01.jpg"
   }
+ ],
+ "selected": [
+  2,
+  4,
+  1
  ]
 }
