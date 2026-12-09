@@ -43,6 +43,7 @@ jobs:
           if [ -z "$FOLDER" ] && [ -f reel_request.txt ]; then read -r FOLDER OUT < reel_request.txt; fi
           if ! [[ "$FOLDER" =~ ^(queue|samples)/[A-Za-z0-9_./-]+$ && "$FOLDER" != *..* ]]; then echo "폴더 이름 확인"; exit 1; fi
           [ -z "$OUT" ] && OUT="${FOLDER%/}-reel"
+          if [ "${{ github.event_name }}" = push ] && [ -f "$OUT/reel.mp4" ] && ! grep -q force reel_request.txt; then echo "이미 있음: $OUT (다시 만들려면 force)"; echo "OUT=$OUT" >> "$GITHUB_ENV"; exit 0; fi
           if ! [[ "$OUT" =~ ^(queue|samples)/[A-Za-z0-9_./-]+$ && "$OUT" != *..* ]]; then echo "출력 폴더 이름 확인"; exit 1; fi
           python3 gen/make_reel.py "$FOLDER" "$OUT"
           echo "OUT=$OUT" >> "$GITHUB_ENV"
