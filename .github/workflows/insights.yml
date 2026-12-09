@@ -1,9 +1,9 @@
 name: 반응 수집·분석
 
-# 한국시간 06:50, 14:50, 23:50 에 게시물 반응을 모으고 분석한다.
+# 매시간 게시물 반응을 모으고 분석한다.
 on:
   schedule:
-    - cron: "50 21,5,14 * * *"
+    - cron: "50 * * * *"
   workflow_dispatch:
 
 permissions:
