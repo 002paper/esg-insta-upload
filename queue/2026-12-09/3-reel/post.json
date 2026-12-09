@@ -16,11 +16,14 @@
   "duration": 37.0,
   "voice": "ko-KR-SunHiNeural",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "id": "2026-12-09-3-reel",
   "date": "2026-12-09",
   "day": 1,
   "band": "저녁",
   "publish_at": "2026-12-09T21:54:00+09:00",
-  "approved_note": "사용자 승인 12-09 21:53 (지금 게시)"
+  "approved_note": "사용자 승인 12-09 21:53 (지금 게시)",
+  "media_id": "18139039297762336",
+  "permalink": "https://www.instagram.com/reel/DguoIyJB6-B/",
+  "published_at": "2026-12-09T12:55:32+0000"
 }
