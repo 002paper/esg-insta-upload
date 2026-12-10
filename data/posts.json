@@ -301,5 +301,32 @@
       "#지속가능성"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-10-1",
+    "date": "2026-12-10",
+    "day": 2,
+    "slot": 1,
+    "band": "아침",
+    "publish_at": "2026-12-10T08:30:00+09:00",
+    "published_at": "2026-12-09T23:32:35+0000",
+    "media_id": "18134531393490668",
+    "permalink": "https://www.instagram.com/p/DgvxFboDfFm/",
+    "kind": "carousel",
+    "title_text": "사람에 치이는 여행지, 대신 어디로 갈까?",
+    "topic": "오버투어리즘 대신 갈 여행지",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#여행",
+      "#해외여행",
+      "#지속가능성",
+      "#여행스타그램"
+    ],
+    "count": 8
   }
 ]
