@@ -27,7 +27,7 @@ def load(path):
             import pillow_heif
             pillow_heif.register_heif_opener()
         except ImportError:
-            print(f'HEIC 읽기 불가(pillow_heif 없음): {path}'); return None
+            print(f'HEIC 읽기 불가: pip install pillow-heif 후 다시 실행 ({path})'); return None
     im = ImageOps.exif_transpose(Image.open(path)).convert('RGB')
     s = 1600 / max(im.size)
     if s < 1:
@@ -41,6 +41,10 @@ YUNET = os.path.join(ROOT, 'assets', 'models', 'face_detection_yunet_2023mar.onn
 def detect(im):
     """YuNet(딥러닝) 우선, 모델이 없으면 Haar. 작은 얼굴도 잡도록 2배 확대본도 함께 검사"""
     import cv2
+    try:
+        cv2.utils.logging.setLogLevel(cv2.utils.logging.LOG_LEVEL_ERROR)
+    except AttributeError:
+        pass
     bgr = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
     if os.path.exists(YUNET):
         boxes = []
