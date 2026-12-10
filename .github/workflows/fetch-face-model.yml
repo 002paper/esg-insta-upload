@@ -4,6 +4,8 @@ name: 얼굴 검출 모델 받기 (YuNet)
 # assets/models/ 에 저장한다. 처음 한 번만 실행.
 on:
   workflow_dispatch:
+  push:
+    paths: ['.github/workflows/fetch-face-model.yml']
 
 permissions:
   contents: write
@@ -19,6 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: 다운로드
         run: |
+          if [ -f assets/models/face_detection_yunet_2023mar.onnx ]; then echo "이미 있음"; exit 0; fi
           mkdir -p assets/models
           curl -sSfL -o assets/models/face_detection_yunet_2023mar.onnx \
             https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
