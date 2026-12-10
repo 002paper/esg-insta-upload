@@ -61,7 +61,11 @@ def main():
             print('  --dry-run 이라 게시하지 않음')
             continue
         try:
-            if post.get('kind') == 'reel':
+            got = ig.find_recent(caption, minutes=24 * 60, strict=True)
+            if got:
+                print('  같은 캡션이 이미 올라가 있어 다시 올리지 않음')
+                mid, link, ts = got
+            elif post.get('kind') == 'reel':
                 cover = 'cover.jpg' if os.path.exists(f'{folder}/cover.jpg') else 'slide_01.jpg'
                 mid, link, ts = ig.publish_reel(base + 'reel.mp4', caption, base + cover)
             else:

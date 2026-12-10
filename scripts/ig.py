@@ -25,6 +25,39 @@ def call(method, path, **params):
         raise ApiError(f'{e.code} {path}: {e.read().decode(errors="replace")}')
 
 
+def find_recent(caption, minutes=20, strict=False):
+    """같은 캡션으로 최근 올라간 게시물이 있으면 (id, permalink, timestamp) 반환."""
+    import datetime as dt
+    try:
+        items = call('GET', f'{UID}/media', fields='id,caption,permalink,timestamp', limit=6).get('data', [])
+    except ApiError:
+        if strict:
+            raise
+        return None
+    now = dt.datetime.now(dt.timezone.utc)
+    head = caption.strip()[:60]
+    for m in items:
+        ts = dt.datetime.strptime(m['timestamp'], '%Y-%m-%dT%H:%M:%S%z')
+        if (m.get('caption') or '').strip()[:60] == head and now - ts < dt.timedelta(minutes=minutes):
+            return m['id'], m.get('permalink', ''), m['timestamp']
+    return None
+
+
+def publish(creation_id, caption):
+    """media_publish 가 '차단' 등 오류를 내도 실제로는 올라간 경우가 있어 확인 후 판단."""
+    try:
+        pub = call('POST', f'{UID}/media_publish', creation_id=creation_id)
+    except ApiError:
+        time.sleep(10)
+        got = find_recent(caption)
+        if got:
+            print('  오류 응답이었지만 실제로 게시됨 → 게시 완료로 기록')
+            return got
+        raise
+    info = call('GET', pub['id'], fields='permalink,timestamp')
+    return pub['id'], info.get('permalink', ''), info.get('timestamp', '')
+
+
 def wait_ready(cid, label):
     for _ in range(40):
         code = call('GET', cid, fields='status_code').get('status_code')
@@ -45,9 +78,7 @@ def publish_carousel(urls, caption):
         wait_ready(c, f'이미지 {n}')
     car = call('POST', f'{UID}/media', media_type='CAROUSEL', children=','.join(children), caption=caption)
     wait_ready(car['id'], '캐러셀')
-    pub = call('POST', f'{UID}/media_publish', creation_id=car['id'])
-    info = call('GET', pub['id'], fields='permalink,timestamp')
-    return pub['id'], info.get('permalink', ''), info.get('timestamp', '')
+    return publish(car['id'], caption)
 
 
 def publish_reel(video_url, caption, cover_url=None):
@@ -62,6 +93,4 @@ def publish_reel(video_url, caption, cover_url=None):
         if code in ('ERROR', 'EXPIRED'):
             raise ApiError(f'릴스 처리 실패: {code}')
         time.sleep(6)
-    pub = call('POST', f'{UID}/media_publish', creation_id=c['id'])
-    info = call('GET', pub['id'], fields='permalink,timestamp')
-    return pub['id'], info.get('permalink', ''), info.get('timestamp', '')
+    return publish(c['id'], caption)
