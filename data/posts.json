@@ -382,5 +382,32 @@
       "#지속가능성"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-11-1",
+    "date": "2026-12-11",
+    "day": 3,
+    "slot": 1,
+    "band": "아침",
+    "publish_at": "2026-12-11T07:30:00+09:00",
+    "published_at": "2026-12-10T22:32:23+0000",
+    "media_id": "17899872426615444",
+    "permalink": "https://www.instagram.com/p/DgyO_gjjMNa/",
+    "kind": "carousel",
+    "title_text": "텀블러 쓰고 인증하면 상품권을 준다고?",
+    "topic": "지리산권 ESG 가치여행 인증",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "short",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#지속가능관광",
+      "#ESG여행",
+      "#가치여행",
+      "#경남여행",
+      "#ESG강의"
+    ],
+    "count": 8
   }
 ]
