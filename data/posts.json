@@ -328,5 +328,32 @@
       "#여행스타그램"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-10-2-reel",
+    "date": null,
+    "day": null,
+    "slot": 2,
+    "band": null,
+    "publish_at": "2026-12-10T12:10:00+09:00",
+    "published_at": "2026-12-10T03:12:17+0000",
+    "media_id": "18088871093336624",
+    "permalink": "https://www.instagram.com/reel/DgwKLiNBy1p/",
+    "kind": "reel",
+    "title_text": "내년부터 비행기 연료가 바뀌면 항공권은?",
+    "topic": "SAF 의무화와 항공권",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#SAF",
+      "#지속가능항공유",
+      "#지속가능관광",
+      "#친환경여행",
+      "#ESG강의"
+    ],
+    "count": null
   }
 ]
