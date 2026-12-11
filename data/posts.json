@@ -409,5 +409,32 @@
       "#ESG강의"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-11-2-reel",
+    "date": null,
+    "day": null,
+    "slot": 2,
+    "band": null,
+    "publish_at": "2026-12-11T13:10:00+09:00",
+    "published_at": "2026-12-11T04:12:29+0000",
+    "media_id": "17908473090607659",
+    "permalink": "https://www.instagram.com/reel/Dgy13j1xsg_/",
+    "kind": "reel",
+    "title_text": "2030년 제주에서는 새 차 100% 전기차",
+    "topic": "제주 2030 신차 100% 전기차",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#ESG",
+      "#제주여행",
+      "#전기차",
+      "#탄소중립",
+      "#여행"
+    ],
+    "count": null
   }
 ]
