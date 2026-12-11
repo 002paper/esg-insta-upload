@@ -1,13 +1,13 @@
 {
   "topic": "EU 배출권거래제 확대와 항공료",
-  "source_url": "https://travelandtourworld.com/news/article/eu-ets-expansion-puts-germany-and-other-european-holiday-routes-at-risk-of-higher-fares",
+  "source_url": "https://www.iata.org/en/pressroom/2026-releases/12-08-european-emissions-trading-system-expansion-airline-costs/",
   "tag": "ESG × TOURISM",
   "title": [
     "유럽발 휴가 비행기,",
     "[[탄소값]]이 붙는다?"
   ],
   "subtitle": "EU 배출권거래제(ETS) 확대안",
-  "source": "출처 · Travel And Tour World (2026.12)",
+  "source": "출처 · IATA 보도자료 (2026.12.8)",
   "photos": {
     "cover": "plane_sunset",
     "end": "plane_wing"
@@ -19,8 +19,8 @@
       "q": "무엇이 바뀌나요?",
       "head": "EU가 항공 [[탄소 비용]] 범위를 넓히려 해요",
       "body": [
-        "2029년부터 유럽 출발 장거리 노선까지 포함하는 안이에요.",
-        "프랑크푸르트에서 5,000km 안의 노선이 대상이에요."
+        "2029년부터 유럽 밖으로 가는 일부 노선까지 넣자는 안이에요.",
+        "프랑크푸르트에서 5,000km 안의 도착지가 대상이에요."
       ],
       "num": "5,000km"
     },
@@ -28,10 +28,10 @@
       "label": "어디로?",
       "photo": "plane_wing",
       "q": "어떤 노선이 해당되나요?",
-      "head": "튀르키예·북아프리카·[[중동]] 휴가 노선",
+      "head": "튀르키예·북아프리카·[[중동]] 노선",
       "body": [
         "유럽 사람들이 즐겨 가는 휴양지들이에요.",
-        "지금은 유럽 안 노선만 탄소 비용을 내요."
+        "지금은 주로 유럽 안 노선만 탄소 비용을 내요."
       ]
     },
     {
@@ -40,8 +40,8 @@
       "q": "얼마나 비싸지나요?",
       "head": "승객 1명당 약 [[21유로]]",
       "body": [
-        "해당 노선 평균 운임의 약 9%예요.",
-        "4인 가족이면 최대 84유로가 늘 수 있어요."
+        "해당 노선 승객이 내는 평균 요금의 약 9%예요.",
+        "튀르키예 가는 4인 가족이면 최대 84유로예요."
       ],
       "num": "€21"
     },
@@ -51,8 +51,8 @@
       "q": "이미 정해진 건가요?",
       "head": "아직은 [[제안 단계]]예요",
       "body": [
-        "항공업계(IATA)가 낸 추정치예요.",
-        "실제 요금에 얼마나 붙을지는 아직 몰라요."
+        "항공업계 단체(IATA)가 낸 추정치예요.",
+        "EU 의회·이사회 논의가 남아 있어요."
       ]
     },
     {
@@ -99,5 +99,27 @@
   "title_text": "유럽발 휴가 비행기, 탄소값이 붙는다?",
   "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "facts": [
+    {
+      "claim": "승객 1명당 21유로, 평균 요금의 9%, 연 24억 유로",
+      "source_url": "https://www.iata.org/en/pressroom/2026-releases/12-08-european-emissions-trading-system-expansion-airline-costs/",
+      "quote_or_location": "EUR 21 ... 9% of the average amount; EUR 2.4 billion"
+    },
+    {
+      "claim": "튀르키예 4인 가족 최대 84유로",
+      "source_url": "https://www.iata.org/en/pressroom/2026-releases/12-08-european-emissions-trading-system-expansion-airline-costs/",
+      "quote_or_location": "up to EUR 84 extra"
+    },
+    {
+      "claim": "프랑크푸르트 5,000km 이내",
+      "source_url": "https://www.iata.org/en/pressroom/2026-releases/12-08-european-emissions-trading-system-expansion-airline-costs/",
+      "quote_or_location": "within 5,000 km of Frankfurt Airport"
+    },
+    {
+      "claim": "2029년부터 적용(EU 집행위 제안 COM(2026)616)",
+      "source_url": "https://www.clydeco.com/en/insights/2026/07/eu-ets-a-targeted-revision-proposed-by-the-eur-1",
+      "quote_or_location": "from 2029 to 2032 — 집행위 원문 직접 미확인, 로펌 분석으로 확인"
+    }
+  ]
 }
