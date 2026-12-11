@@ -1,13 +1,13 @@
 {
   "topic": "여행사용 오버투어리즘 가이드",
-  "source_url": "https://wisevoter.com/world/2026/12/02/ustoa-tourism-cares-overtourism-guide",
+  "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
   "tag": "ESG × TOURISM",
   "title": [
     "여행사도",
     "[[오버투어리즘]]을 막을 수 있을까?"
   ],
   "subtitle": "USTOA·Tourism Cares 실천 가이드",
-  "source": "출처 · Wisevoter (2026.12.2)",
+  "source": "출처 · USTOA 발표 (Travel Agent Central, 2026.12.4)",
   "photos": {
     "cover": "tour_guide",
     "end": "tour_guide_book"
@@ -19,7 +19,7 @@
       "q": "무엇이 나왔나요?",
       "head": "여행사를 위한 [[오버투어리즘 가이드]]",
       "body": [
-        "미국 여행사협회와 투어리즘 케어스가 12월 2일 냈어요.",
+        "미국 여행사협회(USTOA)와 투어리즘 케어스가 12월 초 냈어요.",
         "여행사·지역 관광기관·현지 업체가 함께 만들었어요."
       ]
     },
@@ -39,8 +39,8 @@
       "q": "무엇이 들어 있나요?",
       "head": "[[4가지]] 분야의 실천 방법",
       "body": [
-        "실제 사례와 바로 쓸 수 있는 도구가 담겼어요.",
-        "판매·마케팅·교육으로 여행자 선택을 바꾸래요."
+        "쏠림 조기 발견, 일정·상품 재설계가 담겼어요.",
+        "판매·마케팅으로 여행자 선택 바꾸기, 지역과의 협력도 있어요."
       ],
       "num": "4개 분야"
     },
@@ -51,7 +51,7 @@
       "head": "[[90일]] 실행 계획이 함께 있어요",
       "body": [
         "작게 시작해 3개월 안에 바꿀 수 있게 했어요.",
-        "2026년 1월 꾸린 작업반이 1년 만에 만들었어요."
+        "2026년 1월 꾸린 작업반이 만들었어요."
       ],
       "num": "90일"
     },
@@ -99,5 +99,27 @@
   "title_text": "여행사도 오버투어리즘을 막을 수 있을까?",
   "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "facts": [
+    {
+      "claim": "가이드 이름·발표 주체",
+      "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
+      "quote_or_location": "Managing Overtourism: A Practical Guide for Tour Operators and Industry Partners / USTOA, Tourism Cares"
+    },
+    {
+      "claim": "4개 분야: 조기 발견, 일정·상품 재설계, 판매·마케팅, 지역 협력",
+      "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
+      "quote_or_location": "four key areas"
+    },
+    {
+      "claim": "90일 실행 계획, 작업반 2026년 1월 구성",
+      "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
+      "quote_or_location": "90-day plan; working group formed January 2026"
+    },
+    {
+      "claim": "원문 가이드 PDF·USTOA 보도자료 페이지는 접근 못 함",
+      "source_url": "https://ustoa.com/press-releases",
+      "quote_or_location": "확인 불가 → 업계지 2곳(Travel Agent Central, Wisevoter) 교차 확인"
+    }
+  ]
 }
