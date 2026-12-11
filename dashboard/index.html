@@ -182,21 +182,7 @@ body{padding:10px !important}
       <p><span class="eg-badge" id="srcBadge">불러오는 중</span><span class="eg-sub">15일 게시 시간·디자인·게시글·해시태그 테스트 (2026-12-09 ~ 12-23)</span></p>
       <p class="eg-lede" data-read lang="ko">선택한 기간 기준, 반응이 가장 좋은 시간대는 <b data-draw="bestSlot" data-source="best" data-field="best_slot" data-row="0" class="dash-skeleton">—</b><span id="dw">, 디자인은 <b data-draw="bestDesign" data-source="best" data-field="best_design" data-row="0" class="dash-skeleton">—</b></span>이고, 연락처 클릭은 누적 <b data-draw="kEmail2" data-source="kpis" data-field="email_taps" data-row="0" class="dash-skeleton">—</b>회입니다.</p>
     </header>
-    <section class="eg-card eg-posted" id="posted" data-v="home">
-      <div class="eg-pick-head"><div><h3>올린 콘텐츠 성과 <span class="eg-pick-date" id="postedCount"></span></h3>
-      <p class="eg-sub" id="postedNote">최신 게시물부터 보여줍니다. 제목을 누르면 인스타그램 게시물이 열립니다.</p></div></div>
-      <div class="eg-wrap"><table class="eg-table eg-posted-t"><thead><tr><th>게시</th><th>제목</th><th>디자인</th><th class="num">도달</th><th class="num">좋아요</th><th class="num">댓글</th><th class="num">저장</th><th class="num">공유</th><th class="num">프로필</th><th class="num">팔로우</th><th class="num">반응점수</th></tr></thead>
-      <tbody id="postedBody"><tr><td colspan="11" class="eg-empty">불러오는 중입니다.</td></tr></tbody></table></div>
-    </section>
-<section class="eg-card eg-pick" id="pick" data-v="home">
-      <div class="eg-pick-head"><div><h3>게시할 주제 고르기 <span class="eg-pick-date" data-draw="pickDate"></span></h3>
-      <p class="eg-sub" id="pickDesc">후보 중 3개를 고르면 자동 게시됩니다.</p></div>
-      <div class="eg-pick-act"><span class="eg-pick-count" id="pickCount">0 / 3 선택</span><button class="eg-btn eg-go" id="pickGo" disabled>선택 확정하고 게시 예약</button></div></div>
-      <div class="eg-pick-list" id="pickList"><div class="eg-empty">후보를 불러오는 중입니다.</div></div>
-      <p class="eg-pick-warn" id="pickWarn" hidden>먼저 <a href="https://github.com/002paper/esg-insta-upload/pull/1" target="_blank" rel="noopener">PR #1</a>을 병합(초록색 Merge 버튼)해야 선택한 주제가 실제로 예약됩니다.</p>
-      <p class="eg-sub eg-pick-note" id="pickNote">3개를 고르고 확정을 누르면 바로 예약됩니다.</p>
-    </section>
-<div class="eg-tools" id="tools">
+    <div class="eg-tools" id="tools">
       <div class="eg-seg" data-filter="days"><button data-val="7">최근 7일</button><button data-val="15">15일</button><button data-val="0" class="on">전체</button></div>
       <div class="eg-seg" data-filter="format"><button data-val="" class="on">전체</button><button data-val="캐러셀">캐러셀</button><button data-val="릴스">릴스</button></div>
       <button class="eg-btn eg-refresh" id="reload">⟳ 데이터 새로고침</button><span class="eg-updated" id="updatedAt"></span>
@@ -225,6 +211,21 @@ body{padding:10px !important}
       <div class="eg-card eg-kpi"><div class="eg-k">연락처 클릭</div><div class="eg-v dash-skeleton" data-draw="kEmail" data-source="kpis" data-field="email_taps" data-row="0">—</div><div class="eg-bar" style="background:linear-gradient(90deg,#23c983,#ff684a)"></div></div>
       <div class="eg-card eg-kpi"><div class="eg-k">팔로워 (기간 마지막 날)</div><div class="eg-v dash-skeleton" data-draw="kFol" data-source="kpis" data-field="followers" data-row="0">—</div><div class="eg-bar" style="background:linear-gradient(90deg,#ff684a,#a7e8cc)"></div></div>
     </section>
+    <section class="eg-card eg-posted" id="posted" data-v="home">
+      <div class="eg-pick-head"><div><h3>올린 콘텐츠 성과 <span class="eg-pick-date" id="postedCount"></span></h3>
+      <p class="eg-sub" id="postedNote">최신 게시물부터 보여줍니다. 제목을 누르면 인스타그램 게시물이 열립니다.</p></div></div>
+      <div class="eg-wrap"><table class="eg-table eg-posted-t"><thead><tr><th>게시</th><th>제목</th><th>디자인</th><th class="num">도달</th><th class="num">좋아요</th><th class="num">댓글</th><th class="num">저장</th><th class="num">공유</th><th class="num">프로필</th><th class="num">팔로우</th><th class="num">반응점수</th></tr></thead>
+      <tbody id="postedBody"><tr><td colspan="11" class="eg-empty">불러오는 중입니다.</td></tr></tbody></table></div>
+    </section>
+<section class="eg-card eg-pick" id="pick" data-v="home">
+      <div class="eg-pick-head"><div><h3>게시할 주제 고르기 <span class="eg-pick-date" data-draw="pickDate"></span></h3>
+      <p class="eg-sub" id="pickDesc">후보 중 3개를 고르면 자동 게시됩니다.</p></div>
+      <div class="eg-pick-act"><span class="eg-pick-count" id="pickCount">0 / 3 선택</span><button class="eg-btn eg-go" id="pickGo" disabled>선택 확정하고 게시 예약</button></div></div>
+      <div class="eg-pick-list" id="pickList"><div class="eg-empty">후보를 불러오는 중입니다.</div></div>
+      <p class="eg-pick-warn" id="pickWarn" hidden>먼저 <a href="https://github.com/002paper/esg-insta-upload/pull/1" target="_blank" rel="noopener">PR #1</a>을 병합(초록색 Merge 버튼)해야 선택한 주제가 실제로 예약됩니다.</p>
+      <p class="eg-sub eg-pick-note" id="pickNote">3개를 고르고 확정을 누르면 바로 예약됩니다.</p>
+    </section>
+
 
     <div class="eg-grid">
       <div class="eg-col c1">
@@ -823,7 +824,7 @@ $('#reload').addEventListener('click',loadPick);
 loadPick();
 
 // ---------- auto refresh ----------
-const BUILD='20261209135522';
+const BUILD='20261211130509';
 const VURL=`https://raw.githubusercontent.com/${REPO}/main/dashboard/version.txt`;
 async function checkVersion(){try{const r=await fetch(VURL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(v&&v!==BUILD&&/^\d{8,}$/.test(v)){let k='';try{k=sessionStorage.getItem('egReloaded')||'';}catch(e){} if(k===v)return; try{sessionStorage.setItem('egReloaded',v);}catch(e){} location.reload();}}catch(e){}}
 setInterval(checkVersion,5*60*1000); setTimeout(checkVersion,20000);
