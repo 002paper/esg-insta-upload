@@ -1,0 +1,130 @@
+{
+  "topic": "여행사용 오버투어리즘 가이드",
+  "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
+  "tag": "ESG × TOURISM",
+  "title": [
+    "여행사가 막는",
+    "[[오버투어리즘]]"
+  ],
+  "subtitle": "USTOA·Tourism Cares 실천 가이드",
+  "source": "출처 · USTOA 발표 (Travel Agent Central, 2026.12.4)",
+  "photos": {
+    "cover": "ot_eiffel",
+    "end": "tp_world"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "tg_group",
+      "q": "무엇이 나왔나요?",
+      "head": "여행사를 위한 [[오버투어리즘 가이드]]",
+      "body": [
+        "미국 여행사협회(USTOA)와 투어리즘케어스가 12월 초에 이 가이드를 발표했어요.",
+        "여행사·관광지 기관·현지 운영사 의견을 모아 만들었어요."
+      ]
+    },
+    {
+      "label": "왜?",
+      "photo": "tp_glasses",
+      "q": "왜 여행사가 나서나요?",
+      "head": "손님을 [[어디로 보낼지]] 정하는 곳이니까요",
+      "body": [
+        "패키지여행 일정은 여행사가 짜요.",
+        "그래서 쏠림을 줄일 힘도 여행사에 있어요."
+      ]
+    },
+    {
+      "label": "내용",
+      "photo": "tp_pins",
+      "q": "무엇이 들어 있나요?",
+      "head": "여행사가 바로 쓸 [[실천 방법]]",
+      "body": [
+        "쏠림 조기 발견, 일정·상품 재설계가 담겼어요.",
+        "판매·마케팅, 지역과의 협력 방법도 담겼어요."
+      ],
+      "num": "4개 분야"
+    },
+    {
+      "label": "실행",
+      "photo": "ot_promenade",
+      "q": "어떻게 시작하나요?",
+      "head": "가이드에 담긴 [[실행 계획]]",
+      "body": [
+        "90일 동안 실천할 계획이 함께 들어 있어요.",
+        "2026년 1월 꾸린 USTOA 작업반이 만들었어요."
+      ],
+      "num": "90일"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "ot_graffiti",
+      "q": "우리 여행업계에는 어떤 의미일까요?",
+      "head": "상품 기획이 곧 [[ESG 실천]]",
+      "body": [
+        "성수기·인기 지역만 파는 구조를 돌아봐야 해요.",
+        "비수기·숨은 지역 상품이 경쟁력이 돼요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "일정을 짜는 사람이",
+      "[[흐름]]을 바꿔요"
+    ],
+    "items": [
+      "USTOA·Tourism Cares 가이드 발표",
+      "4개 분야 실천법 + 실제 사례·도구",
+      "90일 실행 계획 포함"
+    ]
+  },
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-11-3-fix",
+  "date": "2026-12-11",
+  "day": 3,
+  "slot": 3,
+  "band": "저녁",
+  "publish_at": "2026-12-11T23:20:00+09:00",
+  "kind": "carousel",
+  "cta": "A",
+  "caption_type": "short",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#지속가능관광",
+    "#오버투어리즘",
+    "#책임여행",
+    "#여행업",
+    "#ESG강의"
+  ],
+  "title_text": "여행사가 막는 오버투어리즘",
+  "approved": true,
+  "count": 8,
+  "facts": [
+    {
+      "claim": "가이드 이름·발표 주체",
+      "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
+      "quote_or_location": "Managing Overtourism: A Practical Guide for Tour Operators and Industry Partners / USTOA, Tourism Cares"
+    },
+    {
+      "claim": "4개 분야: 조기 발견, 일정·상품 재설계, 판매·마케팅, 지역 협력",
+      "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
+      "quote_or_location": "four key areas"
+    },
+    {
+      "claim": "90일 실행 계획, 작업반 2026년 1월 구성",
+      "source_url": "https://www.travelagentcentral.com/your-business/ustoa-and-tourism-cares-release-new-guide-addressing-overtourism",
+      "quote_or_location": "90-day plan; working group formed January 2026"
+    },
+    {
+      "claim": "원문 가이드 PDF·USTOA 보도자료 페이지는 접근 못 함",
+      "source_url": "https://ustoa.com/press-releases",
+      "quote_or_location": "확인 불가 → 업계지 2곳(Travel Agent Central, Wisevoter) 교차 확인"
+    }
+  ],
+  "status": "published",
+  "note": "사용자 승인(12-11 23:13) 문장 수정본 재게시",
+  "replaces": "2026-12-11/3 (Dgzy01Bm3WD)",
+  "media_id": "18130565569675293",
+  "permalink": "https://www.instagram.com/p/Dgz7l2bID2f/",
+  "published_at": "2026-12-11T14:21:24+0000"
+}

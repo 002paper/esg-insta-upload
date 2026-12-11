@@ -1,64 +1,64 @@
 {
   "topic": "베네치아 당일 방문객 요금",
-  "source_url": "https://www.travelandtourworld.com/news/article/italy-considers-higher-day-visitor-fees-to-control-excessive-christmas-crowd/",
+  "source_url": "https://live.comune.venezia.it/it/2026/07/contributo-di-accesso-i-dati-provvisori-del-2026-calano-la-media-giornaliera-dei-voucher-e",
   "tag": "ESG × TOURISM",
   "title": [
     "하루만 들러도",
     "[[입장료]]를 내는 도시"
   ],
   "subtitle": "베네치아 당일 방문객 요금",
-  "source": "출처 · Travel And Tour World (2026.12)",
+  "source": "출처 · 베네치아시 발표 (2026.7.29)",
   "photos": {
-    "cover": "crowd_city",
-    "end": "quiet_village"
+    "cover": "ve_rialto",
+    "end": "ve_grand"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "crowd_city",
+      "photo": "ve_gondola",
       "q": "어떤 제도인가요?",
       "head": "당일치기 관광객에게 [[입장료]]를 받아요",
       "body": [
         "베네치아가 2024년부터 시작했어요.",
-        "미리 예약하면 5유로, 늦으면 10유로예요."
+        "요금은 5유로 또는 10유로예요."
       ],
       "num": "€5~10"
     },
     {
       "label": "결과",
-      "photo": "crowd_street",
+      "photo": "ve_canal",
       "q": "얼마나 걷혔나요?",
-      "head": "2026년 [[68만 장]] 판매",
+      "head": "2026년 [[입장권]] 판매",
       "body": [
         "520만 유로가 넘는 수입을 올렸어요.",
-        "시행일도 29일에서 60일로 늘었어요."
+        "시행일도 2025년 54일에서 60일로 늘었어요."
       ],
       "num": "68만 장"
     },
     {
-      "label": "다음은?",
-      "photo": "crowd_city",
-      "q": "앞으로는요?",
-      "head": "최대 [[30유로]]까지 올리는 안",
+      "label": "변화",
+      "photo": "ve_grand",
+      "q": "방문객이 줄었나요?",
+      "head": "하루 평균 판매가 [[줄었어요]]",
       "body": [
-        "2027년을 두고 논의 중이에요.",
-        "아직 확정된 건 아니에요."
+        "2024년과 비교한 하루 평균이에요.",
+        "올해는 하루 평균 1만 1,326장이 팔렸어요."
       ],
-      "num": "€30"
+      "num": "-32.3%"
     },
     {
       "label": "누가 면제?",
-      "photo": "quiet_village",
+      "photo": "ve_canal",
       "q": "모두 내야 하나요?",
-      "head": "숙박객과 [[14세 미만]]은 면제",
+      "head": "베네치아 [[숙박객]]은 면제",
       "body": [
-        "하룻밤 묵는 관광객은 숙박세를 따로 내요.",
-        "짧게 들르는 사람에게 비용을 나누자는 거예요."
+        "시내 숙소에 묵는 관광객은 내지 않아요.",
+        "당일 방문객에게도 비용을 나누자는 취지예요."
       ]
     },
     {
       "label": "우리에게는?",
-      "photo": "crowd_city",
+      "photo": "ve_gondola",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "당일치기도 [[비용]]을 함께 나눠요",
       "body": [
@@ -74,8 +74,8 @@
     ],
     "items": [
       "당일 방문객 입장료 5~10유로",
-      "2026년 68만 장, 520만 유로 수입",
-      "최대 30유로 인상안 논의 중"
+      "2026년 60일간 68만 장, 520만 유로",
+      "하루 평균 판매 2024년보다 32.3% 감소"
     ]
   },
   "theme": "photo",
@@ -100,5 +100,29 @@
   "title_text": "하루만 들러도 입장료를 내는 도시",
   "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "facts": [
+    {
+      "claim": "2026년 60일, 유료 바우처 679,553장, 5,215,035유로, 5유로 316,099장·10유로 363,454장, 하루 평균 11,326장, 2024년 대비 하루 평균 -32.3%, 2025년 54일",
+      "source_url": "https://live.comune.venezia.it/it/2026/07/contributo-di-accesso-i-dati-provvisori-del-2026-calano-la-media-giornaliera-dei-voucher-e",
+      "quote_or_location": "베네치아시 2026.7.29 잠정 자료"
+    },
+    {
+      "claim": "2024년 29일 시행(시작)",
+      "source_url": "https://live.comune.venezia.it/sites/live.comune.venezia.it/files/articoli/allegati/CDA_report2025.pdf",
+      "quote_or_location": "CDA report 2025"
+    },
+    {
+      "claim": "시내 숙박시설 투숙객 면제",
+      "source_url": "https://live.comune.venezia.it/it/2025/04/contributo-di-accesso-venezia-tutte-le-informazioni-utili-0",
+      "quote_or_location": "'coloro che soggiornano in strutture ricettive situate all'interno del territorio comunale'"
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

@@ -1,65 +1,64 @@
 {
   "topic": "기후변화가 바꾸는 유럽 여행 시기",
-  "source_url": "https://travelandtourworld.com/news/article/europe-faces-a-tourism-calendar-overhaul-as-new-climate-study-reveals-future-risks",
+  "source_url": "https://etc-corporate.org/reports/climate-change-impact-on-european-tourism-supply-demand/",
   "tag": "ESG × TOURISM",
   "title": [
     "여름 휴가,",
     "[[봄]]으로 옮겨질까?"
   ],
-  "subtitle": "기후변화가 바꾸는 유럽 관광 달력",
-  "source": "출처 · Travel And Tour World (2026.12)",
+  "subtitle": "유럽여행위원회(ETC) 기후·관광 연구",
+  "source": "출처 · 유럽여행위원회(ETC) 발표 (2026.12.8)",
   "photos": {
-    "cover": "crowd_street",
-    "end": "quiet_village"
+    "cover": "eu_parasol",
+    "end": "eu_snowmtn"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "crowd_street",
+      "photo": "eu_beach_aerial",
       "q": "무슨 연구인가요?",
-      "head": "유럽여행위원회가 [[2080년]] 관광을 예측했어요",
+      "head": "유럽여행위원회가 [[먼 미래]] 관광을 내다봤어요",
       "body": [
         "2026년 12월 8일 발표한 연구예요.",
-        "유럽 269개 지역을 분석한 결과를 담았어요."
+        "기후변화가 여행 지도와 달력을 바꾼대요."
       ],
-      "num": "269개 지역"
+      "num": "2080년"
     },
     {
-      "label": "바뀌는 점",
-      "photo": "quiet_village",
-      "q": "무엇이 바뀌나요?",
-      "head": "4월 수요는 늘고 [[7월]]은 줄어요",
+      "label": "여름",
+      "photo": "eu_parasol",
+      "q": "남유럽 여름은 어떻게 되나요?",
+      "head": "7~8월은 [[너무 더워]]질 수 있어요",
       "body": [
-        "더운 여름을 피해 봄에 떠나는 거예요.",
-        "4월은 8.9% 늘고 7월은 5.7% 줄어요."
-      ],
-      "num": "+8.9%"
+        "일부 야외 활동이 힘들어질 수 있대요.",
+        "대신 봄·가을이 더 매력적이 돼요."
+      ]
     },
     {
-      "label": "문제",
-      "photo": "crowd_street",
-      "q": "누가 걱정인가요?",
-      "head": "여름에 [[몰린]] 나라들이에요",
+      "label": "해변",
+      "photo": "eu_beach_aerial",
+      "q": "해변 여행은 끝인가요?",
+      "head": "남유럽 해안 중 [[여전히 좋은]] 곳",
       "body": [
-        "크로아티아는 1년 숙박의 54.5%가 7~8월이에요.",
-        "EU 평균 31.1%보다 훨씬 높아요."
+        "2080년 고배출 시나리오 기준이에요.",
+        "북유럽 해안도 절반 가까이 해변 여행에 좋아져요."
       ],
-      "num": "54.5%"
+      "num": "83%"
     },
     {
       "label": "겨울",
-      "photo": "quiet_village",
+      "photo": "eu_ski",
       "q": "스키장은요?",
-      "head": "서유럽 산지 [[60%]]가 눈 부족 위험",
+      "head": "서유럽 산지의 [[눈 부족]] 위험",
       "body": [
-        "2080년 고배출 시나리오 기준이에요.",
-        "자연설로 스키 타기 어려워질 수 있어요."
+        "인공 눈 없이 스키 타기 어려워질 수 있어요.",
+        "같은 2080년 고배출 시나리오 기준이에요."
       ],
       "num": "60%"
     },
     {
       "label": "우리에게는?",
-      "photo": "crowd_street",
+      "photo": "eu_snowmtn",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "성수기 [[한 철]]에 기대면 위험해요",
       "body": [
@@ -74,9 +73,9 @@
       "[[다시 쓰여요]]"
     ],
     "items": [
-      "2080년 4월 수요 +8.9%, 7월 -5.7%",
-      "크로아티아 숙박 54.5%가 7~8월에 집중",
-      "서유럽 스키 지역 60% 눈 부족 위험"
+      "남유럽 7~8월은 더 더워지고 봄·가을이 떠올라요",
+      "남유럽 해안 약 83%는 2080년에도 해변 여행에 좋아요",
+      "서유럽 스키 지역 약 60% 눈 부족 위험"
     ]
   },
   "theme": "photo",
@@ -101,5 +100,39 @@
   "title_text": "여름 휴가, 봄으로 옮겨질까?",
   "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "facts": [
+    {
+      "claim": "발표일 2026.12.8, ETC",
+      "source_url": "https://www.hospitalitynet.org/news/4135916/",
+      "quote_or_location": "ETC 보도자료"
+    },
+    {
+      "claim": "남유럽 해안 5/6(약 83%) 2080년 고배출에도 해변 여건 우수",
+      "source_url": "https://www.hospitalitynet.org/news/4135916/",
+      "quote_or_location": "five-sixths"
+    },
+    {
+      "claim": "서유럽 산지 약 60% 인공눈 없이 스키 어려움",
+      "source_url": "https://www.hospitalitynet.org/news/4135916/",
+      "quote_or_location": "around 60%"
+    },
+    {
+      "claim": "북유럽 해안 절반 가까이 우수",
+      "source_url": "https://www.hospitalitynet.org/news/4135916/",
+      "quote_or_location": "nearly half"
+    },
+    {
+      "claim": "삭제: 4월 +8.89%/7월 -5.72%, 269개 지역, 크로아티아 54.5% — 원문 확인 불가",
+      "source_url": "",
+      "quote_or_location": ""
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

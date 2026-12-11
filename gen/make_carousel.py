@@ -15,7 +15,7 @@ post.json 주요 항목:
     qa     : {"q": "...", "a": ["...", "..."]}
     number : {"num": "30%", "label": "...", "body": ["..."]}
 """
-import json, os, sys
+import glob, json, os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -353,9 +353,56 @@ class Deck:
         return slides
 
 
+def photos_of(post):
+    ph = set((post.get('photos') or {}).values()) | {s.get('photo') for s in post.get('story', [])}
+    ph.discard(None)
+    return ph
+
+
+def photo_ids():
+    """이름 → Unsplash 사진 ID (같은 사진을 다른 이름으로 받아도 잡아내기 위해)."""
+    ids = {}
+    cr = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets', 'photos', 'CREDITS.txt')
+    if os.path.exists(cr):
+        for ln in open(cr, encoding='utf-8'):
+            parts = ln.split()
+            if len(parts) >= 2 and '/photos/' in parts[1]:
+                ids[parts[0].rsplit('.', 1)[0]] = parts[1].rstrip('/').split('/photos/')[-1]
+    return ids
+
+
+def check_photo_reuse(post, out):
+    """사용자 규칙(12-11): 한 번 쓴 사진은 다른 게시물에 다시 쓰지 않는다."""
+    if os.environ.get('ALLOW_PHOTO_REUSE') == '1':
+        return
+    qroot = os.path.dirname(os.path.dirname(out))
+    if os.path.basename(qroot) != 'queue':
+        return
+    me = os.path.relpath(out, qroot)
+    ids = photo_ids()
+    key = lambda n: ids.get(n, n)
+    mine = {key(n): n for n in photos_of(post)}
+    clash = {}
+    for f in glob.glob(os.path.join(qroot, '*', '*', 'post.json')):
+        rel = os.path.relpath(os.path.dirname(f), qroot)
+        base = rel[:-5] if rel.endswith('-reel') else rel  # 같은 게시물의 릴스만 예외
+        if base == me:
+            continue
+        try:
+            other = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        for k in set(mine) & {key(n) for n in photos_of(other)}:
+            clash.setdefault(mine[k], []).append(rel)
+    if clash:
+        raise SystemExit(f'사진 중복(다른 게시물에서 이미 씀): {clash}  → 새 사진으로 바꾸세요')
+
+
 def main(path):
     post = json.load(open(path, encoding='utf-8'))
     out = os.path.dirname(os.path.abspath(path))
+    if post.get('theme') == 'photo':
+        check_photo_reuse(post, out)
     if post.get('theme') == 'photo':
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         from photo_deck import PhotoDeck

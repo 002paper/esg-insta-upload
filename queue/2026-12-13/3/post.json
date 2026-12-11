@@ -1,23 +1,23 @@
 {
   "topic": "동해시 열린관광지 선정",
-  "source_url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2262675",
+  "source_url": "https://www.kwnews.co.kr/page/view/2025120910393760899",
   "tag": "ESG × TOURISM",
   "title": [
     "동해 바다, 휠체어로도",
     "[[편하게]] 본다"
   ],
   "subtitle": "동해시 2026 열린관광지 조성",
-  "source": "출처 · 내외일보·아시아경제 (2025.12)",
+  "source": "출처 · 문체부·한국관광공사 선정 (강원일보, 2025.12.10)",
   "photos": {
-    "cover": "jeju_coast",
-    "end": "wheelchair_park"
+    "cover": "dh_waves",
+    "end": "dh_waves"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "jeju_coast",
+      "photo": "dh_rocks",
       "q": "무엇이 선정됐나요?",
-      "head": "동해시 관광지 [[3곳]]이 열린관광지로",
+      "head": "동해시 관광지가 [[열린관광지]]로",
       "body": [
         "무릉별유천지, 무릉건강숲이 포함됐어요.",
         "도째비골 스카이밸리·해랑전망대도 들어갔어요."
@@ -26,7 +26,7 @@
     },
     {
       "label": "열린관광지?",
-      "photo": "wheelchair_park",
+      "photo": "wc_station",
       "q": "열린관광지가 뭔가요?",
       "head": "[[누구나]] 불편 없이 즐기는 관광지",
       "body": [
@@ -36,31 +36,31 @@
     },
     {
       "label": "바뀌는 것",
-      "photo": "wheelchair_walk",
-      "q": "무엇이 바뀌나요?",
-      "head": "길·시설에 [[유니버설 디자인]]",
+      "photo": "wcx_bridge",
+      "q": "무엇이 생기나요?",
+      "head": "[[무장애]] 키오스크와 쉼터",
       "body": [
-        "경사로, 화장실, 이동 동선을 고쳐요.",
-        "2026년부터 공사를 시작해요."
+        "무장애 키오스크와 스마트 쉼터를 만들어요.",
+        "점자 안내 책자도 함께 갖춰요."
       ]
     },
     {
-      "label": "사람도",
-      "photo": "wheelchair_park",
-      "q": "시설만 바뀌나요?",
-      "head": "관광 종사자 [[인식 교육]]도 해요",
+      "label": "안내",
+      "photo": "dh_walk",
+      "q": "눈이 불편하면요?",
+      "head": "손과 [[귀로]] 읽는 안내판",
       "body": [
-        "장애 이해 교육과 무장애 콘텐츠를 함께 만들어요.",
-        "만든 뒤에도 점검하고 개선해요."
+        "촉각·음성 종합안내판을 세워요.",
+        "눈이 불편해도 길을 찾을 수 있어요."
       ]
     },
     {
       "label": "우리에게는?",
-      "photo": "jeju_coast",
+      "photo": "dh_rocks",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "접근성이 곧 [[관광 경쟁력]]",
       "body": [
-        "고령 여행자는 계속 늘어나요.",
+        "고령화로 무장애 여행이 더 중요해져요.",
         "모두가 올 수 있어야 더 많이 와요."
       ]
     }
@@ -72,8 +72,8 @@
     ],
     "items": [
       "동해시 관광지 3곳 열린관광지 선정",
-      "경사로·화장실 등 유니버설 디자인",
-      "종사자 교육과 사후 점검까지"
+      "무장애 키오스크·스마트 쉼터",
+      "점자 책자·촉각 음성 안내판"
     ]
   },
   "theme": "photo",
@@ -86,7 +86,7 @@
   "publish_at": "2026-12-13T19:00:00+09:00",
   "kind": "carousel",
   "cta": "B",
-  "caption_type": "short",
+  "caption_type": "long",
   "hashtag_type": "broad",
   "hashtags": [
     "#ESG",
@@ -98,5 +98,29 @@
   "title_text": "동해 바다, 휠체어로도 편하게 본다",
   "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "facts": [
+    {
+      "claim": "동해시 무릉별유천지·무릉건강숲·도째비골 스카이밸리&해랑전망대 3곳, 문체부·한국관광공사 2026 열린관광지 조성사업 선정",
+      "source_url": "https://www.kwnews.co.kr/page/view/2025120910393760899",
+      "quote_or_location": "강원일보 2025.12.10 본문. 문체부·공사 원문 보도자료는 웹에서 못 찾음"
+    },
+    {
+      "claim": "스마트 쉼터, 무장애 키오스크, 점자 안내 책자, 촉각·음성 종합안내판 설치",
+      "source_url": "https://www.kwnews.co.kr/page/view/2025120910393760899",
+      "quote_or_location": "강원일보 본문 사업 내용"
+    },
+    {
+      "claim": "열린 관광지 사업 2015년 시작",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976086",
+      "quote_or_location": "정책브리핑 2026.11.19 '2015년 사업 시작 이후'"
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

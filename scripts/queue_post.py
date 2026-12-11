@@ -60,7 +60,8 @@ def main():
     c = json.load(open(a.content, encoding='utf-8'))
     day, s = plan_slot(a.date, a.slot)
     time = a.time or s['time']
-    cap_type, tag_type = s['caption'], s['hashtag']
+    # 12-11 사용자 규칙: 본문은 항상 긴 형식(슬라이드 내용의 약 3분의 1). 짧은 본문 테스트는 중단.
+    cap_type, tag_type = 'long', s['hashtag']
     cta = c.get('cta') if c.get('cta') in CTA_LINE else s['cta']  # 강의 후기(L)는 content 가 정함
     tags = c.get(f'hashtags_{tag_type}') or DEFAULT_TAGS[tag_type]
     tags = tags[:5]  # 인스타 정책: 게시물당 해시태그 최대 5개

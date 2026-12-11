@@ -45,6 +45,28 @@ def overlay(im, strength=1.0, blur=0):
     return Image.composite(black, im, g)
 
 
+GRAD_START = float(os.environ.get('COVER_GRAD_START', 0.32))  # 그라데이션 시작 높이(0~1)
+GRAD_MAX = int(os.environ.get('COVER_GRAD_MAX', 250))           # 맨 아래 검정 진하기(0~255)
+
+
+def cover_overlay(im):
+    """표지용: 사진 위쪽은 밝게 그대로, 아래쪽만 검정 그라데이션 (피드가 어둡지 않게)."""
+    g = Image.new('L', (1, H))
+    for y in range(H):
+        t = y / H
+        if t < 0.14:          # 맨 위 로고·진행막대 읽히게 아주 살짝
+            a = 70 * (1 - t / 0.14)
+        elif t < GRAD_START:  # 사진 그대로
+            a = 0
+        else:                 # 아래로 갈수록 진한 검정
+            u = (t - GRAD_START) / (1 - GRAD_START)
+            a = GRAD_MAX * min(1, u ** 0.85 * 1.15)
+        g.putpixel((0, y), int(min(255, a)))
+    g = g.resize((W, H))
+    black = Image.new('RGB', (W, H), (8, 10, 9))
+    return Image.composite(black, im, g)
+
+
 def tokens(text):
     """'[[강조]]는 일반' → 단어 목록. 단어 = [(조각, 강조여부), ...] (조사가 강조어에 붙어 있으면 띄우지 않음)"""
     words, cur, hl, i = [], [], False, 0
@@ -93,9 +115,48 @@ def rich(d, x, y, text, font, maxw, color=WHITE, hcolor=LIME, gap=1.28):
     return y
 
 
+TITLE_SIZE = 84
+NUM_SIZE = 64  # 제목과 같은 크기(12-11 사용자: 숫자만 너무 크다)
+
+
+def rich_lines(d, text, font, maxw):
+    """[[강조]] 표시를 유지한 채 maxw 안으로 줄을 나눠 문자열 목록으로 돌려준다."""
+    out, cur, curw = [], [], 0
+    sp = d.textlength(' ', font=font)
+    for w in text.split(' '):
+        ww = d.textlength(w.replace('[[', '').replace(']]', ''), font=font)
+        if cur and curw + sp + ww > maxw:
+            out.append(' '.join(cur)); cur, curw = [], 0
+        cur.append(w); curw += (sp if curw else 0) + ww
+    if cur:
+        out.append(' '.join(cur))
+    # 강조가 줄을 넘어가면 양쪽 줄에서 닫고 연다
+    fixed, open_ = [], False
+    for ln in out:
+        s = ('[[' if open_ else '') + ln
+        open_ = s.count('[[') > s.count(']]')
+        fixed.append(s + (']]' if open_ else ''))
+    return fixed
+
+
+def balanced(d, s, font, maxw, wrapf):
+    """줄 끝에 한두 단어만 남지 않게, 줄 수는 그대로 두고 폭을 줄여 고르게 나눈다."""
+    lines = wrapf(d, s, font, maxw)
+    if len(lines) < 2:
+        return lines
+    best, w = lines, maxw
+    while w > maxw * 0.55:
+        w -= 20
+        cand = wrapf(d, s, font, w)
+        if len(cand) != len(lines):
+            break
+        best = cand
+    return best
+
+
 def plain(d, x, y, items, font, maxw, color, gap=1.55, wrapf=None):
     for s in items:
-        for ln in wrapf(d, s, font, maxw):
+        for ln in balanced(d, s, font, maxw, wrapf):
             d.text((x, y), ln, font=font, fill=color)
             y += int(font.size * gap)
         y += int(font.size * 0.35)
@@ -136,29 +197,37 @@ class PhotoDeck:
 
     def cover(self, n, total):
         F, p = self.F, self.p
-        im = overlay(load_photo(self.photos.get('cover')), 1.0)
+        im = cover_overlay(load_photo(self.photos.get('cover')))
         d = ImageDraw.Draw(im)
         self.chrome(d, n, total)
-        self.label(d, M, 170, p.get('tag', 'ESG × TOURISM'), filled=False, size=26)
-        # 제목은 아래쪽에 크게
-        lines = p['title']
-        fo = F('k', 96)
-        while fo.size > 60 and any(d.textlength(s.replace('[[', '').replace(']]', ''), font=fo) > W - 2 * M for s in lines):
-            fo = F('k', fo.size - 4)
+        # 제목은 아래 검정 영역에 크게
+        # 피드 통일감: 제목 크기 고정(줄이 길면 줄여서 맞추지 않고 다음 줄로 넘김)
+        fo = F('k', TITLE_SIZE)
+        lines = []
+        for s in p['title']:
+            lines += rich_lines(d, s, fo, W - 2 * M)
         sub = p.get('subtitle', '')
         subf = F('b', 36)
         sub_lines = self.wrap(d, sub, subf, W - 2 * M - 30)
-        block_h = len(lines) * int(fo.size * 1.22) + 40 + len(sub_lines) * int(subf.size * 1.5)
-        y = H - 170 - block_h
+        chip_h = 26 + 24
+        block_h = len(lines) * int(fo.size * 1.22) + 30 + len(sub_lines) * int(subf.size * 1.5) + 34 + chip_h
+        y = H - 160 - block_h
         for s in lines:
-            y = rich(d, M, y, s, fo, W - 2 * M, gap=1.22)
+            y = rich(d, M, y, s, fo, 10 ** 6, gap=1.22)
         y += 30
         d.rectangle((M, y + 4, M + 8, y + len(sub_lines) * int(subf.size * 1.5) - 6), fill=LIME)
         for ln in sub_lines:
             d.text((M + 30, y), ln, font=subf, fill=SOFTW); y += int(subf.size * 1.5)
-        if p.get('source'):
-            fo2 = F('r', 22); w = d.textlength(p['source'], font=fo2)
-            d.text((W - M - w, 180), p['source'], font=fo2, fill=SOFTW)
+        y += 34
+        # 작은 태그 칩 (제목 아래)
+        x = M
+        for t in [p.get('tag', 'ESG × TOURISM')] + ([p['source'].replace('출처 · ', '')] if p.get('source') else []):
+            fo2 = F('b', 24); w = d.textlength(t, font=fo2)
+            if x + w + 36 > W - M:
+                break
+            d.rounded_rectangle((x, y, x + w + 36, y + chip_h), radius=chip_h // 2, outline=(235, 235, 230), width=2)
+            d.text((x + 18, y + 11), t, font=fo2, fill=WHITE)
+            x += w + 36 + 14
         return im
 
     def story(self, n, total, i, st):
@@ -174,11 +243,11 @@ class PhotoDeck:
             y0 = y
             y = self.label(dr, M, y, f"{i + 1:02d}  {st.get('label', '')}") + 40
             if self.style == 'number' and st.get('num'):
-                fo = F('k', 210)
+                fo = F('k', NUM_SIZE)  # 모든 장 같은 크기
                 while dr.textlength(st['num'], font=fo) > maxw and fo.size > 90:
                     fo = F('k', fo.size - 10)
-                dr.text((M - 6, y - int(fo.size * 0.2)), st['num'], font=fo, fill=LIME)
-                y += int(fo.size * 1.0) + 10
+                dr.text((M, y), st['num'], font=fo, fill=LIME)
+                y += int(fo.size * 1.28)
             if self.style == 'qa' and st.get('q'):
                 y = rich(dr, M, y, 'Q. ' + st['q'], F('k', 58), maxw, gap=1.3) + 26
                 body_items = st['body']
@@ -186,7 +255,7 @@ class PhotoDeck:
                 y = plain(dr, M + 70, y + 2, body_items, F('b', 38), maxw - 70, SOFTW, wrapf=self.wrap)
             else:
                 y = rich(dr, M, y, st['head'], F('k', 64), maxw, gap=1.28) + 30
-                y = plain(dr, M, y, ['“' + st['body'][0] + '”'] + st['body'][1:], F('b', 38), maxw, SOFTW, wrapf=self.wrap)
+                y = plain(dr, M, y, ((['“' + st['body'][0] + '”'] + st['body'][1:]) if st.get('quote') else st['body']), F('b', 38), maxw, SOFTW, wrapf=self.wrap)
             return y - y0
 
         h = draw(probe, 0)
