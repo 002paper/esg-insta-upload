@@ -98,7 +98,7 @@
   ],
   "title_text": "여행사도 오버투어리즘을 막을 수 있을까?",
   "approved": true,
-  "status": "published",
+  "status": "deleted",
   "count": 8,
   "facts": [
     {
@@ -124,5 +124,6 @@
   ],
   "media_id": "18135108835830230",
   "permalink": "https://www.instagram.com/p/Dgzy01Bm3WD/",
-  "published_at": "2026-12-11T13:04:49+0000"
+  "published_at": "2026-12-11T13:04:49+0000",
+  "deleted_reason": "문장 수정본(3-fix)으로 교체"
 }
