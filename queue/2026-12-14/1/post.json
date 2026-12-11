@@ -6,8 +6,8 @@
     "관광지에도",
     "[[국제 기준]]이 있다?"
   ],
-  "subtitle": "GSTC와 섬 관광의 만남",
-  "source": "출처 · Travel Daily News · GSTC",
+  "subtitle": "GSTC와 섬 지속가능성 협약",
+  "source": "출처 · GSTC 기준 · Travel Daily News (2026.12.3)",
   "photos": {
     "cover": "jeju_coast",
     "end": "quiet_village"
@@ -17,10 +17,10 @@
       "label": "무슨 일?",
       "photo": "jeju_coast",
       "q": "어떤 소식인가요?",
-      "head": "GSTC가 [[섬 관광]] 지원에 나섰어요",
+      "head": "GSTC가 [[섬 관광]] 협약을 맺었어요",
       "body": [
-        "섬 지속가능성 회의 GTI와 손을 잡았어요.",
-        "관광에 기대는 섬들을 함께 돕자는 거예요."
+        "섬 단체 Greening the Islands와 12월 2일 맺었어요.",
+        "섬 지속가능성 지수를 GSTC 기준에 맞춰요."
       ]
     },
     {
@@ -30,7 +30,7 @@
       "head": "지속가능 관광의 [[국제 기준]]을 만드는 곳",
       "body": [
         "세계지속가능관광협의회의 약자예요.",
-        "관광지와 호텔·여행사용 기준이 따로 있어요."
+        "관광지용과 업계(호텔·여행사)용 기준이 있어요."
       ]
     },
     {
@@ -39,7 +39,7 @@
       "q": "무엇을 보나요?",
       "head": "[[4가지]] 축으로 평가해요",
       "body": [
-        "관리 체계, 지역 경제·사회, 문화, 환경이에요.",
+        "지속가능 경영, 사회경제, 문화, 환경 영향이에요.",
         "관광이 지역에 좋은지 골고루 봐요."
       ],
       "num": "4개 축"
@@ -71,8 +71,8 @@
       "[[공통 언어]], GSTC"
     ],
     "items": [
-      "GSTC·GTI 섬 관광 협력",
-      "관리·경제사회·문화·환경 4개 축",
+      "GSTC·Greening the Islands 협약",
+      "경영·사회경제·문화·환경 4개 축",
       "섬은 자원이 한정돼 기준이 더 중요"
     ]
   },
@@ -98,5 +98,22 @@
   "title_text": "관광지에도 국제 기준이 있다?",
   "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "facts": [
+    {
+      "claim": "GSTC와 Greening the Islands 재단, 2026.12.2 MoU. 섬 지속가능성 지수를 GSTC 기준에 맞춤",
+      "source_url": "https://www.traveldailynews.com/regional-news/europe/sustainable-island-tourism-gstc-gti-partnership/",
+      "quote_or_location": "Travel Daily News 2026.12.3. GSTC 원문 발표는 못 찾음(gstc.org 접속 차단)"
+    },
+    {
+      "claim": "GSTC 기준 4개 축: Sustainable management, Socioeconomic impacts, Cultural impacts, Environmental impacts",
+      "source_url": "https://gstcouncil.org/?p=330",
+      "quote_or_location": "GSTC Criteria Overview 'arranged in four pillars'"
+    },
+    {
+      "claim": "관광지용(Destination)·업계용(Industry, 호텔·여행사) 기준",
+      "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-I-revision-Terms-of-Reference.pdf",
+      "quote_or_location": "GSTC 문서 제목 'GSTC Industry Criteria for Hotels and Tour Operators', 'GSTC Destination Criteria v2.0'"
+    }
+  ]
 }
