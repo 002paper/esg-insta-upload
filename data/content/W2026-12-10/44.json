@@ -9,13 +9,13 @@
   "subtitle": "베네치아 당일 방문객 요금",
   "source": "출처 · 베네치아시 발표 (2026.7.29)",
   "photos": {
-    "cover": "crowd_city",
-    "end": "quiet_village"
+    "cover": "ve_rialto",
+    "end": "ve_grand"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "crowd_city",
+      "photo": "ve_gondola",
       "q": "어떤 제도인가요?",
       "head": "당일치기 관광객에게 [[입장료]]를 받아요",
       "body": [
@@ -26,7 +26,7 @@
     },
     {
       "label": "결과",
-      "photo": "crowd_street",
+      "photo": "ve_canal",
       "q": "얼마나 걷혔나요?",
       "head": "2026년 [[입장권]] 판매",
       "body": [
@@ -37,7 +37,7 @@
     },
     {
       "label": "변화",
-      "photo": "crowd_city",
+      "photo": "ve_grand",
       "q": "방문객이 줄었나요?",
       "head": "하루 평균 판매가 [[줄었어요]]",
       "body": [
@@ -48,7 +48,7 @@
     },
     {
       "label": "누가 면제?",
-      "photo": "quiet_village",
+      "photo": "ve_canal",
       "q": "모두 내야 하나요?",
       "head": "베네치아 [[숙박객]]은 면제",
       "body": [
@@ -58,7 +58,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "crowd_city",
+      "photo": "ve_gondola",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "당일치기도 [[비용]]을 함께 나눠요",
       "body": [

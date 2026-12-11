@@ -9,13 +9,13 @@
   "subtitle": "EU 배출권거래제(ETS) 확대안",
   "source": "출처 · IATA 보도자료 (2026.12.8)",
   "photos": {
-    "cover": "plane_sunset",
+    "cover": "air_gate",
     "end": "plane_wing"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "plane_sunset",
+      "photo": "air_board",
       "q": "무엇이 바뀌나요?",
       "head": "EU가 항공 [[탄소 비용]] 범위를 넓히려 해요",
       "body": [
@@ -26,7 +26,7 @@
     },
     {
       "label": "어디로?",
-      "photo": "plane_wing",
+      "photo": "eu_beach_aerial",
       "q": "어떤 노선이 해당되나요?",
       "head": "튀르키예·북아프리카·[[중동]] 노선",
       "body": [
@@ -36,7 +36,7 @@
     },
     {
       "label": "얼마나?",
-      "photo": "plane_sunset",
+      "photo": "air_traveler",
       "q": "얼마나 비싸지나요?",
       "head": "승객 1명당 늘어나는 [[비용]]",
       "body": [
@@ -47,7 +47,7 @@
     },
     {
       "label": "주의",
-      "photo": "plane_wing",
+      "photo": "air_terminal",
       "q": "이미 정해진 건가요?",
       "head": "아직은 [[제안 단계]]예요",
       "body": [

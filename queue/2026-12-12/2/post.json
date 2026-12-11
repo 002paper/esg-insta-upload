@@ -9,8 +9,8 @@
   "subtitle": "국산 지속가능항공유(SAF) 첫 상용 운항과 의무화 로드맵",
   "source": "출처 · 국토교통부·산업통상자원부 보도자료 (2024.8.31 / 2025.9.19)",
   "photos": {
-    "cover": "plane_wing",
-    "end": "plane_sunset"
+    "cover": "saf_refuel",
+    "end": "saf_fueler"
   },
   "story": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "label": "원료",
-      "photo": "plane_sunset",
+      "photo": "saf_fueler",
       "q": "무엇으로 만드나요?",
       "head": "[[폐식용유]]와 동물성 기름",
       "body": [
@@ -36,7 +36,7 @@
     },
     {
       "label": "의미",
-      "photo": "plane_wing",
+      "photo": "air_terminal",
       "q": "얼마나 의미 있나요?",
       "head": "한국의 세계 [[SAF 급유]] 순서",
       "body": [
@@ -47,7 +47,7 @@
     },
     {
       "label": "앞으로",
-      "photo": "plane_sunset",
+      "photo": "saf_refuel",
       "q": "앞으로는 어떻게 되나요?",
       "head": "2027년부터 [[공급 의무]]가 시작돼요",
       "body": [
@@ -58,7 +58,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "plane_wing",
+      "photo": "plane_sunset",
       "q": "여행자에게는 어떤 의미일까요?",
       "head": "[[의무화]]로 이어지는 첫걸음",
       "body": [
