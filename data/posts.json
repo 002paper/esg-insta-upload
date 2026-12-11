@@ -436,5 +436,32 @@
       "#여행"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-11-3",
+    "date": "2026-12-11",
+    "day": 3,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-11T21:30:00+09:00",
+    "published_at": "2026-12-11T13:04:49+0000",
+    "media_id": "18135108835830230",
+    "permalink": "https://www.instagram.com/p/Dgzy01Bm3WD/",
+    "kind": "carousel",
+    "title_text": "여행사도 오버투어리즘을 막을 수 있을까?",
+    "topic": "여행사용 오버투어리즘 가이드",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "short",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#지속가능관광",
+      "#오버투어리즘",
+      "#책임여행",
+      "#여행업",
+      "#ESG강의"
+    ],
+    "count": 8
   }
 ]
