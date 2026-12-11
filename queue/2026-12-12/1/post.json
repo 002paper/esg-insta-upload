@@ -121,5 +121,12 @@
       "source_url": "https://www.clydeco.com/en/insights/2026/07/eu-ets-a-targeted-revision-proposed-by-the-eur-1",
       "quote_or_location": "from 2029 to 2032 — 집행위 원문 직접 미확인, 로펌 분석으로 확인"
     }
-  ]
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

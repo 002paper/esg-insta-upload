@@ -122,5 +122,12 @@
       "source_url": "",
       "quote_or_location": ""
     }
-  ]
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

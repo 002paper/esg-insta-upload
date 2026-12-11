@@ -118,5 +118,12 @@
       "source_url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/derechos-sociales-consumo-agenda-2030/paginas/2025/300725-retirada-anuncios-airbnb.aspx",
       "quote_or_location": "La Moncloa 2025.7.30 보도자료"
     }
-  ]
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

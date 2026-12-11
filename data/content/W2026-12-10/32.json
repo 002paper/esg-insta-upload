@@ -114,5 +114,12 @@
       "quote_or_location": "La Moncloa 2025.7.30 보도자료"
     }
   ],
-  "title_text": "해외 관광객 9,680만 명, 스페인의 선택은?"
+  "title_text": "해외 관광객 9,680만 명, 스페인의 선택은?",
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

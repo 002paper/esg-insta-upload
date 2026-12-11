@@ -62,8 +62,8 @@
       "q": "관광지에는 어떤 의미일까요?",
       "head": "보호와 편의 사이 [[균형]]이 필요해요",
       "body": [
-        "꼭 필요한 곳만 관리하면 참여도가 높아져요.",
-        "데이터로 판단하는 게 핵심이에요."
+        "꼭 필요한 곳만 관리하면 이용이 편해져요.",
+        "예약률 같은 데이터로 판단하는 게 핵심이에요."
       ]
     }
   ],
@@ -122,5 +122,12 @@
       "source_url": "https://res.knps.or.kr/community/board/notice/boardList.do",
       "quote_or_location": "국립공원 예약시스템 공지 '[지리산전남] 2027년 노고단 탐방 예약제 운영 변경 공고'(2026-11-21) / 환경일보 보도자료 게재본 https://www.hkbs.co.kr/news/articleView.html?idxno=839609"
     }
-  ]
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

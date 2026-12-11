@@ -41,7 +41,7 @@
       "head": "2015년부터 만든 [[누적]] 열린 관광지",
       "body": [
         "이번 30곳까지 완성되면 242곳이 돼요.",
-        "한 곳씩 1년 동안 고치는 사업이에요."
+        "관광지마다 1년 동안 고치는 사업이에요."
       ],
       "num": "242곳"
     },
@@ -122,5 +122,12 @@
       "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976086",
       "quote_or_location": "본문 마지막 문단 인용"
     }
-  ]
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }
