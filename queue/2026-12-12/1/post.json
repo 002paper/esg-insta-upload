@@ -98,7 +98,7 @@
   ],
   "title_text": "유럽발 휴가 비행기, 탄소값이 붙는다?",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "count": 8,
   "facts": [
     {
@@ -128,5 +128,8 @@
     "facts": "ok",
     "checked_at": "2026-12-11T23:23+09:00",
     "by": "게시 전 검수(12-11 사용자 규칙)"
-  }
+  },
+  "media_id": "18112572400944237",
+  "permalink": "https://www.instagram.com/p/Dg06qHWDIA1/",
+  "published_at": "2026-12-11T23:32:29+0000"
 }

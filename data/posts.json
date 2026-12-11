@@ -491,5 +491,32 @@
       "#ESG강의"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-12-1",
+    "date": "2026-12-12",
+    "day": 4,
+    "slot": 1,
+    "band": "아침",
+    "publish_at": "2026-12-12T08:30:00+09:00",
+    "published_at": "2026-12-11T23:32:29+0000",
+    "media_id": "18112572400944237",
+    "permalink": "https://www.instagram.com/p/Dg06qHWDIA1/",
+    "kind": "carousel",
+    "title_text": "유럽발 휴가 비행기, 탄소값이 붙는다?",
+    "topic": "EU 배출권거래제 확대와 항공료",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#배출권거래제",
+      "#탄소가격",
+      "#지속가능관광",
+      "#친환경여행",
+      "#ESG강의"
+    ],
+    "count": 8
   }
 ]
