@@ -45,6 +45,28 @@ def overlay(im, strength=1.0, blur=0):
     return Image.composite(black, im, g)
 
 
+GRAD_START = float(os.environ.get('COVER_GRAD_START', 0.32))  # 그라데이션 시작 높이(0~1)
+GRAD_MAX = int(os.environ.get('COVER_GRAD_MAX', 250))           # 맨 아래 검정 진하기(0~255)
+
+
+def cover_overlay(im):
+    """표지용: 사진 위쪽은 밝게 그대로, 아래쪽만 검정 그라데이션 (피드가 어둡지 않게)."""
+    g = Image.new('L', (1, H))
+    for y in range(H):
+        t = y / H
+        if t < 0.14:          # 맨 위 로고·진행막대 읽히게 아주 살짝
+            a = 70 * (1 - t / 0.14)
+        elif t < GRAD_START:  # 사진 그대로
+            a = 0
+        else:                 # 아래로 갈수록 진한 검정
+            u = (t - GRAD_START) / (1 - GRAD_START)
+            a = GRAD_MAX * min(1, u ** 0.85 * 1.15)
+        g.putpixel((0, y), int(min(255, a)))
+    g = g.resize((W, H))
+    black = Image.new('RGB', (W, H), (8, 10, 9))
+    return Image.composite(black, im, g)
+
+
 def tokens(text):
     """'[[강조]]는 일반' → 단어 목록. 단어 = [(조각, 강조여부), ...] (조사가 강조어에 붙어 있으면 띄우지 않음)"""
     words, cur, hl, i = [], [], False, 0
@@ -136,11 +158,10 @@ class PhotoDeck:
 
     def cover(self, n, total):
         F, p = self.F, self.p
-        im = overlay(load_photo(self.photos.get('cover')), 1.0)
+        im = cover_overlay(load_photo(self.photos.get('cover')))
         d = ImageDraw.Draw(im)
         self.chrome(d, n, total)
-        self.label(d, M, 170, p.get('tag', 'ESG × TOURISM'), filled=False, size=26)
-        # 제목은 아래쪽에 크게
+        # 제목은 아래 검정 영역에 크게
         lines = p['title']
         fo = F('k', 96)
         while fo.size > 60 and any(d.textlength(s.replace('[[', '').replace(']]', ''), font=fo) > W - 2 * M for s in lines):
@@ -148,17 +169,25 @@ class PhotoDeck:
         sub = p.get('subtitle', '')
         subf = F('b', 36)
         sub_lines = self.wrap(d, sub, subf, W - 2 * M - 30)
-        block_h = len(lines) * int(fo.size * 1.22) + 40 + len(sub_lines) * int(subf.size * 1.5)
-        y = H - 170 - block_h
+        chip_h = 26 + 24
+        block_h = len(lines) * int(fo.size * 1.22) + 30 + len(sub_lines) * int(subf.size * 1.5) + 34 + chip_h
+        y = H - 160 - block_h
         for s in lines:
             y = rich(d, M, y, s, fo, W - 2 * M, gap=1.22)
         y += 30
         d.rectangle((M, y + 4, M + 8, y + len(sub_lines) * int(subf.size * 1.5) - 6), fill=LIME)
         for ln in sub_lines:
             d.text((M + 30, y), ln, font=subf, fill=SOFTW); y += int(subf.size * 1.5)
-        if p.get('source'):
-            fo2 = F('r', 22); w = d.textlength(p['source'], font=fo2)
-            d.text((W - M - w, 180), p['source'], font=fo2, fill=SOFTW)
+        y += 34
+        # 작은 태그 칩 (제목 아래)
+        x = M
+        for t in [p.get('tag', 'ESG × TOURISM')] + ([p['source'].replace('출처 · ', '')] if p.get('source') else []):
+            fo2 = F('b', 24); w = d.textlength(t, font=fo2)
+            if x + w + 36 > W - M:
+                break
+            d.rounded_rectangle((x, y, x + w + 36, y + chip_h), radius=chip_h // 2, outline=(235, 235, 230), width=2)
+            d.text((x + 18, y + 11), t, font=fo2, fill=WHITE)
+            x += w + 36 + 14
         return im
 
     def story(self, n, total, i, st):
