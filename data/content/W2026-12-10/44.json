@@ -112,5 +112,12 @@
       "source_url": "https://live.comune.venezia.it/it/2025/04/contributo-di-accesso-venezia-tutte-le-informazioni-utili-0",
       "quote_or_location": "'coloro che soggiornano in strutture ricettive situate all'interno del territorio comunale'"
     }
-  ]
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }

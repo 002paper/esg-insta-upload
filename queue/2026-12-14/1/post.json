@@ -61,7 +61,7 @@
       "head": "제주·남해 섬들도 [[기준]]이 필요해요",
       "body": [
         "국제 기준을 쓰면 비교와 개선이 쉬워요.",
-        "인증은 해외 관광객 신뢰로 이어져요."
+        "기준을 맞추면 노력을 객관적으로 보여줄 수 있어요."
       ]
     }
   ],
@@ -115,5 +115,12 @@
       "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-I-revision-Terms-of-Reference.pdf",
       "quote_or_location": "GSTC 문서 제목 'GSTC Industry Criteria for Hotels and Tour Operators', 'GSTC Destination Criteria v2.0'"
     }
-  ]
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-11T23:23+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  }
 }
