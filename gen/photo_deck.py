@@ -116,7 +116,7 @@ def rich(d, x, y, text, font, maxw, color=WHITE, hcolor=LIME, gap=1.28):
 
 
 TITLE_SIZE = 84
-NUM_SIZE = 170
+NUM_SIZE = 64  # 제목과 같은 크기(12-11 사용자: 숫자만 너무 크다)
 
 
 def rich_lines(d, text, font, maxw):
@@ -246,8 +246,8 @@ class PhotoDeck:
                 fo = F('k', NUM_SIZE)  # 모든 장 같은 크기
                 while dr.textlength(st['num'], font=fo) > maxw and fo.size > 90:
                     fo = F('k', fo.size - 10)
-                dr.text((M - 6, y - int(fo.size * 0.2)), st['num'], font=fo, fill=LIME)
-                y += int(fo.size * 1.0) + 10
+                dr.text((M, y), st['num'], font=fo, fill=LIME)
+                y += int(fo.size * 1.28)
             if self.style == 'qa' and st.get('q'):
                 y = rich(dr, M, y, 'Q. ' + st['q'], F('k', 58), maxw, gap=1.3) + 26
                 body_items = st['body']

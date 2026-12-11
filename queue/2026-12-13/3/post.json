@@ -26,7 +26,7 @@
     },
     {
       "label": "열린관광지?",
-      "photo": "wc_help",
+      "photo": "wc_station",
       "q": "열린관광지가 뭔가요?",
       "head": "[[누구나]] 불편 없이 즐기는 관광지",
       "body": [
@@ -36,7 +36,7 @@
     },
     {
       "label": "바뀌는 것",
-      "photo": "wc_station",
+      "photo": "wcx_bridge",
       "q": "무엇이 생기나요?",
       "head": "[[무장애]] 키오스크와 쉼터",
       "body": [
@@ -46,7 +46,7 @@
     },
     {
       "label": "안내",
-      "photo": "wc_view",
+      "photo": "dh_walk",
       "q": "눈이 불편하면요?",
       "head": "손과 [[귀로]] 읽는 안내판",
       "body": [
@@ -56,7 +56,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "dh_walk",
+      "photo": "dh_rocks",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "접근성이 곧 [[관광 경쟁력]]",
       "body": [

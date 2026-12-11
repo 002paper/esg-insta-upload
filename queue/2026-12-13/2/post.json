@@ -26,7 +26,7 @@
     },
     {
       "label": "왜?",
-      "photo": "pc_mountain_field",
+      "photo": "ft_path",
       "q": "왜 풀었나요?",
       "head": "예약률이 [[낮았기]] 때문이에요",
       "body": [
@@ -37,7 +37,7 @@
     },
     {
       "label": "남은 곳",
-      "photo": "jiri_bridge",
+      "photo": "ft_dirt",
       "q": "아직 예약해야 하는 곳은요?",
       "head": "예약제를 [[유지]]하는 곳",
       "body": [
@@ -58,7 +58,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "np_peak",
+      "photo": "ft_fence",
       "q": "관광지에는 어떤 의미일까요?",
       "head": "보호와 편의 사이 [[균형]]이 필요해요",
       "body": [
