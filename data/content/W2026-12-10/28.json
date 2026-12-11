@@ -9,13 +9,13 @@
   "subtitle": "GSTC와 섬 지속가능성 협약",
   "source": "출처 · GSTC 기준 · Travel Daily News (2026.12.3)",
   "photos": {
-    "cover": "jeju_coast",
-    "end": "quiet_village"
+    "cover": "is_aerial",
+    "end": "is_green"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "jeju_coast",
+      "photo": "is_tropical",
       "q": "어떤 소식인가요?",
       "head": "GSTC가 [[섬 관광]] 협약을 맺었어요",
       "body": [
@@ -25,7 +25,7 @@
     },
     {
       "label": "GSTC?",
-      "photo": "quiet_village",
+      "photo": "is_green",
       "q": "GSTC가 뭔가요?",
       "head": "지속가능 관광의 [[국제 기준]]을 만드는 곳",
       "body": [
@@ -35,7 +35,7 @@
     },
     {
       "label": "4가지 축",
-      "photo": "jeju_coast",
+      "photo": "is_church",
       "q": "무엇을 보나요?",
       "head": "GSTC가 [[평가]]하는 기준",
       "body": [
@@ -46,7 +46,7 @@
     },
     {
       "label": "왜 섬?",
-      "photo": "quiet_village",
+      "photo": "is_aerial",
       "q": "왜 섬이 중요한가요?",
       "head": "섬은 관광에 [[더 약해요]]",
       "body": [

@@ -9,13 +9,13 @@
   "subtitle": "스페인 오버투어리즘 단속",
   "source": "출처 · 스페인 정부·바르셀로나시 발표",
   "photos": {
-    "cover": "crowd_city",
-    "end": "crowd_street"
+    "cover": "es_aerial",
+    "end": "es_street"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "crowd_city",
+      "photo": "es_crowd",
       "q": "무엇이 문제인가요?",
       "head": "2025년 스페인을 찾은 [[해외 관광객]]",
       "body": [
@@ -26,7 +26,7 @@
     },
     {
       "label": "바르셀로나",
-      "photo": "crowd_street",
+      "photo": "es_balcony",
       "q": "바르셀로나는 무엇을 하나요?",
       "head": "바르셀로나 관광 숙소를 [[집으로]]",
       "body": [
@@ -37,7 +37,7 @@
     },
     {
       "label": "전국",
-      "photo": "crowd_city",
+      "photo": "es_street",
       "q": "나라 전체로는요?",
       "head": "단기 임대 [[등록번호]] 의무화",
       "body": [
@@ -48,7 +48,7 @@
     },
     {
       "label": "플랫폼",
-      "photo": "crowd_street",
+      "photo": "es_aerial",
       "q": "광고는 어떻게 됐나요?",
       "head": "무허가 숙소 [[광고]] 삭제",
       "body": [
@@ -59,7 +59,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "crowd_city",
+      "photo": "es_crowd",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "주민이 떠나면 [[관광]]도 무너져요",
       "body": [

@@ -9,13 +9,13 @@
   "subtitle": "동해시 2026 열린관광지 조성",
   "source": "출처 · 문체부·한국관광공사 선정 (강원일보, 2025.12.10)",
   "photos": {
-    "cover": "jeju_coast",
-    "end": "wheelchair_park"
+    "cover": "dh_waves",
+    "end": "dh_waves"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "jeju_coast",
+      "photo": "dh_rocks",
       "q": "무엇이 선정됐나요?",
       "head": "동해시 관광지가 [[열린관광지]]로",
       "body": [
@@ -26,7 +26,7 @@
     },
     {
       "label": "열린관광지?",
-      "photo": "wheelchair_park",
+      "photo": "wc_help",
       "q": "열린관광지가 뭔가요?",
       "head": "[[누구나]] 불편 없이 즐기는 관광지",
       "body": [
@@ -36,7 +36,7 @@
     },
     {
       "label": "바뀌는 것",
-      "photo": "wheelchair_walk",
+      "photo": "wc_station",
       "q": "무엇이 생기나요?",
       "head": "[[무장애]] 키오스크와 쉼터",
       "body": [
@@ -46,7 +46,7 @@
     },
     {
       "label": "안내",
-      "photo": "wheelchair_park",
+      "photo": "wc_view",
       "q": "눈이 불편하면요?",
       "head": "손과 [[귀로]] 읽는 안내판",
       "body": [
@@ -56,7 +56,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "jeju_coast",
+      "photo": "dh_walk",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "접근성이 곧 [[관광 경쟁력]]",
       "body": [
