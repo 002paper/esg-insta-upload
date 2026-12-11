@@ -115,6 +115,30 @@ def rich(d, x, y, text, font, maxw, color=WHITE, hcolor=LIME, gap=1.28):
     return y
 
 
+TITLE_SIZE = 84
+NUM_SIZE = 170
+
+
+def rich_lines(d, text, font, maxw):
+    """[[강조]] 표시를 유지한 채 maxw 안으로 줄을 나눠 문자열 목록으로 돌려준다."""
+    out, cur, curw = [], [], 0
+    sp = d.textlength(' ', font=font)
+    for w in text.split(' '):
+        ww = d.textlength(w.replace('[[', '').replace(']]', ''), font=font)
+        if cur and curw + sp + ww > maxw:
+            out.append(' '.join(cur)); cur, curw = [], 0
+        cur.append(w); curw += (sp if curw else 0) + ww
+    if cur:
+        out.append(' '.join(cur))
+    # 강조가 줄을 넘어가면 양쪽 줄에서 닫고 연다
+    fixed, open_ = [], False
+    for ln in out:
+        s = ('[[' if open_ else '') + ln
+        open_ = s.count('[[') > s.count(']]')
+        fixed.append(s + (']]' if open_ else ''))
+    return fixed
+
+
 def balanced(d, s, font, maxw, wrapf):
     """줄 끝에 한두 단어만 남지 않게, 줄 수는 그대로 두고 폭을 줄여 고르게 나눈다."""
     lines = wrapf(d, s, font, maxw)
@@ -177,10 +201,11 @@ class PhotoDeck:
         d = ImageDraw.Draw(im)
         self.chrome(d, n, total)
         # 제목은 아래 검정 영역에 크게
-        lines = p['title']
-        fo = F('k', 96)
-        while fo.size > 60 and any(d.textlength(s.replace('[[', '').replace(']]', ''), font=fo) > W - 2 * M for s in lines):
-            fo = F('k', fo.size - 4)
+        # 피드 통일감: 제목 크기 고정(줄이 길면 줄여서 맞추지 않고 다음 줄로 넘김)
+        fo = F('k', TITLE_SIZE)
+        lines = []
+        for s in p['title']:
+            lines += rich_lines(d, s, fo, W - 2 * M)
         sub = p.get('subtitle', '')
         subf = F('b', 36)
         sub_lines = self.wrap(d, sub, subf, W - 2 * M - 30)
@@ -188,7 +213,7 @@ class PhotoDeck:
         block_h = len(lines) * int(fo.size * 1.22) + 30 + len(sub_lines) * int(subf.size * 1.5) + 34 + chip_h
         y = H - 160 - block_h
         for s in lines:
-            y = rich(d, M, y, s, fo, W - 2 * M, gap=1.22)
+            y = rich(d, M, y, s, fo, 10 ** 6, gap=1.22)
         y += 30
         d.rectangle((M, y + 4, M + 8, y + len(sub_lines) * int(subf.size * 1.5) - 6), fill=LIME)
         for ln in sub_lines:
@@ -218,7 +243,7 @@ class PhotoDeck:
             y0 = y
             y = self.label(dr, M, y, f"{i + 1:02d}  {st.get('label', '')}") + 40
             if self.style == 'number' and st.get('num'):
-                fo = F('k', 210)
+                fo = F('k', NUM_SIZE)  # 모든 장 같은 크기
                 while dr.textlength(st['num'], font=fo) > maxw and fo.size > 90:
                     fo = F('k', fo.size - 10)
                 dr.text((M - 6, y - int(fo.size * 0.2)), st['num'], font=fo, fill=LIME)
