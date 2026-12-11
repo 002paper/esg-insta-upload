@@ -115,9 +115,24 @@ def rich(d, x, y, text, font, maxw, color=WHITE, hcolor=LIME, gap=1.28):
     return y
 
 
+def balanced(d, s, font, maxw, wrapf):
+    """줄 끝에 한두 단어만 남지 않게, 줄 수는 그대로 두고 폭을 줄여 고르게 나눈다."""
+    lines = wrapf(d, s, font, maxw)
+    if len(lines) < 2:
+        return lines
+    best, w = lines, maxw
+    while w > maxw * 0.55:
+        w -= 20
+        cand = wrapf(d, s, font, w)
+        if len(cand) != len(lines):
+            break
+        best = cand
+    return best
+
+
 def plain(d, x, y, items, font, maxw, color, gap=1.55, wrapf=None):
     for s in items:
-        for ln in wrapf(d, s, font, maxw):
+        for ln in balanced(d, s, font, maxw, wrapf):
             d.text((x, y), ln, font=font, fill=color)
             y += int(font.size * gap)
         y += int(font.size * 0.35)
@@ -215,7 +230,7 @@ class PhotoDeck:
                 y = plain(dr, M + 70, y + 2, body_items, F('b', 38), maxw - 70, SOFTW, wrapf=self.wrap)
             else:
                 y = rich(dr, M, y, st['head'], F('k', 64), maxw, gap=1.28) + 30
-                y = plain(dr, M, y, ['“' + st['body'][0] + '”'] + st['body'][1:], F('b', 38), maxw, SOFTW, wrapf=self.wrap)
+                y = plain(dr, M, y, ((['“' + st['body'][0] + '”'] + st['body'][1:]) if st.get('quote') else st['body']), F('b', 38), maxw, SOFTW, wrapf=self.wrap)
             return y - y0
 
         h = draw(probe, 0)
