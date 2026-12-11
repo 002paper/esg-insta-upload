@@ -9,13 +9,13 @@
   "subtitle": "문체부 내년 열린 관광지 선정",
   "source": "출처 · 문화체육관광부 (2026.11.19)",
   "photos": {
-    "cover": "wheelchair_walk",
+    "cover": "wc_view",
     "end": "wc_beach"
   },
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "wc_view",
+      "photo": "wc_help",
       "q": "무엇이 발표됐나요?",
       "head": "열린 관광지가 [[새로]] 뽑혔어요",
       "body": [
@@ -26,7 +26,7 @@
     },
     {
       "label": "열린 관광지?",
-      "photo": "wc_help",
+      "photo": "wcx_chair",
       "q": "열린 관광지가 뭔가요?",
       "head": "누구나 [[불편 없이]] 즐기는 관광지",
       "body": [
@@ -36,7 +36,7 @@
     },
     {
       "label": "누적",
-      "photo": "wc_station",
+      "photo": "wcx_blue",
       "q": "지금까지 얼마나 생겼나요?",
       "head": "2015년부터 만든 [[누적]] 열린 관광지",
       "body": [
@@ -47,7 +47,7 @@
     },
     {
       "label": "연결",
-      "photo": "wc_beach",
+      "photo": "wcx_man",
       "q": "다른 사업도 있나요?",
       "head": "경주·포항이 [[함께]] 만들어요",
       "body": [
@@ -58,7 +58,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "wheelchair_park",
+      "photo": "wc_beach",
       "q": "우리 관광지에는 어떤 의미일까요?",
       "head": "무장애는 [[모두에게]] 편한 설계",
       "body": [

@@ -15,7 +15,7 @@
   "story": [
     {
       "label": "무슨 일?",
-      "photo": "plane_wing",
+      "photo": "ap_gold",
       "q": "어떤 일이 있었나요?",
       "head": "국산 [[SAF]]로 첫 상용 비행을 했어요",
       "body": [
@@ -47,7 +47,7 @@
     },
     {
       "label": "앞으로",
-      "photo": "saf_refuel",
+      "photo": "ap_landing",
       "q": "앞으로는 어떻게 되나요?",
       "head": "2027년부터 [[공급 의무]]가 시작돼요",
       "body": [
@@ -58,7 +58,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "plane_sunset",
+      "photo": "ap_cloud",
       "q": "여행자에게는 어떤 의미일까요?",
       "head": "[[의무화]]로 이어지는 첫걸음",
       "body": [

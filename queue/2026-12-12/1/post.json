@@ -10,7 +10,7 @@
   "source": "출처 · IATA 보도자료 (2026.12.8)",
   "photos": {
     "cover": "air_gate",
-    "end": "plane_wing"
+    "end": "ap_sunset"
   },
   "story": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "label": "어디로?",
-      "photo": "eu_beach_aerial",
+      "photo": "ap_takeoff",
       "q": "어떤 노선이 해당되나요?",
       "head": "튀르키예·북아프리카·[[중동]] 노선",
       "body": [
@@ -47,7 +47,7 @@
     },
     {
       "label": "주의",
-      "photo": "air_terminal",
+      "photo": "ap_sky",
       "q": "이미 정해진 건가요?",
       "head": "아직은 [[제안 단계]]예요",
       "body": [
@@ -57,7 +57,7 @@
     },
     {
       "label": "우리에게는?",
-      "photo": "plane_sunset",
+      "photo": "ap_sunset",
       "q": "우리에게는 어떤 의미일까요?",
       "head": "탄소가 [[여행 가격]]에 들어오는 시대",
       "body": [
