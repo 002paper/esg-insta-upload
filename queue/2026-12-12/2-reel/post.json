@@ -16,9 +16,12 @@
   "duration": 47.9,
   "voice": "ko-KR-SunHiNeural",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "id": "2026-12-12-2-reel",
   "publish_at": "2026-12-12T12:10:00+09:00",
   "cta": "B",
-  "slot": 2
+  "slot": 2,
+  "media_id": "17893145007479760",
+  "permalink": "https://www.instagram.com/reel/Dg1T5tEBZDK/",
+  "published_at": "2026-12-12T03:13:27+0000"
 }

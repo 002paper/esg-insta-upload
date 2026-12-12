@@ -518,5 +518,32 @@
       "#ESG강의"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-12-2-reel",
+    "date": null,
+    "day": null,
+    "slot": 2,
+    "band": null,
+    "publish_at": "2026-12-12T12:10:00+09:00",
+    "published_at": "2026-12-12T03:13:27+0000",
+    "media_id": "17893145007479760",
+    "permalink": "https://www.instagram.com/reel/Dg1T5tEBZDK/",
+    "kind": "reel",
+    "title_text": "폐식용유로 나는 비행기가 있다?",
+    "topic": "대한항공 국산 SAF 상용 운항",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#ESG",
+      "#항공",
+      "#대한항공",
+      "#탄소중립",
+      "#친환경"
+    ],
+    "count": null
   }
 ]
