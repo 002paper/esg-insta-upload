@@ -1,5 +1,5 @@
 {
- "n_posts": 0,
+ "n_posts": 12,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -8,13 +8,245 @@
   "likes": 1,
   "comments": 2
  },
- "time": [],
- "band": [],
- "theme": [],
- "style": [],
- "combo": [],
- "cta": [],
- "caption_type": [],
- "hashtag_type": [],
- "top_posts": []
+ "time": [
+  {
+   "value": "08:30",
+   "label": "08:30",
+   "n": 1,
+   "avg_score": 140.0,
+   "avg_reach": 5.0,
+   "avg_profile_visits": 1.0
+  },
+  {
+   "value": "19:00",
+   "label": "19:00",
+   "n": 1,
+   "avg_score": 120.0,
+   "avg_reach": 5.0,
+   "avg_profile_visits": 1.0
+  },
+  {
+   "value": "22:25",
+   "label": "22:25",
+   "n": 3,
+   "avg_score": 43.33,
+   "avg_reach": 4.7,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": "21:33",
+   "label": "21:33",
+   "n": 1,
+   "avg_score": 40.0,
+   "avg_reach": 5.0,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": "22:30",
+   "label": "22:30",
+   "n": 4,
+   "avg_score": 37.27,
+   "avg_reach": 11.8,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": "12:10",
+   "label": "12:10",
+   "n": 1,
+   "avg_score": 10.71,
+   "avg_reach": 28.0,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": "21:54",
+   "label": "21:54",
+   "n": 1,
+   "avg_score": 0.87,
+   "avg_reach": 115.0,
+   "avg_profile_visits": 0.0
+  }
+ ],
+ "band": [
+  {
+   "value": "아침",
+   "label": "아침",
+   "n": 1,
+   "avg_score": 140.0,
+   "avg_reach": 5.0,
+   "avg_profile_visits": 1.0
+  },
+  {
+   "value": "저녁",
+   "label": "저녁",
+   "n": 8,
+   "avg_score": 51.36,
+   "avg_reach": 18.6,
+   "avg_profile_visits": 0.12
+  },
+  {
+   "value": null,
+   "label": null,
+   "n": 3,
+   "avg_score": 13.27,
+   "avg_reach": 21.7,
+   "avg_profile_visits": 0.0
+  }
+ ],
+ "theme": [
+  {
+   "value": "photo",
+   "label": "photo",
+   "n": 12,
+   "avg_score": 49.22,
+   "avg_reach": 18.2,
+   "avg_profile_visits": 0.17
+  }
+ ],
+ "style": [
+  {
+   "value": "number",
+   "label": "숫자 카드형",
+   "n": 12,
+   "avg_score": 49.22,
+   "avg_reach": 18.2,
+   "avg_profile_visits": 0.17
+  }
+ ],
+ "combo": [
+  {
+   "value": "photo+number",
+   "label": "photo+number",
+   "n": 12,
+   "avg_score": 49.22,
+   "avg_reach": 18.2,
+   "avg_profile_visits": 0.17
+  }
+ ],
+ "cta": [
+  {
+   "value": "B",
+   "label": "CTA B(팀과 나눠요)",
+   "n": 2,
+   "avg_score": 90.0,
+   "avg_reach": 5.0,
+   "avg_profile_visits": 0.5
+  },
+  {
+   "value": "A",
+   "label": "CTA A(강의 필요?)",
+   "n": 7,
+   "avg_score": 54.39,
+   "avg_reach": 8.1,
+   "avg_profile_visits": 0.14
+  },
+  {
+   "value": null,
+   "label": null,
+   "n": 3,
+   "avg_score": 9.99,
+   "avg_reach": 50.7,
+   "avg_profile_visits": 0.0
+  }
+ ],
+ "caption_type": [
+  {
+   "value": "long",
+   "label": "정보+질문 캡션",
+   "n": 4,
+   "avg_score": 90.0,
+   "avg_reach": 5.0,
+   "avg_profile_visits": 0.5
+  },
+  {
+   "value": "short",
+   "label": "짧은 캡션",
+   "n": 4,
+   "avg_score": 47.5,
+   "avg_reach": 4.8,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": null,
+   "label": null,
+   "n": 4,
+   "avg_score": 10.17,
+   "avg_reach": 45.0,
+   "avg_profile_visits": 0.0
+  }
+ ],
+ "hashtag_type": [
+  {
+   "value": "broad",
+   "label": "대형 해시태그",
+   "n": 6,
+   "avg_score": 75.0,
+   "avg_reach": 4.8,
+   "avg_profile_visits": 0.33
+  },
+  {
+   "value": "niche",
+   "label": "니치 해시태그",
+   "n": 2,
+   "avg_score": 50.0,
+   "avg_reach": 5.0,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": null,
+   "label": null,
+   "n": 4,
+   "avg_score": 10.17,
+   "avg_reach": 45.0,
+   "avg_profile_visits": 0.0
+  }
+ ],
+ "recommend": {
+  "times": {
+   "아침": "08:30",
+   "저녁": "19:00"
+  },
+  "design_types": [
+   "photo+number"
+  ],
+  "cta": "B",
+  "caption_type": "long",
+  "hashtag_type": "broad"
+ },
+ "top_posts": [
+  {
+   "id": "2026-12-10-1",
+   "title": "사람에 치이는 여행지, 대신 어디로 갈까?",
+   "score": 140.0,
+   "reach": 5,
+   "permalink": "https://www.instagram.com/p/DgvxFboDfFm/"
+  },
+  {
+   "id": "2026-12-10-3",
+   "title": "숙박비의 16%가 세금인 도시",
+   "score": 120.0,
+   "reach": 5,
+   "permalink": "https://www.instagram.com/p/Dgw5J-IFzGU/"
+  },
+  {
+   "id": "2026-12-09-7",
+   "title": "회사 출장 비행기표에 탄소값이 붙는다?",
+   "score": 60.0,
+   "reach": 5,
+   "permalink": "https://www.instagram.com/p/DgutJpblz9W/"
+  },
+  {
+   "id": "2026-12-09-8",
+   "title": "제주 렌터카, 전기차로 바뀌는 이유",
+   "score": 60.0,
+   "reach": 5,
+   "permalink": "https://www.instagram.com/p/DgutOsAF2oX/"
+  },
+  {
+   "id": "2026-12-09-4",
+   "title": "쓰레기 줍는 여행, 왜 무료일까?",
+   "score": 50.0,
+   "reach": 4,
+   "permalink": "https://www.instagram.com/p/DgusUMPDX6f/"
+  }
+ ]
 }
