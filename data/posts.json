@@ -545,5 +545,32 @@
       "#친환경"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-12-3",
+    "date": "2026-12-12",
+    "day": 4,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-12T21:30:00+09:00",
+    "published_at": "2026-12-12T12:32:42+0000",
+    "media_id": "18025179677731413",
+    "permalink": "https://www.instagram.com/p/Dg2T8lSoGf0/",
+    "kind": "carousel",
+    "title_text": "여름 휴가, 봄으로 옮겨질까?",
+    "topic": "기후변화가 바꾸는 유럽 여행 시기",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#기후위기",
+      "#지속가능관광",
+      "#비수기여행",
+      "#책임여행",
+      "#ESG강의"
+    ],
+    "count": 8
   }
 ]
