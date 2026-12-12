@@ -29,7 +29,7 @@ def score(m):
 def group(rows, key):
     g = defaultdict(list)
     for r in rows:
-        g[r[key]].append(r)
+        g[r.get(key)].append(r)
     out = []
     for k, v in g.items():
         sc = [r['score'] for r in v if r['score'] is not None]
@@ -69,7 +69,8 @@ def main():
             'caption_type': summary['caption_type'][0]['value'] if summary['caption_type'] else None,
             'hashtag_type': summary['hashtag_type'][0]['value'] if summary['hashtag_type'] else None,
         }
-    summary['top_posts'] = sorted([{k: r[k] for k in ['id', 'title', 'score', 'reach', 'permalink']} for r in rows],
+    summary['top_posts'] = sorted([{'id': r.get('id'), 'title': r.get('title') or r.get('title_text') or r.get('topic'), 'score': r.get('score'),
+                                    'reach': r.get('reach'), 'permalink': r.get('permalink')} for r in rows],
                                   key=lambda x: -(x['score'] or -1))[:5]
     json.dump(summary, open('data/summary.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(json.dumps(summary.get('recommend', {}), ensure_ascii=False))
