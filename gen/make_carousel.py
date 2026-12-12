@@ -8,7 +8,7 @@
 post.json 주요 항목:
   theme  : olive | navy | terra | mono      (컬러 테스트)
   style  : list | qa | number               (요약 방식 테스트)
-  cta    : A | B                            (강의 문의 문구 테스트)
+  cta    : A | B (강의 문의 문구 테스트), L (실제 강의 후기 전용)
   tag, title[], subtitle, source, summary[], points[], takeaway{title, items[]}
   points 형식
     list   : {"head": "...", "body": ["...", "..."]}
@@ -61,6 +61,10 @@ CTA = {
     'B': dict(tag='CONTACT', title=['오늘 내용,', '우리 팀과', '함께 나눠볼까요?'],
               body=['임직원·공무원·관광업 종사자 대상', 'ESG 실무 강의 요청을 받고 있어요.'],
               action='프로필의 [연락처] 버튼 한 번이면 끝'),
+    # 실제 강의 후기 게시물 (lecture) 전용
+    'L': dict(tag='ESG LECTURE', title=['이 강의,', '우리 기관에서도', '듣고 싶다면'],
+              body=['기관·기업·지자체 맞춤으로', '현장 강의와 워크숍을 진행해요.'],
+              action='프로필 → 연락처 버튼으로 바로 문의'),
 }
 
 
