@@ -572,5 +572,32 @@
       "#ESG강의"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-13-1",
+    "date": "2026-12-13",
+    "day": 5,
+    "slot": 1,
+    "band": "아침",
+    "publish_at": "2026-12-13T07:30:00+09:00",
+    "published_at": "2026-12-12T22:33:03+0000",
+    "media_id": "17980864487938049",
+    "permalink": "https://www.instagram.com/p/Dg3YplIiZfy/",
+    "kind": "carousel",
+    "title_text": "휠체어로도 가는 여행, 30곳 더 늘어요",
+    "topic": "무장애 관광: 열린 관광지 30곳 선정",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#국내여행",
+      "#여행",
+      "#포용",
+      "#지속가능성"
+    ],
+    "count": 8
   }
 ]
