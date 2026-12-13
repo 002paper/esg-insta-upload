@@ -626,5 +626,32 @@
       "#ESG강의"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-13-3",
+    "date": "2026-12-13",
+    "day": 5,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-13T19:00:00+09:00",
+    "published_at": "2026-12-13T10:02:48+0000",
+    "media_id": "18136368017307911",
+    "permalink": "https://www.instagram.com/p/Dg4nlfxoLLy/",
+    "kind": "carousel",
+    "title_text": "동해 바다, 휠체어로도 편하게 본다",
+    "topic": "동해시 열린관광지 선정",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#동해여행",
+      "#강원도여행",
+      "#국내여행",
+      "#여행"
+    ],
+    "count": 8
   }
 ]

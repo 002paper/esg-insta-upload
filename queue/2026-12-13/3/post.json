@@ -97,7 +97,7 @@
   ],
   "title_text": "동해 바다, 휠체어로도 편하게 본다",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "count": 8,
   "facts": [
     {
@@ -122,5 +122,8 @@
     "facts": "ok",
     "checked_at": "2026-12-11T23:23+09:00",
     "by": "게시 전 검수(12-11 사용자 규칙)"
-  }
+  },
+  "media_id": "18136368017307911",
+  "permalink": "https://www.instagram.com/p/Dg4nlfxoLLy/",
+  "published_at": "2026-12-13T10:02:48+0000"
 }
