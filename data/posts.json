@@ -599,5 +599,32 @@
       "#지속가능성"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-13-2-reel",
+    "date": null,
+    "day": null,
+    "slot": 2,
+    "band": null,
+    "publish_at": "2026-12-13T13:10:00+09:00",
+    "published_at": "2026-12-13T04:12:28+0000",
+    "media_id": "18384051955241671",
+    "permalink": "https://www.instagram.com/reel/Dg3_dSSgm2U/",
+    "kind": "reel",
+    "title_text": "예약 없이 가는 국립공원 13곳",
+    "topic": "국립공원 탐방로 예약제 해제",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#탐방예약제",
+      "#지속가능관광",
+      "#생태관광",
+      "#자연보호",
+      "#ESG강의"
+    ],
+    "count": null
   }
 ]
