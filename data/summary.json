@@ -1,5 +1,5 @@
 {
- "n_posts": 12,
+ "n_posts": 14,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -21,9 +21,17 @@
    "value": "19:00",
    "label": "19:00",
    "n": 1,
-   "avg_score": 120.0,
-   "avg_reach": 5.0,
+   "avg_score": 100.0,
+   "avg_reach": 6.0,
    "avg_profile_visits": 1.0
+  },
+  {
+   "value": "07:30",
+   "label": "07:30",
+   "n": 1,
+   "avg_score": 50.0,
+   "avg_reach": 8.0,
+   "avg_profile_visits": 0.0
   },
   {
    "value": "22:25",
@@ -58,6 +66,14 @@
    "avg_profile_visits": 0.0
   },
   {
+   "value": "13:10",
+   "label": "13:10",
+   "n": 1,
+   "avg_score": 1.77,
+   "avg_reach": 113.0,
+   "avg_profile_visits": 0.0
+  },
+  {
    "value": "21:54",
    "label": "21:54",
    "n": 1,
@@ -70,25 +86,25 @@
   {
    "value": "아침",
    "label": "아침",
-   "n": 1,
-   "avg_score": 140.0,
-   "avg_reach": 5.0,
-   "avg_profile_visits": 1.0
+   "n": 2,
+   "avg_score": 95.0,
+   "avg_reach": 6.5,
+   "avg_profile_visits": 0.5
   },
   {
    "value": "저녁",
    "label": "저녁",
    "n": 8,
-   "avg_score": 51.36,
-   "avg_reach": 18.6,
+   "avg_score": 48.86,
+   "avg_reach": 18.8,
    "avg_profile_visits": 0.12
   },
   {
    "value": null,
    "label": null,
-   "n": 3,
-   "avg_score": 13.27,
-   "avg_reach": 21.7,
+   "n": 4,
+   "avg_score": 10.39,
+   "avg_reach": 44.5,
    "avg_profile_visits": 0.0
   }
  ],
@@ -96,47 +112,47 @@
   {
    "value": "photo",
    "label": "photo",
-   "n": 12,
-   "avg_score": 49.22,
-   "avg_reach": 18.2,
-   "avg_profile_visits": 0.17
+   "n": 14,
+   "avg_score": 44.46,
+   "avg_reach": 24.4,
+   "avg_profile_visits": 0.14
   }
  ],
  "style": [
   {
    "value": "number",
    "label": "숫자 카드형",
-   "n": 12,
-   "avg_score": 49.22,
-   "avg_reach": 18.2,
-   "avg_profile_visits": 0.17
+   "n": 14,
+   "avg_score": 44.46,
+   "avg_reach": 24.4,
+   "avg_profile_visits": 0.14
   }
  ],
  "combo": [
   {
    "value": "photo+number",
    "label": "photo+number",
-   "n": 12,
-   "avg_score": 49.22,
-   "avg_reach": 18.2,
-   "avg_profile_visits": 0.17
+   "n": 14,
+   "avg_score": 44.46,
+   "avg_reach": 24.4,
+   "avg_profile_visits": 0.14
   }
  ],
  "cta": [
   {
    "value": "B",
    "label": "CTA B(팀과 나눠요)",
-   "n": 2,
-   "avg_score": 90.0,
-   "avg_reach": 5.0,
-   "avg_profile_visits": 0.5
+   "n": 4,
+   "avg_score": 57.94,
+   "avg_reach": 32.8,
+   "avg_profile_visits": 0.25
   },
   {
    "value": "A",
    "label": "CTA A(강의 필요?)",
    "n": 7,
-   "avg_score": 54.39,
-   "avg_reach": 8.1,
+   "avg_score": 51.53,
+   "avg_reach": 8.3,
    "avg_profile_visits": 0.14
   },
   {
@@ -153,24 +169,24 @@
    "value": "long",
    "label": "정보+질문 캡션",
    "n": 4,
-   "avg_score": 90.0,
-   "avg_reach": 5.0,
+   "avg_score": 85.0,
+   "avg_reach": 5.2,
    "avg_profile_visits": 0.5
   },
   {
    "value": "short",
    "label": "짧은 캡션",
-   "n": 4,
-   "avg_score": 47.5,
-   "avg_reach": 4.8,
+   "n": 5,
+   "avg_score": 48.0,
+   "avg_reach": 5.4,
    "avg_profile_visits": 0.0
   },
   {
    "value": null,
    "label": null,
-   "n": 4,
-   "avg_score": 10.17,
-   "avg_reach": 45.0,
+   "n": 5,
+   "avg_score": 8.49,
+   "avg_reach": 58.6,
    "avg_profile_visits": 0.0
   }
  ],
@@ -179,24 +195,24 @@
    "value": "broad",
    "label": "대형 해시태그",
    "n": 6,
-   "avg_score": 75.0,
-   "avg_reach": 4.8,
+   "avg_score": 71.67,
+   "avg_reach": 5.0,
    "avg_profile_visits": 0.33
   },
   {
    "value": "niche",
    "label": "니치 해시태그",
-   "n": 2,
+   "n": 3,
    "avg_score": 50.0,
-   "avg_reach": 5.0,
+   "avg_reach": 6.0,
    "avg_profile_visits": 0.0
   },
   {
    "value": null,
    "label": null,
-   "n": 4,
-   "avg_score": 10.17,
-   "avg_reach": 45.0,
+   "n": 5,
+   "avg_score": 8.49,
+   "avg_reach": 58.6,
    "avg_profile_visits": 0.0
   }
  ],
@@ -223,8 +239,8 @@
   {
    "id": "2026-12-10-3",
    "title": "숙박비의 16%가 세금인 도시",
-   "score": 120.0,
-   "reach": 5,
+   "score": 100.0,
+   "reach": 6,
    "permalink": "https://www.instagram.com/p/Dgw5J-IFzGU/"
   },
   {
