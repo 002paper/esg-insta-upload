@@ -81,11 +81,32 @@ def publish_carousel(urls, caption):
     return publish(car['id'], caption)
 
 
-def publish_reel(video_url, caption, cover_url=None):
-    params = dict(media_type='REELS', video_url=video_url, caption=caption, share_to_feed='true')
+def upload_resumable(path, caption, cover_url=None):
+    """video_url 방식이 500 을 낼 때 쓰는 직접 업로드(resumable)."""
+    params = dict(media_type='REELS', upload_type='resumable', caption=caption, share_to_feed='true')
     if cover_url:
         params['cover_url'] = cover_url
     c = call('POST', f'{UID}/media', **params)
+    data = open(path, 'rb').read()
+    uri = c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/v24.0/{c["id"]}'
+    req = urllib.request.Request(uri, data=data, method='POST', headers={
+        'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(len(data))})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            print('  업로드:', r.read().decode(errors='replace')[:200])
+    except urllib.error.HTTPError as e:
+        raise ApiError(f'{e.code} rupload: {e.read().decode(errors="replace")}')
+    return c
+
+
+def publish_reel(video_url, caption, cover_url=None, local_path=None):
+    if local_path:
+        c = upload_resumable(local_path, caption, cover_url)
+    else:
+        params = dict(media_type='REELS', video_url=video_url, caption=caption, share_to_feed='true')
+        if cover_url:
+            params['cover_url'] = cover_url
+        c = call('POST', f'{UID}/media', **params)
     for _ in range(100):  # 영상 처리는 오래 걸림
         code = call('GET', c['id'], fields='status_code').get('status_code')
         if code == 'FINISHED':
