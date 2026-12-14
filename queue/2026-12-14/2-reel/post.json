@@ -16,11 +16,12 @@
   "duration": 44.4,
   "voice": "ko-KR-SunHiNeural",
   "approved": true,
-  "status": "scheduled",
+  "status": "error",
   "id": "2026-12-14-2-reel",
   "publish_at": "2026-12-14T12:10:00+09:00",
   "cta": "A",
   "slot": 2,
   "review_status": "user_approved",
-  "no_cover": true
+  "no_cover": true,
+  "error": "500 17841475342656451/media: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AiKgRYK8R-YkIhjySTylwyw\"}}"
 }
