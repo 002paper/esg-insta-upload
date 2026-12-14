@@ -707,5 +707,32 @@
       "#여행"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-14-2-reel",
+    "date": null,
+    "day": null,
+    "slot": 2,
+    "band": null,
+    "publish_at": "2026-12-14T21:30:00+09:00",
+    "published_at": "2026-12-14T12:32:51+0000",
+    "media_id": "18035204999860731",
+    "permalink": "https://www.instagram.com/reel/Dg7de-OPOpY/",
+    "kind": "reel",
+    "title_text": "해외 관광객 9,680만 명, 스페인의 선택은?",
+    "topic": "스페인 오버투어리즘 단속",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#오버투어리즘",
+      "#지속가능관광",
+      "#책임여행",
+      "#관광세",
+      "#ESG강의"
+    ],
+    "count": null
   }
 ]
