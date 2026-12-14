@@ -680,5 +680,32 @@
       "#관광"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-14-3",
+    "date": "2026-12-14",
+    "day": 6,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-14T19:00:00+09:00",
+    "published_at": "2026-12-14T10:02:34+0000",
+    "media_id": "18125595001933672",
+    "permalink": "https://www.instagram.com/p/Dg7MW1QDgv9/",
+    "kind": "carousel",
+    "title_text": "하루만 들러도 입장료를 내는 도시",
+    "topic": "베네치아 당일 방문객 요금",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#이탈리아여행",
+      "#베네치아",
+      "#유럽여행",
+      "#여행"
+    ],
+    "count": 8
   }
 ]

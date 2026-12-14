@@ -99,7 +99,7 @@
   ],
   "title_text": "하루만 들러도 입장료를 내는 도시",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "count": 8,
   "facts": [
     {
@@ -125,5 +125,8 @@
     "checked_at": "2026-12-11T23:23+09:00",
     "by": "게시 전 검수(12-11 사용자 규칙)"
   },
-  "review_status": "user_approved"
+  "review_status": "user_approved",
+  "media_id": "18125595001933672",
+  "permalink": "https://www.instagram.com/p/Dg7MW1QDgv9/",
+  "published_at": "2026-12-14T10:02:34+0000"
 }
