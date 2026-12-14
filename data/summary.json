@@ -1,5 +1,5 @@
 {
- "n_posts": 14,
+ "n_posts": 16,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -12,9 +12,9 @@
   {
    "value": "08:30",
    "label": "08:30",
-   "n": 1,
-   "avg_score": 140.0,
-   "avg_reach": 5.0,
+   "n": 2,
+   "avg_score": 153.33,
+   "avg_reach": 4.0,
    "avg_profile_visits": 1.0
   },
   {
@@ -29,8 +29,16 @@
    "value": "07:30",
    "label": "07:30",
    "n": 1,
+   "avg_score": 54.55,
+   "avg_reach": 11.0,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": "23:20",
+   "label": "23:20",
+   "n": 1,
    "avg_score": 50.0,
-   "avg_reach": 8.0,
+   "avg_reach": 6.0,
    "avg_profile_visits": 0.0
   },
   {
@@ -86,18 +94,18 @@
   {
    "value": "아침",
    "label": "아침",
-   "n": 2,
-   "avg_score": 95.0,
-   "avg_reach": 6.5,
-   "avg_profile_visits": 0.5
+   "n": 3,
+   "avg_score": 120.41,
+   "avg_reach": 6.3,
+   "avg_profile_visits": 0.67
   },
   {
    "value": "저녁",
    "label": "저녁",
-   "n": 8,
-   "avg_score": 48.86,
-   "avg_reach": 18.8,
-   "avg_profile_visits": 0.12
+   "n": 9,
+   "avg_score": 48.99,
+   "avg_reach": 17.3,
+   "avg_profile_visits": 0.11
   },
   {
    "value": null,
@@ -112,48 +120,48 @@
   {
    "value": "photo",
    "label": "photo",
-   "n": 14,
-   "avg_score": 44.46,
-   "avg_reach": 24.4,
-   "avg_profile_visits": 0.14
+   "n": 16,
+   "avg_score": 52.73,
+   "avg_reach": 22.1,
+   "avg_profile_visits": 0.19
   }
  ],
  "style": [
   {
    "value": "number",
    "label": "숫자 카드형",
-   "n": 14,
-   "avg_score": 44.46,
-   "avg_reach": 24.4,
-   "avg_profile_visits": 0.14
+   "n": 16,
+   "avg_score": 52.73,
+   "avg_reach": 22.1,
+   "avg_profile_visits": 0.19
   }
  ],
  "combo": [
   {
    "value": "photo+number",
    "label": "photo+number",
-   "n": 14,
-   "avg_score": 44.46,
-   "avg_reach": 24.4,
-   "avg_profile_visits": 0.14
+   "n": 16,
+   "avg_score": 52.73,
+   "avg_reach": 22.1,
+   "avg_profile_visits": 0.19
   }
  ],
  "cta": [
   {
+   "value": "A",
+   "label": "CTA A(강의 필요?)",
+   "n": 9,
+   "avg_score": 64.15,
+   "avg_reach": 7.4,
+   "avg_profile_visits": 0.22
+  },
+  {
    "value": "B",
    "label": "CTA B(팀과 나눠요)",
    "n": 4,
-   "avg_score": 57.94,
-   "avg_reach": 32.8,
+   "avg_score": 59.08,
+   "avg_reach": 33.5,
    "avg_profile_visits": 0.25
-  },
-  {
-   "value": "A",
-   "label": "CTA A(강의 필요?)",
-   "n": 7,
-   "avg_score": 51.53,
-   "avg_reach": 8.3,
-   "avg_profile_visits": 0.14
   },
   {
    "value": null,
@@ -168,17 +176,17 @@
   {
    "value": "long",
    "label": "정보+질문 캡션",
-   "n": 4,
-   "avg_score": 85.0,
-   "avg_reach": 5.2,
-   "avg_profile_visits": 0.5
+   "n": 5,
+   "avg_score": 101.33,
+   "avg_reach": 4.8,
+   "avg_profile_visits": 0.6
   },
   {
    "value": "short",
    "label": "짧은 캡션",
-   "n": 5,
-   "avg_score": 48.0,
-   "avg_reach": 5.4,
+   "n": 6,
+   "avg_score": 49.09,
+   "avg_reach": 6.0,
    "avg_profile_visits": 0.0
   },
   {
@@ -192,20 +200,20 @@
  ],
  "hashtag_type": [
   {
+   "value": "niche",
+   "label": "니치 해시태그",
+   "n": 5,
+   "avg_score": 74.24,
+   "avg_reach": 6.0,
+   "avg_profile_visits": 0.2
+  },
+  {
    "value": "broad",
    "label": "대형 해시태그",
    "n": 6,
    "avg_score": 71.67,
    "avg_reach": 5.0,
    "avg_profile_visits": 0.33
-  },
-  {
-   "value": "niche",
-   "label": "니치 해시태그",
-   "n": 3,
-   "avg_score": 50.0,
-   "avg_reach": 6.0,
-   "avg_profile_visits": 0.0
   },
   {
    "value": null,
@@ -224,11 +232,18 @@
   "design_types": [
    "photo+number"
   ],
-  "cta": "B",
+  "cta": "A",
   "caption_type": "long",
-  "hashtag_type": "broad"
+  "hashtag_type": "niche"
  },
  "top_posts": [
+  {
+   "id": "2026-12-12-1",
+   "title": "유럽발 휴가 비행기, 탄소값이 붙는다?",
+   "score": 166.67,
+   "reach": 3,
+   "permalink": "https://www.instagram.com/p/Dg06qHWDIA1/"
+  },
   {
    "id": "2026-12-10-1",
    "title": "사람에 치이는 여행지, 대신 어디로 갈까?",
@@ -256,13 +271,6 @@
    "score": 60.0,
    "reach": 5,
    "permalink": "https://www.instagram.com/p/DgutOsAF2oX/"
-  },
-  {
-   "id": "2026-12-09-4",
-   "title": "쓰레기 줍는 여행, 왜 무료일까?",
-   "score": 50.0,
-   "reach": 4,
-   "permalink": "https://www.instagram.com/p/DgusUMPDX6f/"
   }
  ]
 }
