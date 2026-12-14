@@ -67,7 +67,7 @@ def main():
                 mid, link, ts = got
             elif post.get('kind') == 'reel':
                 cover = 'cover.jpg' if os.path.exists(f'{folder}/cover.jpg') else 'slide_01.jpg'
-                mid, link, ts = ig.publish_reel(base + 'reel.mp4', caption, base + cover)
+                mid, link, ts = ig.publish_reel(base + 'reel.mp4', caption, None if post.get('no_cover') else base + cover)
             else:
                 mid, link, ts = ig.publish_carousel(urls, caption)
         except ig.ApiError as e:
