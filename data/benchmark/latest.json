@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T11:36+09:00",
+ "updated_at": "2026-12-14T11:39+09:00",
  "accounts": [
   {
    "username": "newneek.official",
@@ -101,7 +101,7 @@
   {
    "username": "koreanationalpark",
    "name": "국립공원🌿",
-   "followers": 101378,
+   "followers": 101379,
    "media_count": 4110,
    "median_eng": 538.0,
    "n": 30
@@ -151,16 +151,11 @@
    "name": "Kind Traveler",
    "followers": 67537,
    "media_count": 1792,
-   "median_eng": 159.5,
+   "median_eng": 159.0,
    "n": 30
   }
  ],
- "errors": [
-  {
-   "username": "fairtravel.ruha",
-   "error": "400 17841475342656451: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"사용자 이름이 fairtravel.ruha인 사용자를 찾을 수 없습니다.\""
-  }
- ],
+ "errors": [],
  "summary": {
   "by_format": {
    "단일 이미지": {
@@ -187,6 +182,8 @@
    "top": 4.5,
    "all": 5
   },
+  "event_share_of_top": 0.6,
+  "question_ending_content_top": 0.17,
   "question_ending": {
    "top": 0.23,
    "all": 0.14
@@ -209,7 +206,8 @@
    "hashtags": 0,
    "question": true,
    "caption": "[EVENT] 경북관광기업지원센터 초성 퀴즈 댓글 게임!\n\n빈칸 [ ? ]에 들어갈 단어를 맞히면 배민 상품권이 쏟아집니다! 🍕🍗 \n🧩 퀴즈 단어 맞히기\n[?] 찰차 / [?] 소리 / [?] 광버스 / [?] 대 / [?] 타 / 기 [?]\n(💡 힌트: 그림 아이콘을 주목해 주세요!) \n\n📌 참여 방법 \n1. @경북관광기업지원센터 계정 팔로우\n2. 본 게시물 좋아요 꾹 + 공유하기\n3. 댓글에 정답 남기기\n\n🎁 경품: 배달의민족 3만 원권 (20명 추첨)\n🗓 기간: ~ 11. 30.(월)까지",
-   "thumb": "data/benchmark/thumbs/2026-12-14/01_gbtourbiz.jpg"
+   "is_event": true,
+   "ending": "🗓 기간: ~ 11. 30.(월)까지"
   },
   {
    "account": "ecoya_earth",
@@ -227,7 +225,8 @@
    "hashtags": 0,
    "question": false,
    "caption": "🎁 에코야 얼스가 전하는 마지막 선물\n\n에코야 얼스는 이제 여정을 마무리하지만, \n우리가 함께 시작한 작은 실천은 여러분의 일상에서 계속되면 좋겠어요!\n\n그래서 마지막으로 에코야 얼스다운 선물을 준비했답니다♥️\n아직 주인을 만나지 못한 굿즈를 모아, \n누군가의 일상에서 새롭게 쓰일 선물꾸러미로 담았어요 🌏\n\n🔸 여러분이 앞으로도 계속하고 싶은 친환경 습관은 무엇인가요?\n장을 볼 때 장바구니 챙기기, \n배달 주문할 때 일회용 수저 받지 않기처럼 작은 습관이면 충분!\n\n이 게시물에 댓글로 남겨주신 분들 중 7분을 추첨해 \n에코야 얼스 선물꾸러미를 보내드려요 ♥️\n\n📅 참여 기간: 2026년 12월 7일~12월 18일\n🎶 당첨자 발표 : 개별 DM 안내\n🎁 선물 발송: 2026년 12월 28일 이후\n\n지금까지 에코야 얼스와 함께해 주셔서 감사합니다 💚",
-   "thumb": "data/benchmark/thumbs/2026-12-14/02_ecoya_earth.jpg"
+   "is_event": true,
+   "ending": "지금까지 에코야 얼스와 함께해 주셔서 감사합니다 💚"
   },
   {
    "account": "mceekorea",
@@ -245,7 +244,9 @@
    "hashtags": 4,
    "question": false,
    "caption": "😎미남재형 X 기후에너지환경부\n\n2027 예산안, 역대 최대 25조 7,319억 원(전년 대비 18.3%↑)!\n\n🚗 전기차 보조금 43만 대로 확대\n\n전기요금도, 차값 부담도 덜어주는 내 삶 속 예산이에요🙌\n\n※ 2027년도 정부 예산안 기준이며, 국회 심의를 거쳐 최종 확정됩니다.\r\n\n#기후에너지환경부 #미남재형 #전기차 #전기차보조금",
-   "thumb": "data/benchmark/thumbs/2026-12-14/03_mceekorea.jpg"
+   "is_event": false,
+   "ending": "※ 2027년도 정부 예산안 기준이며, 국회 심의를 거쳐 최종 확정됩니다.",
+   "thumb": "data/benchmark/thumbs/2026-12-14/01_mceekorea.jpg"
   },
   {
    "account": "koreagreenfund",
@@ -263,7 +264,8 @@
    "hashtags": 7,
    "question": false,
    "caption": "[EVENT] \n❄️예티에게 질문하고 편의점 상품권 받자!\n\n\"안녕하세요, 예티예요.\n집을 잃고 COP31까지 왔어요.\n내 이야기 들어줄래요? \n궁금한 건 댓글로 남겨줘요!\"\n\n녹아내리는 집을 두고 예티가 찾아간 곳은 \n튀르키예 안탈리아, COP31.\n198개국 대표 사이에서 이방인이 되려던 순간!\n'ACT'를 만난 예티.\n\n이번 호의 인터뷰 질문은 여러분에게 받습니다.\n예티에게 묻고 싶은 질문을 댓글로 남겨주세요!\n선정된 질문은 다음 호에서 예티가 직접 답합니다.\n\n📍참여 방법\n@환경재단 \"인스타그램\" 팔로우 후,\n댓글로 예티에게 질문 남기기\n\n🗓참여 기간\n11.18(수) ~ 11.24(화)\n\n🎁경품\n편의점 상품권 1만원 권(10명)\n\n📢당첨 발표\n개별 DM 안내\n\n예티의 여정은 이제 시작이에요!\n앞으로 환경재단과 함께 다양한 이야기를 들려줄 예티에게 \n많은 관심 부탁드립니다🤍\n\n#COP31 #ACT #누구나ACT #환경재단 #ASIA #CLIMATE #TOGETHER",
-   "thumb": "data/benchmark/thumbs/2026-12-14/04_koreagreenfund.jpg"
+   "is_event": true,
+   "ending": "많은 관심 부탁드립니다🤍"
   },
   {
    "account": "visitkorea100",
@@ -281,7 +283,8 @@
    "hashtags": 0,
    "question": true,
    "caption": "[EVENT] 올해가 가기 전, 떠나고 싶은 곳🍂✈️\n\n여러분의 올해 마지막 여행지는 어디인가요? 👀\n\n올 한 해 한국관광 100선을 통해 소개해 드린\n다양한 관광지 중 2026년이 가기 전 꼭 가보고 싶은 곳을 골라주세요!\n\n아직 가보지 못한 곳도 좋고,\n다시 한번 방문하고 싶은 곳도 좋아요💛\n\n가장 떠나고 싶은 여행지를 댓글로 남겨주시면\n추첨을 통해 선물을 드립니다🎁\n\n📢 참여방법\n1️⃣ 한국관광100선 계정(visitkorea100) 팔로우!\n2️⃣ 해당 게시물 좋아요 ❤️\n3️⃣ 올해 가보고 싶은 한국관광 100선 관광지를 댓글로 남기기!\n\n📅 이벤트 기간\n2026년 11월 20일(금) ~ 2026년 12월 6일(일)\n\n📅 당첨자 발표\n2026년 12월 7일(월) *스토리 또는 댓글 발표\n\n🎁 이벤트 경품\n네이버페이 1만원 모바일쿠폰 - 7명\n\n올해가 가기 전, 마지막으로 떠나고 싶은 여행지는 어디인가요?🤭\n여러분의 버킷리스트 여행지를 댓글로 공유해주세요!\n\n*자세한 관광지는 한국관광100선에서 확인하세요 🌐\n*다음 관광지 계속 소개해드릴게요 💛",
-   "thumb": "data/benchmark/thumbs/2026-12-14/05_visitkorea100.jpg"
+   "is_event": true,
+   "ending": "*다음 관광지 계속 소개해드릴게요 💛"
   },
   {
    "account": "koreagreenfund",
@@ -299,7 +302,8 @@
    "hashtags": 4,
    "question": false,
    "caption": "🐦새 사진 공모전 《제1회 새.ZIP》\n\n거리의 비둘기, 물가의 오리, 반려 앵무새, 마당의 장닭, 하늘을 나는 기러기, 전봇대 위의 참새까지!\n우리 주변에서 만난 새들의 예쁘고 재밌는 순간을 자랑해 주세요🦉\n1등에게는 치치-칫의 백년해로 원앙쌍 인형을 선물로 드립니다🎁\n\n📌접수 안내\n접수 기간: 2026년 12월 10일(목) ~ 20일(일)\n공모 분야: 미조(아름다운 새), 웃조(웃긴 새), 제목학원(새 사진과 찰떡인 제목을 지어주세요)\n접수 방법: 환경재단 프로필 링크 내 <제1회 새.ZIP> 접속\n\n📣새.ZIP은 모든 새 사진을 환영합니다🕶️✨\n새를 사랑하는 사람들의 많은 참여를 기다립니다🙌🏻\n\n#새사진공모전 #탐조 #새새각각 #새ZIP",
-   "thumb": "data/benchmark/thumbs/2026-12-14/06_koreagreenfund.jpg"
+   "is_event": true,
+   "ending": "새를 사랑하는 사람들의 많은 참여를 기다립니다🙌🏻"
   },
   {
    "account": "kindtraveler",
@@ -310,14 +314,16 @@
    "likes": 4451,
    "comments": 76,
    "eng": 4527,
-   "lift": 28.38,
+   "lift": 28.47,
    "er": 6.7,
    "hook": "✨ Impact Update: $8,780 raised for Joshua Tree No-Kill Animal Shelter 🐾",
    "caption_len": 733,
    "hashtags": 5,
    "question": false,
    "caption": "✨ Impact Update: $8,780 raised for Joshua Tree No-Kill Animal Shelter 🐾\n\nIn the heart of historic Pioneertown, shows at Pappy & Harriet’s (pappyandharriets) have generated $8,780 for the No-Kill Animal Shelter through Every Gathering Gives Back™.\n\nSince April 2026, that impact has funded 1,756 days of meals for shelter dogs, supporting compassionate rescue, medical care, and rehabilitation at the Morongo Basin’s only no-kill shelter (morongobasinhumanesociety). 🎸🐾\n\nEvery ticket helps build a more humane, resilient high desert community. 🐈‍⬛ \n\nFollow Pappy & Harriet’s growing impact through the Positive Impact Dashboard at the link in the bio.\n\n#Pioneertown #KindTraveler #JoshuaTree #PappyAndHarriets #EveryGatheringGivesBack",
-   "thumb": "data/benchmark/thumbs/2026-12-14/07_kindtraveler.jpg"
+   "is_event": false,
+   "ending": "Follow Pappy & Harriet’s growing impact through the Positive Impact Dashboard at the link in the bio.",
+   "thumb": "data/benchmark/thumbs/2026-12-14/02_kindtraveler.jpg"
   },
   {
    "account": "ecoya_earth",
@@ -335,7 +341,8 @@
    "hashtags": 0,
    "question": false,
    "caption": "에코야 얼스가 2026년 12월 30일(수), 서비스 운영을 종료합니다.\n\n요원님들과 함께 씻고, 말리고, 모아 보내던 날들,\n상자 하나하나를 정성껏 채워 보내주시고,\n작은 실천과 따뜻한 이야기로 함께해 주신 덕분에\n에코야 얼스는 여기까지 올 수 있었습니다.\n\n함께해 온 시간을 돌아보며 이 소식을 전하려니 마음이 무겁습니다.\n그동안 보내주신 참여와 응원에 진심으로 감사드립니다.\n\n서비스 종료 전, 아래 일정을 꼭 확인해 주세요.\n\n◾️택배 수거 신청은 12월 13일(일)까지\n◾️얼스 크레딧 사용은 12월 30일(수)까지\n◾️고객 문의는 2027년 1월 31일(일)까지\n\n보유 크레딧으로는 11월 16일(월)부터 12월 30일(수)까지 갈색 휴지 경품에 응모하실 수 있습니다. 미사용 크레딧은 서비스 종료 후 소멸합니다.\n\n당첨자 발표와 경품 지급 일정, 자세한 종료 안내는 에코야 얼스 앱 내 공지사항에서 확인해 주세요.\n\n요원님들, 함께 걸어주셔서 고맙습니다 💜\n에코야 얼스 드림",
-   "thumb": "data/benchmark/thumbs/2026-12-14/08_ecoya_earth.jpg"
+   "is_event": true,
+   "ending": "에코야 얼스 드림"
   },
   {
    "account": "mceekorea",
@@ -353,7 +360,8 @@
    "hashtags": 5,
    "question": false,
    "caption": "☁️ 올겨울 하늘도 맑자! 맑자! 맑자!\n🎬 제8차 미세먼지 계절관리제 QUIZ EVENT!\n\n공기관리가 더 중요한 겨울,\n맑은 하늘과 건강한 일상을 위한 특별한 대책!\n\n2026년 12월부터 2027년 3월까지\n제8차 미세먼지 계절관리제가 시행됩니다.\n\n맑자할매가 알려주는 미세먼지 저감 대책!\n영상을 시청하고 퀴즈의 정답을 맞혀보세요.\n\n💙EVENT QUIZ\n제8차 미세먼지 계절관리제에서는 도로에서 발생하는 \n먼지를 줄이기 위해 도로청소차 운행을 확대하고 있습니다. \n영상 속 빈칸에 들어갈 말은 무엇일까요?\n□□ □□□□ □□\n\n🎁 이벤트 참여 방법\n① 제8차 미세먼지 계절관리제 광고영상 시청하기\n② 영상 속 퀴즈 정답 확인하기\n③ 본 영상 댓글에 퀴즈 정답과 맑은 하늘을 위한 응원 메시지 남기기!\n\n👉이벤트 참여 바로가기\n- 링크: https://han.gl/HrjbA\n- 기후에너지환경부 유튜브 '올겨울, 맑자할매가 알려주는 맑은 하늘 만드는 법'\n\n📅 이벤트 기간: 2026.11.23.(월)~2026.12.6.(일)\n🎁 이벤트 경품: Npay(네이버페이) 포인트 쿠폰 5천 원권 30명\n📢 당첨자 발표: 2026.12.11.(금)\n\n맑은 생활과 맑은 습관으로\n올겨울도 맑자! 맑자! 맑자! 💙\n\n#기후에너지환경부 #제8차미세먼지계절관리제\n#미세먼지계절관리제 #시청이벤트 #이벤트",
-   "thumb": "data/benchmark/thumbs/2026-12-14/09_mceekorea.jpg"
+   "is_event": true,
+   "ending": "올겨울도 맑자! 맑자! 맑자! 💙"
   },
   {
    "account": "ecoya_earth",
@@ -371,7 +379,8 @@
    "hashtags": 0,
    "question": false,
    "caption": "📦 에코야 얼스 택배 수거 신청 마감 안내\n\n택배 수거 신청은 12월 13일(일)까지예요. 수거가 필요하신 분은 마감 전에 에코야 얼스 앱에서 신청해 주세요.\n\n마감일까지 접수된 건은 순차적으로 수거됩니다. \n그동안 에코야 얼스와 함께 자원순환에 동참해 주셔서 감사합니다 🌏",
-   "thumb": "data/benchmark/thumbs/2026-12-14/10_ecoya_earth.jpg"
+   "is_event": true,
+   "ending": "그동안 에코야 얼스와 함께 자원순환에 동참해 주셔서 감사합니다 🌏"
   },
   {
    "account": "mceekorea",
@@ -389,7 +398,9 @@
    "hashtags": 5,
    "question": true,
    "caption": "황금빛 털을 가진 신비로운 박쥐가 우리나라에 살고 있다는 사실, 알고 계셨나요? 🦇\n\n황금박쥐라는 이름으로도 잘 알려진 붉은박쥐는 \n서식지 감소와 암수 성비 불균형 등으로 어려움을 겪고 있는 \n멸종위기 야생생물 Ⅰ급입니다.\n\n이러한 붉은박쥐를 위해 윤쿡쿠 작가가 특별한 세상을 그려보았습니다! 🎨\n\n거꾸로 매달려 생활하는 붉은박쥐의 시선에서 바라본 세상은 어떤 모습일까요?\n\n윤쿡쿠 작가의 유쾌한 상상력을 통해 붉은박쥐의 이야기를 만나보고, 우리가 함께 지켜나가야 할 소중한 야생생물에도 관심을 가져주세요. 💛\n\n#기후에너지환경부 #붉은박쥐 #황금박쥐 #윤쿡쿠 #멸종위기야생생물",
-   "thumb": "data/benchmark/thumbs/2026-12-14/11_mceekorea.jpg"
+   "is_event": false,
+   "ending": "윤쿡쿠 작가의 유쾌한 상상력을 통해 붉은박쥐의 이야기를 만나보고, 우리가 함께 지켜나가야 할 소중한 야생생물에도 관심을 가져주세요. 💛",
+   "thumb": "data/benchmark/thumbs/2026-12-14/03_mceekorea.jpg"
   },
   {
    "account": "gbtourbiz",
@@ -407,7 +418,8 @@
    "hashtags": 0,
    "question": false,
    "caption": "경북관광기업지원센터 11월 월간 소식지가 도착했습니다.\n추울수록 더 핫해지는 11월! ❄️🔥\n\n📍 POST-APEC 경북점빵 팝업스토어 성황리 종료\n경주 APEC 성공 개최 1주년 기념 경븍잠삥 팝업스토어가\n지난 10월24일, 25일 경주 보문관광단지 일대에서 이루워졌습니다!\n\n📍 11월 초겨울 비즈니스 인사이트\n뜨끈한 온천 결합 스테이와 체온 UP F&B 상품 기획♨️\n구룡포 과메기 & 영덕 대게 옥션 투어와 미식 페어링 팝업 제안🦀🍶\n\n📍 놓치면 아쉬운 11월 주요 일정\n중부내륙권 관광 활성화 세미나 (11/4)\n로컬 관광자원 혁신 콘텐츠 공모전 (~11/6)\n한국관광 콘텐츠랩 우수사례 어워즈 (~11/6)\n런트립 할인:ON 여행사 모집 (~11/16) \n관광산업연계 네트워킹 데이 (11/20~11/21)\n\n자세한 소식과 공모전 접수 링크는 프로필 링크에서 바로 확인하세요! 🔗",
-   "thumb": "data/benchmark/thumbs/2026-12-14/12_gbtourbiz.jpg"
+   "is_event": true,
+   "ending": "자세한 소식과 공모전 접수 링크는 프로필 링크에서 바로 확인하세요! 🔗"
   },
   {
    "account": "gbtourbiz",
@@ -424,7 +436,9 @@
    "caption_len": 183,
    "hashtags": 5,
    "question": false,
-   "caption": "🌧️ 비가 와도 열기는 식지 않는다! 🔥\n\n비 오는 날씨에도 뜨거운 열기로 가득한 경북점빵 현장! ❤️\n\n빗방울도 막지 못한 현장의 활기와 열정! 🙌\n오늘도 경북점빵은 신나게 진행 중입니다! 🎉\n\n비가 와도 즐거움은 계속됩니다! 💛\n\n#경북점빵 #경북 #경북여행 #경북관광 #경북핫플 현장스케치 릴스 비오는날 열기후끈 경북이벤트"
+   "caption": "🌧️ 비가 와도 열기는 식지 않는다! 🔥\n\n비 오는 날씨에도 뜨거운 열기로 가득한 경북점빵 현장! ❤️\n\n빗방울도 막지 못한 현장의 활기와 열정! 🙌\n오늘도 경북점빵은 신나게 진행 중입니다! 🎉\n\n비가 와도 즐거움은 계속됩니다! 💛\n\n#경북점빵 #경북 #경북여행 #경북관광 #경북핫플 현장스케치 릴스 비오는날 열기후끈 경북이벤트",
+   "is_event": true,
+   "ending": "비가 와도 즐거움은 계속됩니다! 💛"
   },
   {
    "account": "mceekorea",
@@ -441,7 +455,9 @@
    "caption_len": 521,
    "hashtags": 6,
    "question": false,
-   "caption": "[#EVENT] 미남재형과 함께 알아보는 2027 예산안, 릴스 감상평 이벤트🚗⚡\n\n‘주차 시비’가 2027 예산안 이야기로 이어진다고?👀\n어떤 반전이 있는지 영상에서 직접 확인해 보세요!\n\n🔗이벤트 대상 영상 바로가기\nhttps://www.instagram.com/p/DgW7hX0uZ5U/\n\n가장 기억에 남은 장면이나 대사를\n이벤트 대상 영상에 댓글로 남겨주시면\n추첨을 통해 선물을 드립니다!🙌\n\n📌 참여 방법\n1. 기후에너지환경부 인스타그램 팔로우하기\n2. 미남재형 협업 릴스 시청하기\n3. 영상에 대한 한 줄 감상평을 댓글로 남기기\n※이벤트 게시물이 아닌 이벤트 대상 영상에 남긴 댓글만 참여 인정!\n\n🎁 이벤트 경품\n네이버페이 포인트 10,000원권(10명)\n\n📅 참여 기간\n2026. 12. 1.(화) ~ 12. 2.(수)\n\n📢 당첨자 발표\n2026. 12. 8.(화)\n\n미남재형과 함께 2027 예산안도 알아보고,\n댓글에서 서로의 감상평도 확인해 보세요💬\n\n#기후에너지환경부 #미남재형 #2027예산안 #전기차 #이벤트"
+   "caption": "[#EVENT] 미남재형과 함께 알아보는 2027 예산안, 릴스 감상평 이벤트🚗⚡\n\n‘주차 시비’가 2027 예산안 이야기로 이어진다고?👀\n어떤 반전이 있는지 영상에서 직접 확인해 보세요!\n\n🔗이벤트 대상 영상 바로가기\nhttps://www.instagram.com/p/DgW7hX0uZ5U/\n\n가장 기억에 남은 장면이나 대사를\n이벤트 대상 영상에 댓글로 남겨주시면\n추첨을 통해 선물을 드립니다!🙌\n\n📌 참여 방법\n1. 기후에너지환경부 인스타그램 팔로우하기\n2. 미남재형 협업 릴스 시청하기\n3. 영상에 대한 한 줄 감상평을 댓글로 남기기\n※이벤트 게시물이 아닌 이벤트 대상 영상에 남긴 댓글만 참여 인정!\n\n🎁 이벤트 경품\n네이버페이 포인트 10,000원권(10명)\n\n📅 참여 기간\n2026. 12. 1.(화) ~ 12. 2.(수)\n\n📢 당첨자 발표\n2026. 12. 8.(화)\n\n미남재형과 함께 2027 예산안도 알아보고,\n댓글에서 서로의 감상평도 확인해 보세요💬\n\n#기후에너지환경부 #미남재형 #2027예산안 #전기차 #이벤트",
+   "is_event": true,
+   "ending": "댓글에서 서로의 감상평도 확인해 보세요💬"
   },
   {
    "account": "gbtourbiz",
@@ -458,7 +474,9 @@
    "caption_len": 403,
    "hashtags": 0,
    "question": false,
-   "caption": "🍁경북점빵 in POST-APEC 팝업스토어 OPEN💕\n\n경주 APEC 성공개최 1주년 기념!\n경북을 대표하는 관광기업들이 보문호반광장에 다 모입니다!\n\n감성 가득한 로컬 굿즈부터 취향 저격 DIY 체험, 향긋한 와인과 달콤한 디저트까지!🧁🍬🎁🍾\n\n📅 일시 : 2026. 10. 24(토) ~ 10. 25(일)\n📍 장소 : 경주 보문관광단지 호반광장 일원\n✨ 참여 : 경북 관광기업 13개 사\n\n<주요 즐길 거리 미리보기>\n- 나만의 굿즈 만들기 (볼펜·키링·가죽 소품·러닝 티셔츠)\n- 로컬의 맛 (영천와인, 다산 소담약과, 선덕우엉차, 영덕 복숭아 스파클링와인) \n- 경북 감성 굿즈 & 라이프스타일 아이템 쇼핑\n- 스마트한 리워드 미션 체험까지! \n\n이번 주말, 가을빛 물든 경주 보문단지로 가을 나들이 오세요!❤️"
+   "caption": "🍁경북점빵 in POST-APEC 팝업스토어 OPEN💕\n\n경주 APEC 성공개최 1주년 기념!\n경북을 대표하는 관광기업들이 보문호반광장에 다 모입니다!\n\n감성 가득한 로컬 굿즈부터 취향 저격 DIY 체험, 향긋한 와인과 달콤한 디저트까지!🧁🍬🎁🍾\n\n📅 일시 : 2026. 10. 24(토) ~ 10. 25(일)\n📍 장소 : 경주 보문관광단지 호반광장 일원\n✨ 참여 : 경북 관광기업 13개 사\n\n<주요 즐길 거리 미리보기>\n- 나만의 굿즈 만들기 (볼펜·키링·가죽 소품·러닝 티셔츠)\n- 로컬의 맛 (영천와인, 다산 소담약과, 선덕우엉차, 영덕 복숭아 스파클링와인) \n- 경북 감성 굿즈 & 라이프스타일 아이템 쇼핑\n- 스마트한 리워드 미션 체험까지! \n\n이번 주말, 가을빛 물든 경주 보문단지로 가을 나들이 오세요!❤️",
+   "is_event": true,
+   "ending": "이번 주말, 가을빛 물든 경주 보문단지로 가을 나들이 오세요!❤️"
   },
   {
    "account": "mceekorea",
@@ -475,7 +493,10 @@
    "caption_len": 648,
    "hashtags": 12,
    "question": false,
-   "caption": "☁️ 맑은 공기 함께 지킬 사람~ 여기 모여라!🙋‍\n\n맑자와 함께하는 #맑공챌 시작! 💙\n\n맑은 하늘을 위한 실천, 어렵지 않아요!\n일상 속 작은 실천 하나로 \n더 맑고 건강한 내일을 함께 만들어요!\n\n✅ 일회용품 대신 다회용품 사용하기\n✅ 사용하지 않는 조명과 전원 끄기\n✅ 겨울철 실내온도 20℃로 설정하기\n✅ 가까운 거리는 걷고, 대중교통 이용하기\n\n4가지 중 하나만 실천해도 참여 OK! 🙆‍♀️\n\n✨#맑공챌 참여 방법✨\n1️⃣일상 속 기후시민약속 4가지 중 1개 이상 실천하고 사진 또는 영상 촬영하기\n2️⃣ 개인 SNS에 #맑공챌 해시태그와 함께 업로드하기\n3️⃣ 참여 게시물 링크를 구글폼에 제출하면 완료!\n\n구글 폼 바로가기▼\nhttps://forms.gle/avRHuWkBn9arLyrt7\n\n✅ 기후부 인스타그램 하이라이트 '이벤트/공지'에서도\n구글 폼 링크를 확인하실 수 있어요!\n\n📅 챌린지 기간 : 2026.11.25.(수) ~ 12.27.(일)\n📢 당첨자 발표 : 2027.1.4.(월)\n\n🎁 이벤트 경품\n- 스마트워치 (3명)\n- 텀블러 (5명)\n- 네이버페이 5천 원 (100명)\n\n지금 바로 #맑공챌 함께해 주세요!\n\n#기후에너지환경부 #제8차미세먼지계절관리제 #미세먼지계절관리제 #기후시민약속 #맑은공기 #실천 #챌린지 #이벤트"
+   "caption": "☁️ 맑은 공기 함께 지킬 사람~ 여기 모여라!🙋‍\n\n맑자와 함께하는 #맑공챌 시작! 💙\n\n맑은 하늘을 위한 실천, 어렵지 않아요!\n일상 속 작은 실천 하나로 \n더 맑고 건강한 내일을 함께 만들어요!\n\n✅ 일회용품 대신 다회용품 사용하기\n✅ 사용하지 않는 조명과 전원 끄기\n✅ 겨울철 실내온도 20℃로 설정하기\n✅ 가까운 거리는 걷고, 대중교통 이용하기\n\n4가지 중 하나만 실천해도 참여 OK! 🙆‍♀️\n\n✨#맑공챌 참여 방법✨\n1️⃣일상 속 기후시민약속 4가지 중 1개 이상 실천하고 사진 또는 영상 촬영하기\n2️⃣ 개인 SNS에 #맑공챌 해시태그와 함께 업로드하기\n3️⃣ 참여 게시물 링크를 구글폼에 제출하면 완료!\n\n구글 폼 바로가기▼\nhttps://forms.gle/avRHuWkBn9arLyrt7\n\n✅ 기후부 인스타그램 하이라이트 '이벤트/공지'에서도\n구글 폼 링크를 확인하실 수 있어요!\n\n📅 챌린지 기간 : 2026.11.25.(수) ~ 12.27.(일)\n📢 당첨자 발표 : 2027.1.4.(월)\n\n🎁 이벤트 경품\n- 스마트워치 (3명)\n- 텀블러 (5명)\n- 네이버페이 5천 원 (100명)\n\n지금 바로 #맑공챌 함께해 주세요!\n\n#기후에너지환경부 #제8차미세먼지계절관리제 #미세먼지계절관리제 #기후시민약속 #맑은공기 #실천 #챌린지 #이벤트",
+   "is_event": false,
+   "ending": "지금 바로 #맑공챌 함께해 주세요!",
+   "thumb": "data/benchmark/thumbs/2026-12-14/04_mceekorea.jpg"
   },
   {
    "account": "newneek.official",
@@ -492,11 +513,14 @@
    "caption_len": 493,
    "hashtags": 0,
    "question": false,
-   "caption": "드러머 김간지가 진행하고 민희진 오케이레코즈 대표 등이 출연할 예정이었던 새 시리즈 ‘무아지경’이 공개를 앞두고 폐지됐어요.\n\n머니그라피는 경제·금융뿐 아니라 음악과 문화예술까지 폭넓게 다뤄온 채널이에요. ‘무아지경’ 역시 다양한 분야에서 활동하는 사람들의 이야기를 듣는 프로그램으로 소개됐는데요. 이미 촬영까지 마친 상태였어요. 이후 머니그라피는 “사업적 관계를 고려한 토스의 결정”이라며 출연진과 제작진, 시청자에게 사과했어요.\n\n온라인에서는 토스와 하이브의 협업이 이번 결정에 영향을 미친 것 아니냐는 추측이 나왔어요. 두 회사가 협업 관계인 것은 사실이지만, 이것이 프로그램 공개 취소의 원인인지는 확인되지 않았어요. 한편 기업이 운영하는 콘텐츠 채널에서 제작을 마친 프로그램까지 사업적 판단에 따라 취소할 수 있는지를 두고 제작 자율성 논란도 이어지고 있어요.\n\n‘무아지경’의 공개 취소 과정부터 ‘사업적 관계’를 둘러싼 추측, 이번 결정이 던지는 질문까지 정리했어요. 📝"
+   "caption": "드러머 김간지가 진행하고 민희진 오케이레코즈 대표 등이 출연할 예정이었던 새 시리즈 ‘무아지경’이 공개를 앞두고 폐지됐어요.\n\n머니그라피는 경제·금융뿐 아니라 음악과 문화예술까지 폭넓게 다뤄온 채널이에요. ‘무아지경’ 역시 다양한 분야에서 활동하는 사람들의 이야기를 듣는 프로그램으로 소개됐는데요. 이미 촬영까지 마친 상태였어요. 이후 머니그라피는 “사업적 관계를 고려한 토스의 결정”이라며 출연진과 제작진, 시청자에게 사과했어요.\n\n온라인에서는 토스와 하이브의 협업이 이번 결정에 영향을 미친 것 아니냐는 추측이 나왔어요. 두 회사가 협업 관계인 것은 사실이지만, 이것이 프로그램 공개 취소의 원인인지는 확인되지 않았어요. 한편 기업이 운영하는 콘텐츠 채널에서 제작을 마친 프로그램까지 사업적 판단에 따라 취소할 수 있는지를 두고 제작 자율성 논란도 이어지고 있어요.\n\n‘무아지경’의 공개 취소 과정부터 ‘사업적 관계’를 둘러싼 추측, 이번 결정이 던지는 질문까지 정리했어요. 📝",
+   "is_event": false,
+   "ending": "‘무아지경’의 공개 취소 과정부터 ‘사업적 관계’를 둘러싼 추측, 이번 결정이 던지는 질문까지 정리했어요. 📝",
+   "thumb": "data/benchmark/thumbs/2026-12-14/05_newneek.official.jpg"
   },
   {
    "account": "koreanationalpark",
-   "followers": 101378,
+   "followers": 101379,
    "format": "단일 이미지",
    "timestamp": "2026-11-25T07:00:06+0000",
    "permalink": "https://www.instagram.com/p/DgJ8YSKzCSl/",
@@ -509,7 +533,9 @@
    "caption_len": 429,
    "hashtags": 6,
    "question": false,
-   "caption": "🎉 국립공원 인스타그램 10만 팔로워 달성! 🎉\n\n국립공원의 사계절과 야생생물,\n그 소중한 이야기에 함께해 주신 \n도토리친구들의 관심과 사랑에 감사드린다곰 🐻💚\n\n감사의 마음을 담아 준비한 이벤트!\n축하 댓글 남기고 반달이 장바구니도 만나보자곰 🎁\n\n📌 참여 방법\n① koreanationalpark 팔로우하기\n② 댓글로 10만 팔로워 달성 축하 메시지 남기기\n③ 이 게시물에 좋아요 누르고 개인 스토리에 공유하기\n\n📅 참여 기간: 11. 25.(수) ~ 12. 6.(일)\n📣 당첨자 발표: 12. 9.(수), 개별 DM 안내\n🎁 이벤트 경품: 12월 신상 캐릭터 가방걸이 / 추첨 50명\n※ 12월 16일 이후 발송 예정\n\n앞으로도 국립공원과 함께\n아름다운 자연의 순간들을 나눠보자곰! 🌿\n\n#국립공원 #국립공원공단 #반달이 #10만팔로워 #감사이벤트 #팔로우이벤트"
+   "caption": "🎉 국립공원 인스타그램 10만 팔로워 달성! 🎉\n\n국립공원의 사계절과 야생생물,\n그 소중한 이야기에 함께해 주신 \n도토리친구들의 관심과 사랑에 감사드린다곰 🐻💚\n\n감사의 마음을 담아 준비한 이벤트!\n축하 댓글 남기고 반달이 장바구니도 만나보자곰 🎁\n\n📌 참여 방법\n① koreanationalpark 팔로우하기\n② 댓글로 10만 팔로워 달성 축하 메시지 남기기\n③ 이 게시물에 좋아요 누르고 개인 스토리에 공유하기\n\n📅 참여 기간: 11. 25.(수) ~ 12. 6.(일)\n📣 당첨자 발표: 12. 9.(수), 개별 DM 안내\n🎁 이벤트 경품: 12월 신상 캐릭터 가방걸이 / 추첨 50명\n※ 12월 16일 이후 발송 예정\n\n앞으로도 국립공원과 함께\n아름다운 자연의 순간들을 나눠보자곰! 🌿\n\n#국립공원 #국립공원공단 #반달이 #10만팔로워 #감사이벤트 #팔로우이벤트",
+   "is_event": true,
+   "ending": "아름다운 자연의 순간들을 나눠보자곰! 🌿"
   },
   {
    "account": "mceekorea",
@@ -526,7 +552,9 @@
    "caption_len": 253,
    "hashtags": 5,
    "question": true,
-   "caption": "🚪 미세(먼지 조심하세)요!\n\n문 앞에서 발견한 익숙한 안내문,\n그런데 자세히 보니 조금 다르다고요? 👀\n\n미세요? 아니, 미세먼지 조심하세요! 🌬️\n\n우리 건강을 지키기 위해 작은 습관부터 \n실천하는 것이 중요해요!\n\n📌 미세먼지로부터 나를 지키는 방법\n- 외출 전 우리동네 미세먼지 농도 확인하기\n- 미세먼지 높은 날에는 가급적 외출 줄이기\n- 필요할 땐 보건용 마스크 착용하기\n\n#기후에너지환경부 #미세먼지 #미세먼지대응 #대기환경 #건강한생활습관"
+   "caption": "🚪 미세(먼지 조심하세)요!\n\n문 앞에서 발견한 익숙한 안내문,\n그런데 자세히 보니 조금 다르다고요? 👀\n\n미세요? 아니, 미세먼지 조심하세요! 🌬️\n\n우리 건강을 지키기 위해 작은 습관부터 \n실천하는 것이 중요해요!\n\n📌 미세먼지로부터 나를 지키는 방법\n- 외출 전 우리동네 미세먼지 농도 확인하기\n- 미세먼지 높은 날에는 가급적 외출 줄이기\n- 필요할 땐 보건용 마스크 착용하기\n\n#기후에너지환경부 #미세먼지 #미세먼지대응 #대기환경 #건강한생활습관",
+   "is_event": true,
+   "ending": "- 필요할 땐 보건용 마스크 착용하기"
   },
   {
    "account": "gbtourbiz",
@@ -543,7 +571,10 @@
    "caption_len": 356,
    "hashtags": 6,
    "question": false,
-   "caption": "수업에서 배운 여행업, 현장에서 만나볼까요? 🚌🌿\n\nK-관광 여행업 과정 **우수 수료자에게 주어지는 특별한 배움 여행!**\n성황리에 운영 중인 금소마을을 찾아갑니다.\n\n다양한 체험을 직접 즐기고,\n현장에서 듣는 생생한 여행업 운영 이야기까지!\n여행상품이 만들어지고 운영되는 과정을 가까이에서 배워보는 시간입니다. ✨\n\n배움도 즐거움도 가득한 금소마을 선진지 견학,\n끝까지 열심히 참여하고 특별한 기회를 잡아보세요! 🙌\n\n*수업 신청링크는 인스타 피드에서 확인 가능합니다*\n\n※ 본 견학은 K-관광 여행업 과정 우수 수료자로 선정된 분을 대상으로 진행됩니다.\n\n#경북관광기업지원센터 #K관광 #여행업과정 #금소마을 #선진지견학 #관광교육"
+   "caption": "수업에서 배운 여행업, 현장에서 만나볼까요? 🚌🌿\n\nK-관광 여행업 과정 **우수 수료자에게 주어지는 특별한 배움 여행!**\n성황리에 운영 중인 금소마을을 찾아갑니다.\n\n다양한 체험을 직접 즐기고,\n현장에서 듣는 생생한 여행업 운영 이야기까지!\n여행상품이 만들어지고 운영되는 과정을 가까이에서 배워보는 시간입니다. ✨\n\n배움도 즐거움도 가득한 금소마을 선진지 견학,\n끝까지 열심히 참여하고 특별한 기회를 잡아보세요! 🙌\n\n*수업 신청링크는 인스타 피드에서 확인 가능합니다*\n\n※ 본 견학은 K-관광 여행업 과정 우수 수료자로 선정된 분을 대상으로 진행됩니다.\n\n#경북관광기업지원센터 #K관광 #여행업과정 #금소마을 #선진지견학 #관광교육",
+   "is_event": false,
+   "ending": "※ 본 견학은 K-관광 여행업 과정 우수 수료자로 선정된 분을 대상으로 진행됩니다.",
+   "thumb": "data/benchmark/thumbs/2026-12-14/06_gbtourbiz.jpg"
   },
   {
    "account": "gbtourbiz",
@@ -560,7 +591,9 @@
    "caption_len": 389,
    "hashtags": 5,
    "question": false,
-   "caption": "🎉 경북점빵 in POST-APEC 🎉\n\n경주의 가을, 특별한 관광 팝업스토어가 찾아옵니다! 🛍️\n\n경주 APEC 성공개최 1주년을 기념하여\n경북 관광기업들이 한자리에 모입니다! 🧡\n\n경북의 매력적인 관광 콘텐츠부터 개성 넘치는 로컬 상품까지!\n\n👀 구경하는 재미!\n🎁 발견하는 즐거움!\n🛍️ 쇼핑하는 설렘!\n\n이번 주말, 경주 보문호에서 경북 관광기업들의 다채로운 매력을 직접 만나보세요!\n\n📍 행사 안내\n\n📅 일시 : 2026. 10. 24.(토) ~ 10. 25.(일)\n📍 장소 : 경주 보문관광단지 호반광장\n🏪 참여 : 경북 관광기업 30개사 내외\n\n✨ 이번 주말 나들이는 경북점빵에서!\n\n많은 관심과 방문 부탁드립니다. 🧡\n\n#경북점빵 #POSTAPEC #포스트APEC #경주 #경주여행"
+   "caption": "🎉 경북점빵 in POST-APEC 🎉\n\n경주의 가을, 특별한 관광 팝업스토어가 찾아옵니다! 🛍️\n\n경주 APEC 성공개최 1주년을 기념하여\n경북 관광기업들이 한자리에 모입니다! 🧡\n\n경북의 매력적인 관광 콘텐츠부터 개성 넘치는 로컬 상품까지!\n\n👀 구경하는 재미!\n🎁 발견하는 즐거움!\n🛍️ 쇼핑하는 설렘!\n\n이번 주말, 경주 보문호에서 경북 관광기업들의 다채로운 매력을 직접 만나보세요!\n\n📍 행사 안내\n\n📅 일시 : 2026. 10. 24.(토) ~ 10. 25.(일)\n📍 장소 : 경주 보문관광단지 호반광장\n🏪 참여 : 경북 관광기업 30개사 내외\n\n✨ 이번 주말 나들이는 경북점빵에서!\n\n많은 관심과 방문 부탁드립니다. 🧡\n\n#경북점빵 #POSTAPEC #포스트APEC #경주 #경주여행",
+   "is_event": true,
+   "ending": "많은 관심과 방문 부탁드립니다. 🧡"
   },
   {
    "account": "gbtourbiz",
@@ -577,7 +610,10 @@
    "caption_len": 152,
    "hashtags": 6,
    "question": true,
-   "caption": "2026 경북 관광 창업 아카데미 3회차\n\n앞으로도 많은 창업 관광 관련 수업이 있을 예정입니다~\n\n경상북도 관광에대한 창업정보를 알고싶다면? 경상북도 관광기업지원센터를 방문해주세요~!\n\n#경북관광기업지원센터 #경북관광창업아카데미 #창업아카데미 #경북창업 #관광창업 #창업"
+   "caption": "2026 경북 관광 창업 아카데미 3회차\n\n앞으로도 많은 창업 관광 관련 수업이 있을 예정입니다~\n\n경상북도 관광에대한 창업정보를 알고싶다면? 경상북도 관광기업지원센터를 방문해주세요~!\n\n#경북관광기업지원센터 #경북관광창업아카데미 #창업아카데미 #경북창업 #관광창업 #창업",
+   "is_event": false,
+   "ending": "경상북도 관광에대한 창업정보를 알고싶다면? 경상북도 관광기업지원센터를 방문해주세요~!",
+   "thumb": "data/benchmark/thumbs/2026-12-14/07_gbtourbiz.jpg"
   },
   {
    "account": "greenpeacekorea",
@@ -594,7 +630,10 @@
    "caption_len": 413,
    "hashtags": 0,
    "question": false,
-   "caption": "재활용? 분리배출 다 소용없습니다. \n플라스틱 오염 문제를 해결할 방법은 단 하나, 생산량을 줄이는 것입니다. \n\n해양학자인 심원준 박사가 들려주는 ‘플라스틱의 진실’\n풀영상은 ‘그린피스 유튜브 채널’에서 확인해주세요📺\n\n🎙️ 심원준 박사\n전 한국해양과학기술원 책임연구원 / 경상국립대학교 초빙교수\n\n그린피스는 지구를 뒤덮고, 인간의 건강에도 영향을 미치는 플라스틱 문제를 해결을 위해 끊임없이 생산량 감축을 요구하고 있습니다. 이를 위해서는 정부는 강력한 정책을 펼치고, 기업은 일회용 플라스틱이 아닌 재사용을 중심으로 한 시스템 전환을 해야합니다. \n\n플라스틱 오염 문제는 더이상 지구만의 문제가 아닙니다. \n나와 내 가족의 문제입니다. \n\n지금 그린피스 플라스틱 캠페인과 함께 해주세요. \n\n그린피스 캠페인 참여는 프로필 링크에서👆🏻"
+   "caption": "재활용? 분리배출 다 소용없습니다. \n플라스틱 오염 문제를 해결할 방법은 단 하나, 생산량을 줄이는 것입니다. \n\n해양학자인 심원준 박사가 들려주는 ‘플라스틱의 진실’\n풀영상은 ‘그린피스 유튜브 채널’에서 확인해주세요📺\n\n🎙️ 심원준 박사\n전 한국해양과학기술원 책임연구원 / 경상국립대학교 초빙교수\n\n그린피스는 지구를 뒤덮고, 인간의 건강에도 영향을 미치는 플라스틱 문제를 해결을 위해 끊임없이 생산량 감축을 요구하고 있습니다. 이를 위해서는 정부는 강력한 정책을 펼치고, 기업은 일회용 플라스틱이 아닌 재사용을 중심으로 한 시스템 전환을 해야합니다. \n\n플라스틱 오염 문제는 더이상 지구만의 문제가 아닙니다. \n나와 내 가족의 문제입니다. \n\n지금 그린피스 플라스틱 캠페인과 함께 해주세요. \n\n그린피스 캠페인 참여는 프로필 링크에서👆🏻",
+   "is_event": false,
+   "ending": "그린피스 캠페인 참여는 프로필 링크에서👆🏻",
+   "thumb": "data/benchmark/thumbs/2026-12-14/08_greenpeacekorea.jpg"
   },
   {
    "account": "newneek.official",
@@ -611,7 +650,9 @@
    "caption_len": 646,
    "hashtags": 3,
    "question": true,
-   "caption": "피클은 제 2의 토스가 될까요?\n\n나 대신 물건을 주문하고, 예약을 잡고, 전화까지 걸어주는 AI 에이전트 앱 ’피클‘. 요즘 정말 핫한데, 그만큼 호불호도 크게 갈리고 있어요.\n\n💡 피클, 왜 논란이야?\n➊ 전화 상담사들의 감정노동이 늘었어요. 본인만 상담할 수 있다고 안내해도 AI가 계속 묻거나, 같은 질문을 반복하는 일이 생기고 있거든요.\n➋ 이용자가 시키지 않은 일을 하거나, 사적인 대화 내용이 다른 사용자에게 전달된 사례도 나왔어요.\n➌ AI가 나 대신 여러 사이트에 접속하다 보니, 정말 이용자가 시킨 건지 확인하기 어렵고 사고가 나면 누구 책임인지도 불분명해요.\n\n💡  기업들은 어떻게 대응하고 있어?\n통신 3사는 AI 전화에 응대하지 않기로 했고, 네이버와 쿠팡은 AI 에이전트의 접속을 제한하고 있어요. 그런데 재밌는 건, 네이버와 카카오도 자체 AI 에이전트를 개발 중이라는 거예요. 정부가 통신사·카카오와 함께 선보이는 대국민 무료 AI 서비스 ’모두의 AI‘에도 에이전트 기능이 들어갈 예정이고요.\n\n그래서 ”토스가 처음 나왔을 때 은행들이 견제했던 것과 비슷한 상황 아니야?“라는 반응도 나오는데요.\n\n여러분 생각은 어떤가요? 피클은 문제아일까요, 넥스트 토스일까요? 댓글로 의견을 남겨주세요! 💬\n\n#피클 #뮤즈 #AI에이전트"
+   "caption": "피클은 제 2의 토스가 될까요?\n\n나 대신 물건을 주문하고, 예약을 잡고, 전화까지 걸어주는 AI 에이전트 앱 ’피클‘. 요즘 정말 핫한데, 그만큼 호불호도 크게 갈리고 있어요.\n\n💡 피클, 왜 논란이야?\n➊ 전화 상담사들의 감정노동이 늘었어요. 본인만 상담할 수 있다고 안내해도 AI가 계속 묻거나, 같은 질문을 반복하는 일이 생기고 있거든요.\n➋ 이용자가 시키지 않은 일을 하거나, 사적인 대화 내용이 다른 사용자에게 전달된 사례도 나왔어요.\n➌ AI가 나 대신 여러 사이트에 접속하다 보니, 정말 이용자가 시킨 건지 확인하기 어렵고 사고가 나면 누구 책임인지도 불분명해요.\n\n💡  기업들은 어떻게 대응하고 있어?\n통신 3사는 AI 전화에 응대하지 않기로 했고, 네이버와 쿠팡은 AI 에이전트의 접속을 제한하고 있어요. 그런데 재밌는 건, 네이버와 카카오도 자체 AI 에이전트를 개발 중이라는 거예요. 정부가 통신사·카카오와 함께 선보이는 대국민 무료 AI 서비스 ’모두의 AI‘에도 에이전트 기능이 들어갈 예정이고요.\n\n그래서 ”토스가 처음 나왔을 때 은행들이 견제했던 것과 비슷한 상황 아니야?“라는 반응도 나오는데요.\n\n여러분 생각은 어떤가요? 피클은 문제아일까요, 넥스트 토스일까요? 댓글로 의견을 남겨주세요! 💬\n\n#피클 #뮤즈 #AI에이전트",
+   "is_event": true,
+   "ending": "여러분 생각은 어떤가요? 피클은 문제아일까요, 넥스트 토스일까요? 댓글로 의견을 남겨주세요! 💬"
   },
   {
    "account": "newneek.official",
@@ -628,7 +669,10 @@
    "caption_len": 576,
    "hashtags": 0,
    "question": true,
-   "caption": "코스피가 다시 살아나는 소리, 들리시나요? 👀\n\n9000에서 5000 밑까지 거의 절반이 날아갔던 코스피, 이번엔 정말 부활할까요? 주식창 열어보기 겁나는 분들을 위해 꼭 알아야 할 소식 두 가지만 정리했어요.\n\n➊ 증안펀드\n⇢ 증권시장 안정펀드의 줄임말로, 시장 충격이 클 때 ’팔자‘ 분위기를 ’사자‘ 분위기로 바꾸기 위해 은행·증권사·한국거래소 등이 조성하는 기금이에요. 다 합쳐 10조 원 정도 출자하기로 약속했고, 이미 돈을 걷고 있어요. 다만 코스피 지수 투자 중심이라, 증안펀드가 가동된다고 개별 종목이 쭉쭉 오르는 건 아니라는 점은 알아두세요.\n\n➋ 자본시장 대전환 위원회\n⇢ 자본시장 선진화를 위해 만들어진 위원회로, 관료가 아닌 민간 출신인 메리츠금융지주 김용범 부회장이 수장을 맡았어요. 메리츠 시절 거버넌스를 뜯어고치고 계열사를 ’원 메리츠‘로 통합하며 주주가치를 지켜 온 인물이라, 시장의 기대가 크다고 해요.\n\n📌 국장에 주식 1주라도 가지고 있다면, 뉴스는 매일 잘 챙겨봐야겠죠? 뉴닉 앱의 <시간없슴>에서 꼭 알아야 할 소식만 쏙쏙 골라 확인해 보세요. 뉴닉 앱은 프로필 링크에서 만날 수 있어요. 🧡"
+   "caption": "코스피가 다시 살아나는 소리, 들리시나요? 👀\n\n9000에서 5000 밑까지 거의 절반이 날아갔던 코스피, 이번엔 정말 부활할까요? 주식창 열어보기 겁나는 분들을 위해 꼭 알아야 할 소식 두 가지만 정리했어요.\n\n➊ 증안펀드\n⇢ 증권시장 안정펀드의 줄임말로, 시장 충격이 클 때 ’팔자‘ 분위기를 ’사자‘ 분위기로 바꾸기 위해 은행·증권사·한국거래소 등이 조성하는 기금이에요. 다 합쳐 10조 원 정도 출자하기로 약속했고, 이미 돈을 걷고 있어요. 다만 코스피 지수 투자 중심이라, 증안펀드가 가동된다고 개별 종목이 쭉쭉 오르는 건 아니라는 점은 알아두세요.\n\n➋ 자본시장 대전환 위원회\n⇢ 자본시장 선진화를 위해 만들어진 위원회로, 관료가 아닌 민간 출신인 메리츠금융지주 김용범 부회장이 수장을 맡았어요. 메리츠 시절 거버넌스를 뜯어고치고 계열사를 ’원 메리츠‘로 통합하며 주주가치를 지켜 온 인물이라, 시장의 기대가 크다고 해요.\n\n📌 국장에 주식 1주라도 가지고 있다면, 뉴스는 매일 잘 챙겨봐야겠죠? 뉴닉 앱의 <시간없슴>에서 꼭 알아야 할 소식만 쏙쏙 골라 확인해 보세요. 뉴닉 앱은 프로필 링크에서 만날 수 있어요. 🧡",
+   "is_event": false,
+   "ending": "📌 국장에 주식 1주라도 가지고 있다면, 뉴스는 매일 잘 챙겨봐야겠죠? 뉴닉 앱의 <시간없슴>에서 꼭 알아야 할 소식만 쏙쏙 골라 확인해 보세요. 뉴닉 앱은 프로필 링크에서 만날 수 있어요. 🧡",
+   "thumb": "data/benchmark/thumbs/2026-12-14/09_newneek.official.jpg"
   },
   {
    "account": "gstcouncil",
@@ -645,7 +689,10 @@
    "caption_len": 673,
    "hashtags": 5,
    "question": false,
-   "caption": "🌍 Join our GSTC Sustainable Tourism Online Course! Happening from February 11 – March 11, 2027, this course offers in-depth knowledge of the GSTC Standards, practical insights into sustainable tourism, and the opportunity to connect with professionals from around the world.\n\n🗓️ Dates: February 11 – March 11, 2027\n💻 Format: Fully online l 90-minute live sessions scheduled from 10:00–11:30 AM Central European Time (CET)\n🧑‍🏫 GSTC Kingston Khoo\n\nAccess all the information and read the alumni testimonials here: www.gstc.org/sustainable-tourism-online-course-stc2702-en/ or click the link in our story!\n\n#GSTC #GSTCTraining #Sustainability #SustainableTourism #OnlineCourse"
+   "caption": "🌍 Join our GSTC Sustainable Tourism Online Course! Happening from February 11 – March 11, 2027, this course offers in-depth knowledge of the GSTC Standards, practical insights into sustainable tourism, and the opportunity to connect with professionals from around the world.\n\n🗓️ Dates: February 11 – March 11, 2027\n💻 Format: Fully online l 90-minute live sessions scheduled from 10:00–11:30 AM Central European Time (CET)\n🧑‍🏫 GSTC Kingston Khoo\n\nAccess all the information and read the alumni testimonials here: www.gstc.org/sustainable-tourism-online-course-stc2702-en/ or click the link in our story!\n\n#GSTC #GSTCTraining #Sustainability #SustainableTourism #OnlineCourse",
+   "is_event": false,
+   "ending": "Access all the information and read the alumni testimonials here: www.gstc.org/sustainable-tourism-online-course-stc2702",
+   "thumb": "data/benchmark/thumbs/2026-12-14/10_gstcouncil.jpg"
   },
   {
    "account": "wwfkorea",
@@ -662,7 +709,9 @@
    "caption_len": 646,
    "hashtags": 5,
    "question": false,
-   "caption": "🎉 WWF 키링 다이어리 출시기념 퀴즈 이벤트!  \n \n댓글로 정답을 남기고, 친구를 태그하면 당첨 확률 UP! \n \n🐢🌵바다거북을 위한 마음을 늘 곁에 둘 수 있도록. \n2027 WWF 한정판, 바다거북 키링 다이어리가 탄생했습니다💚 \n  \n동물성 가죽 대신 제주와 남해 해안에서 자란 선인장 원료를 사용하고,  \n가방에 달고 다니며 언제든 기록할 수 있도록 작고 가벼운 키링 형태로 제작했어요✨ \n  \n👉 wwfkorea 프로필 링크 ‘2027 WWF 한정판 키링 다이어리’ 클릭!  \n\n2027년 1월 31일까지 월 2만 원 이상 정기후원에  \n참여해 주시는 분들께 기존 후원 리워드와 함께  \n바다거북 키링 다이어리를 추가로 보내드립니다🎁 \n \n💚출시기념 퀴즈 이벤트💚 \n“2027 한정판 키링 다이어리가 응원하는 멸종위기동물은 무엇일까요?” \n \n정답을 댓글로 남겨주시면 추첨을 통해  \n20분께 2027 한정판 키링 다이어리를 선물로 드립니다🎁 \n  \n📅 기간: 26.11.27.(금) ~ 26.12.11.(금)  📢 발표: 26.12.15.(화) \n \n✅ 참여 방법 \n1. wwfkorea 인스타그램 팔로우 \n2. 댓글로 정답 남기기 \n \n※ 당첨자 개별 DM으로 안내 예정 \n \n#한국WWF #바다거북 #키링다이어리 #선인장가죽 #댓글이벤트"
+   "caption": "🎉 WWF 키링 다이어리 출시기념 퀴즈 이벤트!  \n \n댓글로 정답을 남기고, 친구를 태그하면 당첨 확률 UP! \n \n🐢🌵바다거북을 위한 마음을 늘 곁에 둘 수 있도록. \n2027 WWF 한정판, 바다거북 키링 다이어리가 탄생했습니다💚 \n  \n동물성 가죽 대신 제주와 남해 해안에서 자란 선인장 원료를 사용하고,  \n가방에 달고 다니며 언제든 기록할 수 있도록 작고 가벼운 키링 형태로 제작했어요✨ \n  \n👉 wwfkorea 프로필 링크 ‘2027 WWF 한정판 키링 다이어리’ 클릭!  \n\n2027년 1월 31일까지 월 2만 원 이상 정기후원에  \n참여해 주시는 분들께 기존 후원 리워드와 함께  \n바다거북 키링 다이어리를 추가로 보내드립니다🎁 \n \n💚출시기념 퀴즈 이벤트💚 \n“2027 한정판 키링 다이어리가 응원하는 멸종위기동물은 무엇일까요?” \n \n정답을 댓글로 남겨주시면 추첨을 통해  \n20분께 2027 한정판 키링 다이어리를 선물로 드립니다🎁 \n  \n📅 기간: 26.11.27.(금) ~ 26.12.11.(금)  📢 발표: 26.12.15.(화) \n \n✅ 참여 방법 \n1. wwfkorea 인스타그램 팔로우 \n2. 댓글로 정답 남기기 \n \n※ 당첨자 개별 DM으로 안내 예정 \n \n#한국WWF #바다거북 #키링다이어리 #선인장가죽 #댓글이벤트",
+   "is_event": true,
+   "ending": "※ 당첨자 개별 DM으로 안내 예정"
   },
   {
    "account": "jejuolletrail",
@@ -679,7 +728,9 @@
    "caption_len": 869,
    "hashtags": 0,
    "question": false,
-   "caption": ".\n함께 걸어서 더 특별한 완주, 그 주인공은 바로 모녀였습니다! 🥹💚\n\n오늘 미야기올레 마루모리 코스 개장식 종점에서는 아주 특별한 깜짝 이벤트가 열렸습니다. 🎉\n\n그 주인공은 바로 한국에서 오신 두 분의 올레꾼!\n\n이미 미야기올레 7개 코스를 완주하고, 오늘 새롭게 개장한 마루모리 코스까지 걸으며 미야기올레 8개 코스 완주라는 멋진 기록을 세우셨는데요. 👏\n\n제주올레트립과 함께 미야기올레를 걸어온 두 분을 위해 제주올레팀과 마루모리 관계자분들이 특별한 완주증 수여식을 준비했습니다.\n\n예상치 못한 깜짝 축하에 잠시 놀라셨지만, 이내 두 분의 얼굴에는 행복한 웃음이 가득 번졌습니다. 😊\n\n그런데 알고 보니 두 분은 엄마와 딸! 💕\n\n서로에게 가장 좋은 여행 친구처럼 보였던 두 분.\n\n함께 걷고, 함께 풍경을 바라보고, 서로의 걸음에 맞춰 길을 걸어왔기에 오늘의 완주가 더욱 특별하게 느껴졌습니다.\n\n좋은 길을 함께 걷는다는 것.\n그리고 그 길 끝에 소중한 사람이 함께 있다는 것.\n\n어쩌면 올레를 걷는 가장 큰 행복이 아닐까요? 🌿\n\n미야기올레 8개 코스 완주를 진심으로 축하드립니다! 🎊\njejuolletrip \nmiyagiseoulsamuso \nmiyagi_olle \n\n💚 母と娘、二人で達成した感動の完歩！ 🎉\n\n本日、みちのく潮風トレイルではなく、宮城オルレ「丸森コース」のオープニングイベントで、素敵なサプライズがありました！\n\n韓国からお越しのお二人は、すでに宮城オルレの7コースを歩き、今日の丸森コースで全8コースを完歩！👏\n\nゴール地点では、済州オルレチームと丸森町の関係者から、サプライズで完歩証が贈られました。\n\n実はお二人は、まるで親友のように仲の良い母娘。💕\n驚きながらも、幸せいっぱいの笑顔がとても印象的でした。\n\n宮城オルレ全8コース完歩、本当におめでとうございます！🌿✨"
+   "caption": ".\n함께 걸어서 더 특별한 완주, 그 주인공은 바로 모녀였습니다! 🥹💚\n\n오늘 미야기올레 마루모리 코스 개장식 종점에서는 아주 특별한 깜짝 이벤트가 열렸습니다. 🎉\n\n그 주인공은 바로 한국에서 오신 두 분의 올레꾼!\n\n이미 미야기올레 7개 코스를 완주하고, 오늘 새롭게 개장한 마루모리 코스까지 걸으며 미야기올레 8개 코스 완주라는 멋진 기록을 세우셨는데요. 👏\n\n제주올레트립과 함께 미야기올레를 걸어온 두 분을 위해 제주올레팀과 마루모리 관계자분들이 특별한 완주증 수여식을 준비했습니다.\n\n예상치 못한 깜짝 축하에 잠시 놀라셨지만, 이내 두 분의 얼굴에는 행복한 웃음이 가득 번졌습니다. 😊\n\n그런데 알고 보니 두 분은 엄마와 딸! 💕\n\n서로에게 가장 좋은 여행 친구처럼 보였던 두 분.\n\n함께 걷고, 함께 풍경을 바라보고, 서로의 걸음에 맞춰 길을 걸어왔기에 오늘의 완주가 더욱 특별하게 느껴졌습니다.\n\n좋은 길을 함께 걷는다는 것.\n그리고 그 길 끝에 소중한 사람이 함께 있다는 것.\n\n어쩌면 올레를 걷는 가장 큰 행복이 아닐까요? 🌿\n\n미야기올레 8개 코스 완주를 진심으로 축하드립니다! 🎊\njejuolletrip \nmiyagiseoulsamuso \nmiyagi_olle \n\n💚 母と娘、二人で達成した感動の完歩！ 🎉\n\n本日、みちのく潮風トレイルではなく、宮城オルレ「丸森コース」のオープニングイベントで、素敵なサプライズがありました！\n\n韓国からお越しのお二人は、すでに宮城オルレの7コースを歩き、今日の丸森コースで全8コースを完歩！👏\n\nゴール地点では、済州オルレチームと丸森町の関係者から、サプライズで完歩証が贈られました。\n\n実はお二人は、まるで親友のように仲の良い母娘。💕\n驚きながらも、幸せいっぱいの笑顔がとても印象的でした。\n\n宮城オルレ全8コース完歩、本当におめでとうございます！🌿✨",
+   "is_event": true,
+   "ending": "宮城オルレ全8コース完歩、本当におめでとうございます！🌿✨"
   },
   {
    "account": "gstcouncil",
@@ -696,7 +747,10 @@
    "caption_len": 918,
    "hashtags": 5,
    "question": false,
-   "caption": "🌍 Tourism and Cultural Heritage Day at COP31 Türkiye \n\nTomorrow, 18th of November, Tourism and Cultural Heritage Day will take place in the COP31 Green Zone (13:00–17:15), and will bring together representatives from the tourism industry, international organizations, public institutions, and academia for panel discussions focusing on sustainable tourism, climate action and the future of destinations.\n\nDr Ioannis Pappas, GSTC Regional Director for Europe, will be part of the session, ‘Building a National Model for Sustainable Tourism Transformation’ (13:45 - 14:30), along with Dr. Elif Balci Fisunoglu (PhD), Kaan Kaşif Kavaloğlu, Dr. Natasha Montesalvo, and Prof. Dr. Hasan Ali Karasar as moderator.\n\nGSTC thanks the Türkiye Tourism Promotion and Development Agency (TGA) for the opportunity to contribute to this important dialogue. tgakurumsal \n\n#GSTCNews #COP31 #SustainableTourism #Antalya #CulturalHeritage"
+   "caption": "🌍 Tourism and Cultural Heritage Day at COP31 Türkiye \n\nTomorrow, 18th of November, Tourism and Cultural Heritage Day will take place in the COP31 Green Zone (13:00–17:15), and will bring together representatives from the tourism industry, international organizations, public institutions, and academia for panel discussions focusing on sustainable tourism, climate action and the future of destinations.\n\nDr Ioannis Pappas, GSTC Regional Director for Europe, will be part of the session, ‘Building a National Model for Sustainable Tourism Transformation’ (13:45 - 14:30), along with Dr. Elif Balci Fisunoglu (PhD), Kaan Kaşif Kavaloğlu, Dr. Natasha Montesalvo, and Prof. Dr. Hasan Ali Karasar as moderator.\n\nGSTC thanks the Türkiye Tourism Promotion and Development Agency (TGA) for the opportunity to contribute to this important dialogue. tgakurumsal \n\n#GSTCNews #COP31 #SustainableTourism #Antalya #CulturalHeritage",
+   "is_event": false,
+   "ending": "GSTC thanks the Türkiye Tourism Promotion and Development Agency (TGA) for the opportunity to contribute to this importa",
+   "thumb": "data/benchmark/thumbs/2026-12-14/11_gstcouncil.jpg"
   },
   {
    "account": "jejuolletrail",
@@ -713,7 +767,594 @@
    "caption_len": 544,
    "hashtags": 0,
    "question": false,
-   "caption": ".\n🥾 미야기올레 마루모리 코스, 첫걸음의 설렘은? 💚\n\n처음 걷는 길은 언제나 설레죠! 🌿\n\n눈길을 사로잡는 예쁜 숲길부터\n걸음을 멈추게 하는 멋진 풍경까지! 🌳✨\n\n물론 숨이 차오르는 조금 힘든 구간도 있었지만,\n그마저도 특별한 추억이 된 하루. 😊\n\n미야기올레 마루모리 코스 개장식에 함께한 올레꾼들은 어떤 기분이었을까요?\n\n🎤 처음 걸어본 마루모리 코스의 생생한 이야기!\n지금 영상에서 만나보세요. 🎬\n\n여러분도 함께 걷고 싶어질지도 몰라요! 💚\nmiyagiseoulsamuso \nmiyagi_olle \n\n🥾 宮城オルレ・丸森コース、初めて歩いた感想は？💚\n\n初めて歩く道は、いつだってワクワクしますよね！🌿\n\n思わず足を止めたくなる美しい道や、息をのむような絶景。🌳✨\n\nもちろん、ちょっと大変な坂道もありましたが、それもきっと忘れられない思い出に！😊\n\n宮城オルレ・丸森コースのオープニングイベントに参加した皆さんは、どんな気持ちで歩いたのでしょうか？\n\n🎤 初めて丸森コースを歩いた皆さんのリアルな声をお届けします！\n\nぜひ動画でチェックしてみてください！🎬\n\n見終わったら、きっとあなたも歩いてみたくなるはず！💚"
+   "caption": ".\n🥾 미야기올레 마루모리 코스, 첫걸음의 설렘은? 💚\n\n처음 걷는 길은 언제나 설레죠! 🌿\n\n눈길을 사로잡는 예쁜 숲길부터\n걸음을 멈추게 하는 멋진 풍경까지! 🌳✨\n\n물론 숨이 차오르는 조금 힘든 구간도 있었지만,\n그마저도 특별한 추억이 된 하루. 😊\n\n미야기올레 마루모리 코스 개장식에 함께한 올레꾼들은 어떤 기분이었을까요?\n\n🎤 처음 걸어본 마루모리 코스의 생생한 이야기!\n지금 영상에서 만나보세요. 🎬\n\n여러분도 함께 걷고 싶어질지도 몰라요! 💚\nmiyagiseoulsamuso \nmiyagi_olle \n\n🥾 宮城オルレ・丸森コース、初めて歩いた感想は？💚\n\n初めて歩く道は、いつだってワクワクしますよね！🌿\n\n思わず足を止めたくなる美しい道や、息をのむような絶景。🌳✨\n\nもちろん、ちょっと大変な坂道もありましたが、それもきっと忘れられない思い出に！😊\n\n宮城オルレ・丸森コースのオープニングイベントに参加した皆さんは、どんな気持ちで歩いたのでしょうか？\n\n🎤 初めて丸森コースを歩いた皆さんのリアルな声をお届けします！\n\nぜひ動画でチェックしてみてください！🎬\n\n見終わったら、きっとあなたも歩いてみたくなるはず！💚",
+   "is_event": false,
+   "ending": "見終わったら、きっとあなたも歩いてみたくなるはず！💚",
+   "thumb": "data/benchmark/thumbs/2026-12-14/12_jejuolletrail.jpg"
+  }
+ ],
+ "top_content": [
+  {
+   "account": "mceekorea",
+   "followers": 89615,
+   "format": "릴스",
+   "timestamp": "2026-11-30T08:06:42+0000",
+   "permalink": "https://www.instagram.com/reel/DgW7hX0uZ5U/",
+   "likes": 3288,
+   "comments": 1199,
+   "eng": 4487,
+   "lift": 109.44,
+   "er": 5.01,
+   "hook": "😎미남재형 X 기후에너지환경부",
+   "caption_len": 189,
+   "hashtags": 4,
+   "question": false,
+   "caption": "😎미남재형 X 기후에너지환경부\n\n2027 예산안, 역대 최대 25조 7,319억 원(전년 대비 18.3%↑)!\n\n🚗 전기차 보조금 43만 대로 확대\n\n전기요금도, 차값 부담도 덜어주는 내 삶 속 예산이에요🙌\n\n※ 2027년도 정부 예산안 기준이며, 국회 심의를 거쳐 최종 확정됩니다.\r\n\n#기후에너지환경부 #미남재형 #전기차 #전기차보조금",
+   "is_event": false,
+   "ending": "※ 2027년도 정부 예산안 기준이며, 국회 심의를 거쳐 최종 확정됩니다.",
+   "thumb": "data/benchmark/thumbs/2026-12-14/01_mceekorea.jpg"
+  },
+  {
+   "account": "kindtraveler",
+   "followers": 67537,
+   "format": "캐러셀",
+   "timestamp": "2026-12-10T17:11:57+0000",
+   "permalink": "https://www.instagram.com/p/DgxqU8ECTLp/",
+   "likes": 4451,
+   "comments": 76,
+   "eng": 4527,
+   "lift": 28.47,
+   "er": 6.7,
+   "hook": "✨ Impact Update: $8,780 raised for Joshua Tree No-Kill Animal Shelter 🐾",
+   "caption_len": 733,
+   "hashtags": 5,
+   "question": false,
+   "caption": "✨ Impact Update: $8,780 raised for Joshua Tree No-Kill Animal Shelter 🐾\n\nIn the heart of historic Pioneertown, shows at Pappy & Harriet’s (pappyandharriets) have generated $8,780 for the No-Kill Animal Shelter through Every Gathering Gives Back™.\n\nSince April 2026, that impact has funded 1,756 days of meals for shelter dogs, supporting compassionate rescue, medical care, and rehabilitation at the Morongo Basin’s only no-kill shelter (morongobasinhumanesociety). 🎸🐾\n\nEvery ticket helps build a more humane, resilient high desert community. 🐈‍⬛ \n\nFollow Pappy & Harriet’s growing impact through the Positive Impact Dashboard at the link in the bio.\n\n#Pioneertown #KindTraveler #JoshuaTree #PappyAndHarriets #EveryGatheringGivesBack",
+   "is_event": false,
+   "ending": "Follow Pappy & Harriet’s growing impact through the Positive Impact Dashboard at the link in the bio.",
+   "thumb": "data/benchmark/thumbs/2026-12-14/02_kindtraveler.jpg"
+  },
+  {
+   "account": "mceekorea",
+   "followers": 89615,
+   "format": "릴스",
+   "timestamp": "2026-12-07T09:19:06+0000",
+   "permalink": "https://www.instagram.com/reel/DgpFnqpBg8Q/",
+   "likes": 754,
+   "comments": 23,
+   "eng": 777,
+   "lift": 18.95,
+   "er": 0.87,
+   "hook": "황금빛 털을 가진 신비로운 박쥐가 우리나라에 살고 있다는 사실, 알고 계셨나요? 🦇",
+   "caption_len": 323,
+   "hashtags": 5,
+   "question": true,
+   "caption": "황금빛 털을 가진 신비로운 박쥐가 우리나라에 살고 있다는 사실, 알고 계셨나요? 🦇\n\n황금박쥐라는 이름으로도 잘 알려진 붉은박쥐는 \n서식지 감소와 암수 성비 불균형 등으로 어려움을 겪고 있는 \n멸종위기 야생생물 Ⅰ급입니다.\n\n이러한 붉은박쥐를 위해 윤쿡쿠 작가가 특별한 세상을 그려보았습니다! 🎨\n\n거꾸로 매달려 생활하는 붉은박쥐의 시선에서 바라본 세상은 어떤 모습일까요?\n\n윤쿡쿠 작가의 유쾌한 상상력을 통해 붉은박쥐의 이야기를 만나보고, 우리가 함께 지켜나가야 할 소중한 야생생물에도 관심을 가져주세요. 💛\n\n#기후에너지환경부 #붉은박쥐 #황금박쥐 #윤쿡쿠 #멸종위기야생생물",
+   "is_event": false,
+   "ending": "윤쿡쿠 작가의 유쾌한 상상력을 통해 붉은박쥐의 이야기를 만나보고, 우리가 함께 지켜나가야 할 소중한 야생생물에도 관심을 가져주세요. 💛",
+   "thumb": "data/benchmark/thumbs/2026-12-14/03_mceekorea.jpg"
+  },
+  {
+   "account": "mceekorea",
+   "followers": 89615,
+   "format": "캐러셀",
+   "timestamp": "2026-11-25T01:27:05+0000",
+   "permalink": "https://www.instagram.com/p/DgJWRcDI02s/",
+   "likes": 269,
+   "comments": 101,
+   "eng": 370,
+   "lift": 9.02,
+   "er": 0.41,
+   "hook": "☁️ 맑은 공기 함께 지킬 사람~ 여기 모여라!🙋‍",
+   "caption_len": 648,
+   "hashtags": 12,
+   "question": false,
+   "caption": "☁️ 맑은 공기 함께 지킬 사람~ 여기 모여라!🙋‍\n\n맑자와 함께하는 #맑공챌 시작! 💙\n\n맑은 하늘을 위한 실천, 어렵지 않아요!\n일상 속 작은 실천 하나로 \n더 맑고 건강한 내일을 함께 만들어요!\n\n✅ 일회용품 대신 다회용품 사용하기\n✅ 사용하지 않는 조명과 전원 끄기\n✅ 겨울철 실내온도 20℃로 설정하기\n✅ 가까운 거리는 걷고, 대중교통 이용하기\n\n4가지 중 하나만 실천해도 참여 OK! 🙆‍♀️\n\n✨#맑공챌 참여 방법✨\n1️⃣일상 속 기후시민약속 4가지 중 1개 이상 실천하고 사진 또는 영상 촬영하기\n2️⃣ 개인 SNS에 #맑공챌 해시태그와 함께 업로드하기\n3️⃣ 참여 게시물 링크를 구글폼에 제출하면 완료!\n\n구글 폼 바로가기▼\nhttps://forms.gle/avRHuWkBn9arLyrt7\n\n✅ 기후부 인스타그램 하이라이트 '이벤트/공지'에서도\n구글 폼 링크를 확인하실 수 있어요!\n\n📅 챌린지 기간 : 2026.11.25.(수) ~ 12.27.(일)\n📢 당첨자 발표 : 2027.1.4.(월)\n\n🎁 이벤트 경품\n- 스마트워치 (3명)\n- 텀블러 (5명)\n- 네이버페이 5천 원 (100명)\n\n지금 바로 #맑공챌 함께해 주세요!\n\n#기후에너지환경부 #제8차미세먼지계절관리제 #미세먼지계절관리제 #기후시민약속 #맑은공기 #실천 #챌린지 #이벤트",
+   "is_event": false,
+   "ending": "지금 바로 #맑공챌 함께해 주세요!",
+   "thumb": "data/benchmark/thumbs/2026-12-14/04_mceekorea.jpg"
+  },
+  {
+   "account": "newneek.official",
+   "followers": 254230,
+   "format": "캐러셀",
+   "timestamp": "2026-12-07T07:48:37+0000",
+   "permalink": "https://www.instagram.com/p/Dgo7eTmD1Pt/",
+   "likes": 1202,
+   "comments": 29,
+   "eng": 1231,
+   "lift": 7.82,
+   "er": 0.48,
+   "hook": "드러머 김간지가 진행하고 민희진 오케이레코즈 대표 등이 출연할 예정이었던 새 시리즈 ‘무아지경’이 공개를 앞두고 폐지됐어요.",
+   "caption_len": 493,
+   "hashtags": 0,
+   "question": false,
+   "caption": "드러머 김간지가 진행하고 민희진 오케이레코즈 대표 등이 출연할 예정이었던 새 시리즈 ‘무아지경’이 공개를 앞두고 폐지됐어요.\n\n머니그라피는 경제·금융뿐 아니라 음악과 문화예술까지 폭넓게 다뤄온 채널이에요. ‘무아지경’ 역시 다양한 분야에서 활동하는 사람들의 이야기를 듣는 프로그램으로 소개됐는데요. 이미 촬영까지 마친 상태였어요. 이후 머니그라피는 “사업적 관계를 고려한 토스의 결정”이라며 출연진과 제작진, 시청자에게 사과했어요.\n\n온라인에서는 토스와 하이브의 협업이 이번 결정에 영향을 미친 것 아니냐는 추측이 나왔어요. 두 회사가 협업 관계인 것은 사실이지만, 이것이 프로그램 공개 취소의 원인인지는 확인되지 않았어요. 한편 기업이 운영하는 콘텐츠 채널에서 제작을 마친 프로그램까지 사업적 판단에 따라 취소할 수 있는지를 두고 제작 자율성 논란도 이어지고 있어요.\n\n‘무아지경’의 공개 취소 과정부터 ‘사업적 관계’를 둘러싼 추측, 이번 결정이 던지는 질문까지 정리했어요. 📝",
+   "is_event": false,
+   "ending": "‘무아지경’의 공개 취소 과정부터 ‘사업적 관계’를 둘러싼 추측, 이번 결정이 던지는 질문까지 정리했어요. 📝",
+   "thumb": "data/benchmark/thumbs/2026-12-14/05_newneek.official.jpg"
+  },
+  {
+   "account": "gbtourbiz",
+   "followers": 4463,
+   "format": "릴스",
+   "timestamp": "2026-10-16T07:32:33+0000",
+   "permalink": "https://www.instagram.com/reel/DejAPVYzTVS/",
+   "likes": 16,
+   "comments": 2,
+   "eng": 18,
+   "lift": 6.0,
+   "er": 0.4,
+   "hook": "수업에서 배운 여행업, 현장에서 만나볼까요? 🚌🌿",
+   "caption_len": 356,
+   "hashtags": 6,
+   "question": false,
+   "caption": "수업에서 배운 여행업, 현장에서 만나볼까요? 🚌🌿\n\nK-관광 여행업 과정 **우수 수료자에게 주어지는 특별한 배움 여행!**\n성황리에 운영 중인 금소마을을 찾아갑니다.\n\n다양한 체험을 직접 즐기고,\n현장에서 듣는 생생한 여행업 운영 이야기까지!\n여행상품이 만들어지고 운영되는 과정을 가까이에서 배워보는 시간입니다. ✨\n\n배움도 즐거움도 가득한 금소마을 선진지 견학,\n끝까지 열심히 참여하고 특별한 기회를 잡아보세요! 🙌\n\n*수업 신청링크는 인스타 피드에서 확인 가능합니다*\n\n※ 본 견학은 K-관광 여행업 과정 우수 수료자로 선정된 분을 대상으로 진행됩니다.\n\n#경북관광기업지원센터 #K관광 #여행업과정 #금소마을 #선진지견학 #관광교육",
+   "is_event": false,
+   "ending": "※ 본 견학은 K-관광 여행업 과정 우수 수료자로 선정된 분을 대상으로 진행됩니다.",
+   "thumb": "data/benchmark/thumbs/2026-12-14/06_gbtourbiz.jpg"
+  },
+  {
+   "account": "gbtourbiz",
+   "followers": 4463,
+   "format": "릴스",
+   "timestamp": "2026-10-16T07:57:57+0000",
+   "permalink": "https://www.instagram.com/reel/DejDJWvzePM/",
+   "likes": 17,
+   "comments": 0,
+   "eng": 17,
+   "lift": 5.67,
+   "er": 0.38,
+   "hook": "2026 경북 관광 창업 아카데미 3회차",
+   "caption_len": 152,
+   "hashtags": 6,
+   "question": true,
+   "caption": "2026 경북 관광 창업 아카데미 3회차\n\n앞으로도 많은 창업 관광 관련 수업이 있을 예정입니다~\n\n경상북도 관광에대한 창업정보를 알고싶다면? 경상북도 관광기업지원센터를 방문해주세요~!\n\n#경북관광기업지원센터 #경북관광창업아카데미 #창업아카데미 #경북창업 #관광창업 #창업",
+   "is_event": false,
+   "ending": "경상북도 관광에대한 창업정보를 알고싶다면? 경상북도 관광기업지원센터를 방문해주세요~!",
+   "thumb": "data/benchmark/thumbs/2026-12-14/07_gbtourbiz.jpg"
+  },
+  {
+   "account": "greenpeacekorea",
+   "followers": 87808,
+   "format": "릴스",
+   "timestamp": "2026-12-03T23:01:27+0000",
+   "permalink": "https://www.instagram.com/reel/DggQsn3CWpL/",
+   "likes": 270,
+   "comments": 2,
+   "eng": 272,
+   "lift": 4.06,
+   "er": 0.31,
+   "hook": "재활용? 분리배출 다 소용없습니다.",
+   "caption_len": 413,
+   "hashtags": 0,
+   "question": false,
+   "caption": "재활용? 분리배출 다 소용없습니다. \n플라스틱 오염 문제를 해결할 방법은 단 하나, 생산량을 줄이는 것입니다. \n\n해양학자인 심원준 박사가 들려주는 ‘플라스틱의 진실’\n풀영상은 ‘그린피스 유튜브 채널’에서 확인해주세요📺\n\n🎙️ 심원준 박사\n전 한국해양과학기술원 책임연구원 / 경상국립대학교 초빙교수\n\n그린피스는 지구를 뒤덮고, 인간의 건강에도 영향을 미치는 플라스틱 문제를 해결을 위해 끊임없이 생산량 감축을 요구하고 있습니다. 이를 위해서는 정부는 강력한 정책을 펼치고, 기업은 일회용 플라스틱이 아닌 재사용을 중심으로 한 시스템 전환을 해야합니다. \n\n플라스틱 오염 문제는 더이상 지구만의 문제가 아닙니다. \n나와 내 가족의 문제입니다. \n\n지금 그린피스 플라스틱 캠페인과 함께 해주세요. \n\n그린피스 캠페인 참여는 프로필 링크에서👆🏻",
+   "is_event": false,
+   "ending": "그린피스 캠페인 참여는 프로필 링크에서👆🏻",
+   "thumb": "data/benchmark/thumbs/2026-12-14/08_greenpeacekorea.jpg"
+  },
+  {
+   "account": "newneek.official",
+   "followers": 254230,
+   "format": "릴스",
+   "timestamp": "2026-12-04T01:57:59+0000",
+   "permalink": "https://www.instagram.com/reel/Dggk1hZPgv8/",
+   "likes": 542,
+   "comments": 14,
+   "eng": 556,
+   "lift": 3.53,
+   "er": 0.22,
+   "hook": "코스피가 다시 살아나는 소리, 들리시나요? 👀",
+   "caption_len": 576,
+   "hashtags": 0,
+   "question": true,
+   "caption": "코스피가 다시 살아나는 소리, 들리시나요? 👀\n\n9000에서 5000 밑까지 거의 절반이 날아갔던 코스피, 이번엔 정말 부활할까요? 주식창 열어보기 겁나는 분들을 위해 꼭 알아야 할 소식 두 가지만 정리했어요.\n\n➊ 증안펀드\n⇢ 증권시장 안정펀드의 줄임말로, 시장 충격이 클 때 ’팔자‘ 분위기를 ’사자‘ 분위기로 바꾸기 위해 은행·증권사·한국거래소 등이 조성하는 기금이에요. 다 합쳐 10조 원 정도 출자하기로 약속했고, 이미 돈을 걷고 있어요. 다만 코스피 지수 투자 중심이라, 증안펀드가 가동된다고 개별 종목이 쭉쭉 오르는 건 아니라는 점은 알아두세요.\n\n➋ 자본시장 대전환 위원회\n⇢ 자본시장 선진화를 위해 만들어진 위원회로, 관료가 아닌 민간 출신인 메리츠금융지주 김용범 부회장이 수장을 맡았어요. 메리츠 시절 거버넌스를 뜯어고치고 계열사를 ’원 메리츠‘로 통합하며 주주가치를 지켜 온 인물이라, 시장의 기대가 크다고 해요.\n\n📌 국장에 주식 1주라도 가지고 있다면, 뉴스는 매일 잘 챙겨봐야겠죠? 뉴닉 앱의 <시간없슴>에서 꼭 알아야 할 소식만 쏙쏙 골라 확인해 보세요. 뉴닉 앱은 프로필 링크에서 만날 수 있어요. 🧡",
+   "is_event": false,
+   "ending": "📌 국장에 주식 1주라도 가지고 있다면, 뉴스는 매일 잘 챙겨봐야겠죠? 뉴닉 앱의 <시간없슴>에서 꼭 알아야 할 소식만 쏙쏙 골라 확인해 보세요. 뉴닉 앱은 프로필 링크에서 만날 수 있어요. 🧡",
+   "thumb": "data/benchmark/thumbs/2026-12-14/09_newneek.official.jpg"
+  },
+  {
+   "account": "gstcouncil",
+   "followers": 6009,
+   "format": "단일 이미지",
+   "timestamp": "2026-12-03T15:09:07+0000",
+   "permalink": "https://www.instagram.com/p/Dgfaqx0RRfW/",
+   "likes": 35,
+   "comments": 2,
+   "eng": 37,
+   "lift": 3.22,
+   "er": 0.62,
+   "hook": "🌍 Join our GSTC Sustainable Tourism Online Course! Happening from February 11 – ",
+   "caption_len": 673,
+   "hashtags": 5,
+   "question": false,
+   "caption": "🌍 Join our GSTC Sustainable Tourism Online Course! Happening from February 11 – March 11, 2027, this course offers in-depth knowledge of the GSTC Standards, practical insights into sustainable tourism, and the opportunity to connect with professionals from around the world.\n\n🗓️ Dates: February 11 – March 11, 2027\n💻 Format: Fully online l 90-minute live sessions scheduled from 10:00–11:30 AM Central European Time (CET)\n🧑‍🏫 GSTC Kingston Khoo\n\nAccess all the information and read the alumni testimonials here: www.gstc.org/sustainable-tourism-online-course-stc2702-en/ or click the link in our story!\n\n#GSTC #GSTCTraining #Sustainability #SustainableTourism #OnlineCourse",
+   "is_event": false,
+   "ending": "Access all the information and read the alumni testimonials here: www.gstc.org/sustainable-tourism-online-course-stc2702",
+   "thumb": "data/benchmark/thumbs/2026-12-14/10_gstcouncil.jpg"
+  },
+  {
+   "account": "gstcouncil",
+   "followers": 6009,
+   "format": "캐러셀",
+   "timestamp": "2026-11-17T12:25:06+0000",
+   "permalink": "https://www.instagram.com/p/Df17N1yiM4r/",
+   "likes": 33,
+   "comments": 1,
+   "eng": 34,
+   "lift": 2.96,
+   "er": 0.57,
+   "hook": "🌍 Tourism and Cultural Heritage Day at COP31 Türkiye",
+   "caption_len": 918,
+   "hashtags": 5,
+   "question": false,
+   "caption": "🌍 Tourism and Cultural Heritage Day at COP31 Türkiye \n\nTomorrow, 18th of November, Tourism and Cultural Heritage Day will take place in the COP31 Green Zone (13:00–17:15), and will bring together representatives from the tourism industry, international organizations, public institutions, and academia for panel discussions focusing on sustainable tourism, climate action and the future of destinations.\n\nDr Ioannis Pappas, GSTC Regional Director for Europe, will be part of the session, ‘Building a National Model for Sustainable Tourism Transformation’ (13:45 - 14:30), along with Dr. Elif Balci Fisunoglu (PhD), Kaan Kaşif Kavaloğlu, Dr. Natasha Montesalvo, and Prof. Dr. Hasan Ali Karasar as moderator.\n\nGSTC thanks the Türkiye Tourism Promotion and Development Agency (TGA) for the opportunity to contribute to this important dialogue. tgakurumsal \n\n#GSTCNews #COP31 #SustainableTourism #Antalya #CulturalHeritage",
+   "is_event": false,
+   "ending": "GSTC thanks the Türkiye Tourism Promotion and Development Agency (TGA) for the opportunity to contribute to this importa",
+   "thumb": "data/benchmark/thumbs/2026-12-14/11_gstcouncil.jpg"
+  },
+  {
+   "account": "jejuolletrail",
+   "followers": 22638,
+   "format": "릴스",
+   "timestamp": "2026-11-21T03:55:33+0000",
+   "permalink": "https://www.instagram.com/reel/Df_Tf7cS4Rl/",
+   "likes": 312,
+   "comments": 3,
+   "eng": 315,
+   "lift": 2.72,
+   "er": 1.39,
+   "hook": ".",
+   "caption_len": 544,
+   "hashtags": 0,
+   "question": false,
+   "caption": ".\n🥾 미야기올레 마루모리 코스, 첫걸음의 설렘은? 💚\n\n처음 걷는 길은 언제나 설레죠! 🌿\n\n눈길을 사로잡는 예쁜 숲길부터\n걸음을 멈추게 하는 멋진 풍경까지! 🌳✨\n\n물론 숨이 차오르는 조금 힘든 구간도 있었지만,\n그마저도 특별한 추억이 된 하루. 😊\n\n미야기올레 마루모리 코스 개장식에 함께한 올레꾼들은 어떤 기분이었을까요?\n\n🎤 처음 걸어본 마루모리 코스의 생생한 이야기!\n지금 영상에서 만나보세요. 🎬\n\n여러분도 함께 걷고 싶어질지도 몰라요! 💚\nmiyagiseoulsamuso \nmiyagi_olle \n\n🥾 宮城オルレ・丸森コース、初めて歩いた感想は？💚\n\n初めて歩く道は、いつだってワクワクしますよね！🌿\n\n思わず足を止めたくなる美しい道や、息をのむような絶景。🌳✨\n\nもちろん、ちょっと大変な坂道もありましたが、それもきっと忘れられない思い出に！😊\n\n宮城オルレ・丸森コースのオープニングイベントに参加した皆さんは、どんな気持ちで歩いたのでしょうか？\n\n🎤 初めて丸森コースを歩いた皆さんのリアルな声をお届けします！\n\nぜひ動画でチェックしてみてください！🎬\n\n見終わったら、きっとあなたも歩いてみたくなるはず！💚",
+   "is_event": false,
+   "ending": "見終わったら、きっとあなたも歩いてみたくなるはず！💚",
+   "thumb": "data/benchmark/thumbs/2026-12-14/12_jejuolletrail.jpg"
+  },
+  {
+   "account": "koreanationalpark",
+   "followers": 101379,
+   "format": "릴스",
+   "timestamp": "2026-12-10T02:29:14+0000",
+   "permalink": "https://www.instagram.com/reel/DgwFRqsq2hb/",
+   "likes": 1407,
+   "comments": 23,
+   "eng": 1430,
+   "lift": 2.66,
+   "er": 1.41,
+   "hook": "설악산은 지금, 안전을 지키는 중이라곰! ❄️🐻",
+   "caption_len": 277,
+   "hashtags": 9,
+   "question": false,
+   "caption": "설악산은 지금, 안전을 지키는 중이라곰! ❄️🐻\n\n안전사고를 예방하기 위해\n현재 설악산 탐방로는 전면 통제 중이라곰.\n\n현장에서는 직원들이 탐방로를 점검하고\n위험 요소를 정비하며\n안전한 산행을 위해 힘쓰고 있다곰! 💪\n\n다시 설악산을 안전하게 만날 수 있도록\n탐방객 여러분도 통제에 협조해 주시라곰.\n방문 전 탐방로 통제 현황 확인도 잊지 말자곰! 💚\n\n#국립공원 #국립공원공단 #설악산 #설악산국립공원\n#설악산탐방로통제 #탐방로통제 #습설주의 #겨울산행\n#안전산행\n📌 자료 제공: 설악산국립공원",
+   "is_event": false,
+   "ending": "📌 자료 제공: 설악산국립공원"
+  },
+  {
+   "account": "koreanationalpark",
+   "followers": 101379,
+   "format": "릴스",
+   "timestamp": "2026-11-20T04:08:05+0000",
+   "permalink": "https://www.instagram.com/reel/Df8wrpJBe_F/",
+   "likes": 1393,
+   "comments": 26,
+   "eng": 1419,
+   "lift": 2.64,
+   "er": 1.4,
+   "hook": "온 산이 하얗게 빛나는 순간 ❄️",
+   "caption_len": 181,
+   "hashtags": 5,
+   "question": false,
+   "caption": "온 산이 하얗게 빛나는 순간 ❄️\n\n오늘, 11월 20일 지리산에 펼쳐진 설경을 전해드린다곰 ⛰️🤍\n\n능선부터 나뭇가지 끝까지,\n하얀 눈으로 겨울을 입은 지리산.\n\n고요한 풍경 속에 담긴 겨울의 아름다움을\n오늘 촬영한 영상으로 함께 만나보자곰\n\n#국립공원 #지리산국립공원 #지리산 #설경 #겨울풍경\n📌자료 제공: 김민규 주임",
+   "is_event": false,
+   "ending": "📌자료 제공: 김민규 주임"
+  },
+  {
+   "account": "kindtraveler",
+   "followers": 67537,
+   "format": "캐러셀",
+   "timestamp": "2026-11-02T23:09:00+0000",
+   "permalink": "https://www.instagram.com/p/DfQc-xsAd36/",
+   "likes": 400,
+   "comments": 15,
+   "eng": 415,
+   "lift": 2.61,
+   "er": 0.61,
+   "hook": "✨ Impact Update: $3,687 raised for The Lagoon Pond Association",
+   "caption_len": 740,
+   "hashtags": 5,
+   "question": false,
+   "caption": "✨ Impact Update: $3,687 raised for The Lagoon Pond Association\n\nOn the shores of visitmarthasvineyard, stays at Nobnocket Boutique Inn (nobnocket) have generated $3,687 for The Lagoon Pond Association (lagoonpond) through Every Stay Gives Back™.\n\nSince March 2025, that impact has funded 369 full days of real-time water quality monitoring—providing crucial data to help protect marine habitats, restore vital eelgrass beds, and preserve the island’s coastal waters. 🌊🐚 \n\nEvery reservation helps build a stronger, more resilient community.\n\nFollow Nobnocket Boutique Inn’s growing impact through the Positive Impact Dashboard at the link in the bio.\n\n#MarthasVineyard  #KindTraveler #LagoonPondAssociation #NobnocketInn #MarthasVineyardLife",
+   "is_event": false,
+   "ending": "Follow Nobnocket Boutique Inn’s growing impact through the Positive Impact Dashboard at the link in the bio."
+  },
+  {
+   "account": "kto9suk9suk",
+   "followers": 496775,
+   "format": "캐러셀",
+   "timestamp": "2026-11-03T08:00:01+0000",
+   "permalink": "https://www.instagram.com/p/DfRZzbnEg2v/",
+   "likes": 2164,
+   "comments": 18,
+   "eng": 2182,
+   "lift": 2.51,
+   "er": 0.44,
+   "hook": "서울 근교에서 늦가을 단풍 코스 찾는다면? 🍁🚗",
+   "caption_len": 1617,
+   "hashtags": 7,
+   "question": false,
+   "caption": "서울 근교에서 늦가을 단풍 코스 찾는다면? 🍁🚗\n\n캠퍼스 연못부터 고즈넉한 미술관, 감성 가득한 카페까지\n붉게 물든 가을 풍경을 따라 여유롭게 즐기는 용인 여행 🍂\n\n이번 주말엔 가까운 용인으로 떠나 올해의 마지막 단풍을 눈에 담아보세요 🤎\n\n*2022년 10월, 2023-2025년 11월에 촬영된 사진입니다.\n\n📷한국관광공사 다님9기 서인호님, IG jaewoonu mukri459_official avofofo_sojung 님, 블로그 롭스 님\n\n🏞 #한국외대글로벌캠퍼스명수당 (1~3)\n잔잔한 저수지 위로 알록달록 물든 단풍이 거울처럼 비쳐 완벽한 가을을 선사하는 캠퍼스 속 숨은 산책 명소!\n📍경기 용인시 처인구 모현읍 외대로 81\n| 운영시간 | 상시 개방 (차량 방문 사전예약 필수)\n| 이용요금 | 무료 (주차요금 별도)\n| 문의사항 | 031-330-4114 \n\n* 자세한 사항은 한국외대 글로벌캠퍼스 홈페이지를 참고해 주시기 바랍니다.\n\n🏞 #한국외대글로벌캠퍼스명수당 (1~3)\n잔잔한 저수지 위로 알록달록 물든 단풍이 거울처럼 비쳐 완벽한 가을을 선사하는 캠퍼스 속 숨은 산책 명소!\n📍경기 용인시 처인구 모현읍 외대로 81\n| 운영시간 | 상시 개방 (차량 방문 사전예약 필수)\n| 이용요금 | 무료 (주차요금 별도)\n| 문의사항 | 031-330-4114 \n\n* 자세한 사항은 한국외대 글로벌캠퍼스 홈페이지를 참고해 주시기 바랍니다.\n\n☕ #묵리459 (4~5)\n통창 밖으로 펼쳐지는 가을 숲의 오색 단풍을 마주하며 차와 여유를 누리는 감성 뷰 카페!\n📍경기 용인시 처인구 이동읍 묵리 459\n| 운영시간 | 카페 10:30 ~ 20:30 (브런치 11:00 오픈)\n| 문의사항 | 0507-1393-4590\n\n☕ #묵리459 (4~5)\n통창 밖으로 펼쳐지는 가을 숲의 오색 단풍을 마주하며 차와 여유를 누리는 감성 뷰 카페!\n📍경기 용인시 처인구 이동읍 묵리 459\n| 운영시간 | 카페 10:30 ~ 20:30 (브런치 11:00 오픈)\n| 문의사항 | 0507-1393-4590\n\n🖼 #호암미술관 (6~8)\n전통 정원 희원과 호수변을 따라 늘어선 단풍나무길을 거닐며 예술과 가을 자연을 함께 감상하는 명소!\n📍경기 용인시 처인구 포곡읍 에버랜드로562번길 38\n| 운영시간 | 10:00~18:00 (매주 월요일 정기 휴무)\n| 이용요금 | 성인 16,000원 / 청년, 청소년, 시니어 8,000원\n| 문의사항 | 031-320-1801\n\n🖼 #호암미술관 (6~8)\n전통 정원 희원과 호수변을 따라 늘어선 단풍나무길을 거닐며 예술과 가을 자연을 함께 감상하는 명소!\n📍경기 용인시 처인구 포곡읍 에버랜드로562번길 38\n| 운영시간 | 10:00~18:00 (매주 월요일 정기 휴무)\n| 이용요금 | 성인 16,000원 / 청년, 청소년, 시니어 8,000원\n| 문의사항 | 031-320-1801\n\n🖼 #호암미술관 (6~8)\n전통 정원 희원과 호수변을 따라 늘어선 단풍나무길을 거닐며 예술과 가을 자연을 함께 감상하는 명소!\n📍경기 용인시 처인구 ",
+   "is_event": false,
+   "ending": "📍경기 용인시 처인구"
+  },
+  {
+   "account": "newneek.official",
+   "followers": 254230,
+   "format": "릴스",
+   "timestamp": "2026-12-10T05:45:59+0000",
+   "permalink": "https://www.instagram.com/reel/DgwbS-uPqRZ/",
+   "likes": 337,
+   "comments": 42,
+   "eng": 379,
+   "lift": 2.41,
+   "er": 0.15,
+   "hook": "나치의 등장 이후 최대의 지각변동? 🇩🇪",
+   "caption_len": 689,
+   "hashtags": 0,
+   "question": true,
+   "caption": "나치의 등장 이후 최대의 지각변동? 🇩🇪\n\n💡 독일 주총리, 누가 당선됐다고?\n⇢ 독일 작센안할트주에서 극우 정당 AfD(독일대안당) 후보가 주총리 자리에 올랐어요. 극우 후보가 주정부 선거에서 이긴 건 이번이 처음이에요. AfD는 그동안 군수와 시장을 배출했고 연방의회 제2당에 오르기도 했는데요. 주총리는 그보다 훨씬 무게가 큰 자리예요.\n\n💡 주총리가 어떤 자리길래?\n⇢ 연방국가인 독일에서 주는 거의 ’준 국가‘예요. 주마다 총리가 있고 법도 따로 있어요. 주총리와 주 장관들은 연방 상원 역할까지 맡아요. 우리나라 도지사에 미국 연방 상원의원을 더한 자리인 셈이에요.\n\n💡 이번 결과, 어떤 의미인데?\n⇢ 더 큰 의미는 독일 정치의 ’방화벽(브란트마우어)‘이 깨졌다는 데 있어요. 독일은 나치가 2차 세계대전을 일으킨 나라라서, 정당들이 극우 정당과는 연립정부를 꾸리거나 협력하지 않는다는 원칙을 지켜왔어요. 이 원칙이 무너지면서 앞으로 극우 리더가 더 나올 수 있다는 이야기가 나와요.\n\n프랑스에도 비슷한 원칙이 있어요. 극우 정당이 결선투표에 오르면 나머지 정당들이 힘을 모아 상대 후보를 밀어주는 ’공화국 전선‘이에요. 그런데 지금 프랑스에서도 극우 정당 지지율이 가장 높아요. 선진국들의 정치 지형이 크게 바뀌고 있는 거죠.\n\n여러분은 이번 독일 선거 결과를 보며 어떤 생각이 드나요? 댓글로 의견을 남겨주세요. 💬",
+   "is_event": false,
+   "ending": "여러분은 이번 독일 선거 결과를 보며 어떤 생각이 드나요? 댓글로 의견을 남겨주세요. 💬"
+  },
+  {
+   "account": "wwfkorea",
+   "followers": 46700,
+   "format": "캐러셀",
+   "timestamp": "2026-10-26T07:17:17+0000",
+   "permalink": "https://www.instagram.com/p/De8ugBaEyFI/",
+   "likes": 185,
+   "comments": 0,
+   "eng": 185,
+   "lift": 2.4,
+   "er": 0.4,
+   "hook": "🐆 부탄에서 눈표범 GPS 추적기를 부착하는 데 성공했어요!",
+   "caption_len": 417,
+   "hashtags": 5,
+   "question": false,
+   "caption": "🐆 부탄에서 눈표범 GPS 추적기를 부착하는 데 성공했어요!  \n \n부탄 산림·공원청과 \nWWF-부탄(wwfbhutan )이 공동으로 추진하고,  \n한국WWF와 WWF-미국이 함께 지원하는 눈표범 보전 프로젝트! 🏔️🐾 \n \n앞으로 약 2년간 수집될 데이터는  \n눈표범의 서식지와 이동 경로를 파악하고,  \n기후변화와 가축 피해 등 다양한 위협에 대응하는  \n보전 계획을 세우는 데 활용될 예정이에요🌿  \n \nWWF는 과학적 연구를 통해 눈표범을 더 깊이 이해하고,  \n사람과 눈표범이 조화롭게 공존하는 미래를 만들기 위해  \n현지 기관 및 지역사회와 발맞춰 나아가고 있습니다.   \n \n눈표범과 이들의 소중한 터전을 지켜나가는 WWF의 여정에  \n앞으로도 많은 관심과 응원 보내주세요! 😊💙 \n \n#한국WWF #부탄 #눈표범 #보전활동 #GPS",
+   "is_event": false,
+   "ending": "앞으로도 많은 관심과 응원 보내주세요! 😊💙"
+  },
+  {
+   "account": "kto9suk9suk",
+   "followers": 496775,
+   "format": "캐러셀",
+   "timestamp": "2026-12-04T08:09:02+0000",
+   "permalink": "https://www.instagram.com/p/DghPbSWkg-d/",
+   "likes": 2024,
+   "comments": 22,
+   "eng": 2046,
+   "lift": 2.35,
+   "er": 0.41,
+   "hook": "덕유산 겨울 풍경 무슨 일이야…❄🤍",
+   "caption_len": 541,
+   "hashtags": 1,
+   "question": false,
+   "caption": "덕유산 겨울 풍경 무슨 일이야…❄🤍\n\n곤돌라를 타고 설천봉에 오르면 힘들게 산을 오르지 않아도\n약 20분 만에 눈부신 설경을 만날 수 있는데요 🚡\n\n겨울에만 만날 수 있는 새하얀 풍경을 눈에 담으러 이번 겨울엔 덕유산으로 떠나볼까요? \n\n💡여행 TIP\n눈과 얼음으로 미끄러울 수 있으니 아이젠과 등산화는 꼭 챙겨주세요! 🥾 \n상고대가 녹기 전인 이른 오전에 방문하면 더욱 아름다운 설경을 만날 수 있어요! 🌨\n\n⛰ #덕유산 \n📍전북 무주군 설천면 구천동1로 159\n| 운영시간 | 곤돌라 월-목 10:00~16:00 / 금 10:00~16:30 / 토 09:00~17:00 / 일 09:00~16:00 \n| 운영정보 | 주말 사전예약제 운영 (무주덕유산리조트 홈페이지 예약) / 평일 현장 발권제\n| 이용요금 | 곤돌라 왕복 대인 25,000원 / 경로 17,500원 (주말 사전 예약 필수)\n| 문의사항 | 063-320-7187 (무주덕유산리조트) / 063-322-3174 (덕유산국립공원사무소)\n\n📷 IG parksehun hyke__boy kimjeg80 님",
+   "is_event": false,
+   "ending": "📷 IG parksehun hyke__boy kimjeg80 님"
+  },
+  {
+   "account": "koreanationalpark",
+   "followers": 101379,
+   "format": "릴스",
+   "timestamp": "2026-11-19T08:01:22+0000",
+   "permalink": "https://www.instagram.com/reel/Df6mktXh5PH/",
+   "likes": 1201,
+   "comments": 36,
+   "eng": 1237,
+   "lift": 2.3,
+   "er": 1.22,
+   "hook": "국립공원 = 산이라는 편견은 이제 그만!✋",
+   "caption_len": 635,
+   "hashtags": 11,
+   "question": false,
+   "caption": "국립공원 = 산이라는 편견은 이제 그만!✋\n우리나라의 소중한 자연과 해양 생태계를 지키기 위해 \n산뿐만 아니라 바다, 섬, 갯벌까지\n보호구역인 국립공원으로 지정해 관리하고 있다곰.\n\n⛰️변산반도국립공원\n내륙의 내변산과 바다의 외변산이 만나는 국내 유일의 반도형 국립공원! \n수만 년 파도가 깎아낸 채석강·적벽강과 직소폭포까지 \n산과 바다가 어우러져 보전 가치가 높다곰.\n\n🏖️태안해안국립공원\n리아스식 해안을 따라 198㎞의 해안선과 27개의 해변이 펼쳐진 해안형 국립공원!\n신두리 해안사구, 만리포·꽃지해변 등 경이로운 해안 경관은 물론,\n사구식물과 다양한 멸종위기 동식물이 서식하는 서해안 해양 생태계의 보고라곰.\n\n🛥️한려·다도해해상국립공원\n거제에서 여수까지 이어지는 가장 아름다운 바닷길 한려수도, \n흑산도·홍도 등 크고 작은 섬들이 보석처럼 흩뿌려진 다도해까지!\n난대림과 해양 생물의 서식지인 섬과 바다를 지키기 위한 해상 국립공원이라곰.\n\n산부터 바다까지, 함께 지켜야 할 자연에는 경계가 없다곰✨\n여러분이 가장 좋아하는 국립공원은 어디인지 댓글로 남겨보자곰!💚\n\n#국립공원 #국립공원공단 #변산반도국립공원 #태안해안국립공원 #한려해상국립공원 #다도해해상국립공원 #국립공원여행 #국립공원탐방 #국내여행 #여행추천 #Shorts",
+   "is_event": false,
+   "ending": "여러분이 가장 좋아하는 국립공원은 어디인지 댓글로 남겨보자곰!💚"
+  },
+  {
+   "account": "jejuolletrail",
+   "followers": 22638,
+   "format": "릴스",
+   "timestamp": "2026-12-02T00:28:36+0000",
+   "permalink": "https://www.instagram.com/reel/DgbQ_75SXqo/",
+   "likes": 260,
+   "comments": 7,
+   "eng": 267,
+   "lift": 2.3,
+   "er": 1.18,
+   "hook": ".",
+   "caption_len": 832,
+   "hashtags": 3,
+   "question": false,
+   "caption": ".\n437km를 걸은 사람의 행복한 표정은 이런 모습일까요? 💙\n\n제주올레 27개 코스, 437km를 완주한 글로벌 올레꾼!\n\n제주올레 여행자센터에 앉아 코스별 와펜을 지도 위에 정성스럽게 하나씩 달고, 그 순간마저 영상으로 기록하며 완주의 기쁨을 만끽하고 있었는데요.\n\n그 모습이 어찌나 행복하고 사랑스럽던지!\n허락을 받고 카메라에 담아보았습니다.\n이런 순간은 놓칠 수 없죠! 🥰\n\n제주올레 티셔츠부터 완주 스카프까지,\n완벽한 올레룩은 덤!\n\n올레길을 걸으며 정말 기쁘고 행복했다는 소감도 남겨주셨는데요.\n\n하나하나 채워지는 와펜만큼이나 차곡차곡 쌓였을 437km의 추억.\n\n완주의 기쁨이 화면 너머로도 고스란히 전해지는 것 같습니다.\n\n여러분도 언젠가 이런 행복한 완주의 순간을 만나보시길 바랍니다. 💙\n\nThis is what 437 km of happiness looks like! 💙\n\nAfter completing all 27 Jeju Olle Trail routes, this global Olle walker was lovingly adding each route patch to the map and filming every precious moment.\n\nThe joy was simply too adorable not to capture! 🥰\n\nFrom the Olle T-shirt to the finisher’s scarf, even the Olle outfit was perfect!\n\nHappiness is contagious, especially on the Jeju Olle Trail.\n\n#JejuOlleTrail #JejuIsland #VisitJeju",
+   "is_event": false,
+   "ending": "Happiness is contagious, especially on the Jeju Olle Trail."
+  },
+  {
+   "account": "kto9suk9suk",
+   "followers": 496775,
+   "format": "캐러셀",
+   "timestamp": "2026-10-30T08:04:01+0000",
+   "permalink": "https://www.instagram.com/p/DfHHBz4EnBq/",
+   "likes": 1967,
+   "comments": 30,
+   "eng": 1997,
+   "lift": 2.29,
+   "er": 0.4,
+   "hook": "가을이 산속에 숨겨둔 특별한 풍경들! 🍁",
+   "caption_len": 1222,
+   "hashtags": 7,
+   "question": false,
+   "caption": "가을이 산속에 숨겨둔 특별한 풍경들! 🍁\n\n울긋불긋 물든 산과 그림 같은 풍경이 어우러져\n어디를 바라봐도 감탄이 절로 나오는 가을 풍경!\n\n웅장한 산세와 신비로운 돌탑, 고즈넉한 사찰까지\n가을의 매력을 제대로 느낄 수 있는 산속 절경 명소 3곳을 소개합니다🍂\n\n📷 한국관광공사 다님 7기 서인호 님, 10기 허준 님, IG daily_kdi _take.film_ kumas_pic chss_point_7 님\n\n🍁 #구인사 (1~3) \n울긋불긋 단풍이 절정을 이루는 소백산 자락에 자리한 국내 최고 규모의 대법당!\n📍충북 단양 영춘면 구인사길 73\n| 운영시간 | 상시 개방\n| 이용요금 | 무료\n| 문의사항 | 043-423-7100\n\n🍁 #구인사 (1~3) \n울긋불긋 단풍이 절정을 이루는 소백산 자락에 자리한 국내 최고 규모의 대법당!\n📍충북 단양 영춘면 구인사길 73\n| 운영시간 | 상시 개방\n| 이용요금 | 무료\n| 문의사항 | 043-423-7100\n\n🏞 #삼성궁 (4~5) \n수많은 돌탑과 에메랄드빛 연못 사이로 형형색색의 단풍이 펼쳐지는 지리산 삼성궁! \n📍경남 하동군 청암면 삼성궁길 13\n| 운영시간 | 08:30~16:40 (입장 마감)\n| 이용요금 | 일반 8,000원 / 청소년 5,000원 / 어린이 4,000원\n| 문의사항 | 055-884-1279\n\n🏞 #삼성궁 (4~5) \n수많은 돌탑과 에메랄드빛 연못 사이로 형형색색의 단풍이 펼쳐지는 지리산 삼성궁! \n📍경남 하동군 청암면 삼성궁길 13\n| 운영시간 | 08:30~16:40 (입장 마감)\n| 이용요금 | 일반 8,000원 / 청소년 5,000원 / 어린이 4,000원\n| 문의사항 | 055-884-1279\n\n🍂 #백양사 (6~8) \n백제 고찰 백양사의 쌍계루와 오색 단풍이 연못에 그림처럼 비치는 가을 절경! \n📍전남 장성군 북하면 백양로 1239\n| 운영시간 | 상시 개방\n| 이용요금 | 무료\n| 문의사항 | 061-392-7502\n\n🍂 #백양사 (6~8) \n백제 고찰 백양사의 쌍계루와 오색 단풍이 연못에 그림처럼 비치는 가을 절경! \n📍전남 장성군 북하면 백양로 1239\n| 운영시간 | 상시 개방\n| 이용요금 | 무료\n| 문의사항 | 061-392-7502\n\n🍂 #백양사 (6~8) \n백제 고찰 백양사의 쌍계루와 오색 단풍이 연못에 그림처럼 비치는 가을 절경! \n📍전남 장성군 북하면 백양로 1239\n| 운영시간 | 상시 개방\n| 이용요금 | 무료\n| 문의사항 | 061-392-7502",
+   "is_event": false,
+   "ending": "| 문의사항 | 061-392-7502"
+  },
+  {
+   "account": "kindtraveler",
+   "followers": 67537,
+   "format": "캐러셀",
+   "timestamp": "2026-10-25T19:34:57+0000",
+   "permalink": "https://www.instagram.com/p/De7eH-PgRiw/",
+   "likes": 358,
+   "comments": 6,
+   "eng": 364,
+   "lift": 2.29,
+   "er": 0.54,
+   "hook": "✨ New Kind Adventure ✨",
+   "caption_len": 866,
+   "hashtags": 5,
+   "question": false,
+   "caption": "✨ New Kind Adventure ✨\n\nIntroducing Drag & Fly Tours as an Every Adventure Gives Back™ partner in Greater Palm Springs 🎉\n\nA first-of-its-kind bus tour blending fact-based storytelling with the vibrant art of drag, Drag & Fly Tours serves as a love letter to Palm Springs through original music, live narration, and interactive pop culture history. 🚌💃✨\n\n🏳️‍🌈 Every adventure gives back to The LGBTQ Community Center of the Desert (thecentercv), helping provide safe, affirming community spaces, low-cost behavioral therapy, and essential food bank resources across the Coachella Valley.\n\nExplore Drag & Fly Tours (dragandflytours) and follow the positive impact that grows with every adventure on its Positive Impact Dashboard, linked in our bio.\n\nVisitGreaterPS | TeamGreaterPS \n\n #PalmSprings #EveryAdventureGivesBack #KindTraveler #ImpactTravel #GreaterPalmSprings",
+   "is_event": false,
+   "ending": "VisitGreaterPS | TeamGreaterPS"
+  },
+  {
+   "account": "kindtraveler",
+   "followers": 67537,
+   "format": "캐러셀",
+   "timestamp": "2026-10-24T23:03:35+0000",
+   "permalink": "https://www.instagram.com/p/De5RNPIgU5W/",
+   "likes": 344,
+   "comments": 4,
+   "eng": 348,
+   "lift": 2.19,
+   "er": 0.52,
+   "hook": "✨ Impact Update: $4,564 raised for The Nestucca, Neskowin & Sand Lake Watersheds",
+   "caption_len": 782,
+   "hashtags": 5,
+   "question": false,
+   "caption": "✨ Impact Update: $4,564 raised for The Nestucca, Neskowin & Sand Lake Watersheds Council\n\nAlong the Oregon Coast (thepeoplescoast), stays at Two Capes Lookout (twocapeslookout) have generated $4,564 for the Nestucca, Neskowin & Sand Lake Watersheds Council (nestuccawaters) through Every Stay Gives Back™ in traveloregon.\n\nSince July 2025, that impact has funded 456 bacterial water samples to ensure coastal waters remain safe for public health, swimming, and recreation—while supporting vital salmon habitat restoration and riparian protection. 🌲 🌊 \n\nEvery booking contributes to lasting change. \n\nFollow Two Capes Lookout’s growing impact through the Positive Impact Dashboard at the link in the bio.\n\n #OregonCoast #ThePeoplesCoast #TravelOregon #TwoCapesLookout #NestuccaWaters",
+   "is_event": false,
+   "ending": "Follow Two Capes Lookout’s growing impact through the Positive Impact Dashboard at the link in the bio."
+  },
+  {
+   "account": "kindtraveler",
+   "followers": 67537,
+   "format": "캐러셀",
+   "timestamp": "2026-10-22T22:58:00+0000",
+   "permalink": "https://www.instagram.com/p/De0G-jhAcy-/",
+   "likes": 322,
+   "comments": 24,
+   "eng": 346,
+   "lift": 2.18,
+   "er": 0.51,
+   "hook": "✨ Impact Update: $2,522 raised for Mendocino Land Trust",
+   "caption_len": 722,
+   "hashtags": 5,
+   "question": false,
+   "caption": "✨ Impact Update: $2,522 raised for Mendocino Land Trust\n\nNestled among coastal redwood groves, stays at Mendocino Tree House (mendo_tree_house) have generated $2,522 for the Mendocino Land Trust (mendocinolandtrust) through Every Stay Gives Back™ in visitmendocino.\n\nSince November 2025, that impact has funded the construction of 252 feet of public walking and hiking trails—helping expand free coastal access while protecting fragile bluffs and redwood habitats for generations to come. 🌲🌊\n\nWith every stay, that impact grows.\n\nFollow Mendocino Tree House’s growing impact through the Positive Impact Dashboard at the link in the bio.\n\n#MendocinoLandTrust #MendocinoCounty #KindTraveler #ImpactTravel #MendocinoTreeHouse",
+   "is_event": false,
+   "ending": "Follow Mendocino Tree House’s growing impact through the Positive Impact Dashboard at the link in the bio."
+  },
+  {
+   "account": "mceekorea",
+   "followers": 89615,
+   "format": "릴스",
+   "timestamp": "2026-12-02T03:00:07+0000",
+   "permalink": "https://www.instagram.com/reel/DgbifenBdDG/",
+   "likes": 85,
+   "comments": 1,
+   "eng": 86,
+   "lift": 2.1,
+   "er": 0.1,
+   "hook": "고속버스 화물칸에서 발견된 동물의 정체는?! 🚌🐾",
+   "caption_len": 185,
+   "hashtags": 7,
+   "question": true,
+   "caption": "고속버스 화물칸에서 발견된 동물의 정체는?! 🚌🐾\n\n국립생태원에서 만난 특별한 동물들의 이야기 👀\n\n🎬 자세한 이야기는 〈디스커버리:기후뷰〉 본편에서 만나보세요! 🌏\n👉 www.youtube.com/watch?v=GLHHfEhjwts\n\n#디스커버리기후뷰 #기후에너지환경부 #국립생태원 #야생동물 #멸종위기종 #동물보호 #shorts",
+   "is_event": false,
+   "ending": "👉 www.youtube.com/watch?v=GLHHfEhjwts"
+  },
+  {
+   "account": "visitkorea100",
+   "followers": 21502,
+   "format": "캐러셀",
+   "timestamp": "2026-11-30T08:00:02+0000",
+   "permalink": "https://www.instagram.com/p/DgW7OtXkWO0/",
+   "likes": 86,
+   "comments": 2,
+   "eng": 88,
+   "lift": 2.1,
+   "er": 0.41,
+   "hook": "가을과 겨울 사이, 잠시 머물러 가세요🍂⛰️",
+   "caption_len": 541,
+   "hashtags": 2,
+   "question": false,
+   "caption": "가을과 겨울 사이, 잠시 머물러 가세요🍂⛰️\n\n부쩍 차가워진 바람에 계절의 변화를 실감하는 요즘,\n청송 주왕산과 주산지에서 자연이 만들어낸 풍경을 만나보세요.\n\n웅장한 기암절벽과 산을 물들이던 단풍,\n잔잔한 물 위로 비치는 나무들의 모습까지\n계절이 바뀌는 순간에도 아름다운 풍경은 여전히 이어진답니다✨\n\n조금 늦은 가을의 정취를 느끼며\n복잡한 일상에서 벗어나 자연 속을 천천히 걸어보세요💛\n\n⛰️ #주왕산\n📍 경상북도 청송군 주왕산면 공원길 169-7\n⏰ 탐방로별 입산 가능 시간 상이\n🍁 기암절벽과 단풍이 어우러진 주왕산 계곡 풍경 감상하기\n🥾 대전사에서 용추폭포까지 이어지는 계곡 탐방 즐기기\n\n🌿 #주산지\n📍 경상북도 청송군 주왕산면 주산지길 163\n⏰ 상시 개방\n🌳 물 위에 뿌리를 내린 왕버들과 잔잔한 저수지 풍경 감상하기\n📸 물에 비친 산과 나무가 만들어내는 가을 풍경 담아보기\n\n📢 기상 상황 및 탐방로 운영에 따라 출입이 제한될 수 있으니 방문 전 확인해주세요.\n\n*자세한 관광지는 한국관광100선에서 확인하세요 🌐\n*다음 관광지 계속 소개해드릴게요 💛",
+   "is_event": false,
+   "ending": "*다음 관광지 계속 소개해드릴게요 💛"
+  },
+  {
+   "account": "visitkorea100",
+   "followers": 21502,
+   "format": "캐러셀",
+   "timestamp": "2026-11-24T08:00:02+0000",
+   "permalink": "https://www.instagram.com/p/DgHegeRk1T_/",
+   "likes": 86,
+   "comments": 2,
+   "eng": 88,
+   "lift": 2.1,
+   "er": 0.41,
+   "hook": "가을 단풍 하면 빼놓을 수 없는 이곳🍁⛰️",
+   "caption_len": 422,
+   "hashtags": 1,
+   "question": false,
+   "caption": "가을 단풍 하면 빼놓을 수 없는 이곳🍁⛰️\n\n산 전체가 붉고 노랗게 물드는 풍경으로\n매년 많은 여행객의 발길이 이어지는 내장산국립공원!\n\n내장산은 예부터 호남의 금강산이라 불릴 만큼\n아름다운 산세와 울창한 숲을 자랑하는데요✨\n\n특히 단풍 터널을 따라 걷는 내장사 가는 길은\n내장산에서 꼭 만나봐야 할 대표적인 풍경이에요.\n\n알록달록 물든 나무 사이를 천천히 거닐고\n고즈넉한 내장사까지 둘러보며\n깊어가는 가을의 아름다움을 만끽해 보세요💛\n\n⛰️ #내장산국립공원\n📍 전북특별자치도 순창군 복흥면 봉덕리 산122\n⏰ 09:00~18:00\n🍁 내장사로 이어지는 단풍 터널 산책하기\n📢 기상 상황과 탐방로별 통제 여부에 따라 출입이 제한될 수 있으니 방문 전 확인해주세요.\n\n*자세한 관광지는 한국관광100선에서 확인하세요 🌐\n*다음 관광지 계속 소개해드릴게요 💛",
+   "is_event": false,
+   "ending": "*다음 관광지 계속 소개해드릴게요 💛"
+  },
+  {
+   "account": "greenpeacekorea",
+   "followers": 87808,
+   "format": "캐러셀",
+   "timestamp": "2026-11-19T07:05:40+0000",
+   "permalink": "https://www.instagram.com/p/Df6gP-5kesk/",
+   "likes": 138,
+   "comments": 0,
+   "eng": 138,
+   "lift": 2.06,
+   "er": 0.16,
+   "hook": "🚨우리 마을을 지킬 수 있을까?🚨",
+   "caption_len": 801,
+   "hashtags": 5,
+   "question": false,
+   "caption": "🚨우리 마을을 지킬 수 있을까?🚨\n\n“처음에는 뭐가 좋고 나쁜지도 몰랐어. 발전소를 가동할 때 생기는 따뜻한 물이랑 가스, 전기를 주변 지역에 거저 준다고 하더니만 전부 다 거짓말이었던 거야.”\n\n“분명 아무 피해가 없다고 했어. 속은 거지. 천연가스라고 무조건 깨끗하고 안전한 게 아니더라고.” \n\n“그 사람들이 주민들이 입을 피해를 정말 몰랐겠어요? 당연히 우리한테 어떤 피해가 있는지 안 알려주죠. 진실을 알게 되면 다 반대할 테니까요.” \n\n과연 무슨 일이 일어나고 있는 걸까요?\n프로필 링크 속 <어느 날, 보이기 시작했다>를 클릭해 그 내막을 확인해 보세요.\n\n#어느날보이기시작했다 #그린피스 #증언집\n—————————-\n\n[EVENT] 『어느날, 보이기 시작했다』 리뷰 이벤트 ♥️🎉\n증언집 끝까지 읽고 따끈따끈한 감상평 남겨주시는 분들께 \n추첨을 통해 총 20분께 그린피스 굿즈를 보내드립니다.🎁\n\n \n📌 참여 방법\n1️⃣ 프로필 링크 <어느 날, 보이기 시작했다> 클릭 후 증언집 읽기\n2️⃣ 맨 마지막 페이지에 뜨는 입력창에 감상평 + 연락처 남기면 응모 끝! \n\n📌 이벤트 경품\n재생에너지 후드티 (10명) 👕\n열받곰 키링 (10명) 🐻‍❄️\n\n📌유의사항\n당첨자는 문자를 통해 개별 안내되며, 경품 수령을 위한 개인정보 수집이 필요합니다.\n당첨자는 내부 기준에 따라 무작위로 추첨되며, 팔로우 및 댓글 참여가 모두 확인되어야 유효합니다.\n당첨 안내 발송 후 1주일 내 회신이 없을 경우 당첨이 취소될 수 있습니다.\n부정 참여(이벤트 목적 계정, 중복 댓글 등)는 당첨 대상에서 제외됩니다.\n\n#리뷰이벤트 #이벤트",
+   "is_event": false,
+   "ending": "부정 참여(이벤트 목적 계정, 중복 댓글 등)는 당첨 대상에서 제외됩니다."
+  },
+  {
+   "account": "visitkorea100",
+   "followers": 21502,
+   "format": "캐러셀",
+   "timestamp": "2026-12-09T08:00:00+0000",
+   "permalink": "https://www.instagram.com/p/DguGbX1k5V0/",
+   "likes": 83,
+   "comments": 3,
+   "eng": 86,
+   "lift": 2.05,
+   "er": 0.4,
+   "hook": "🌿 몸과 마음이 쉬어가는 힐링 여행, 동의보감촌!",
+   "caption_len": 457,
+   "hashtags": 1,
+   "question": false,
+   "caption": "🌿 몸과 마음이 쉬어가는 힐링 여행, 동의보감촌!\n\n지리산의 맑은 자연 속에서 전통 한방의 지혜와 \n건강한 쉼을 만날 수 있는 산청 동의보감촌 💚\n\n한의학의 역사와 다양한 약초를 만나보고, \n자연 속 산책길을 따라 걸으며 일상에서 벗어나 여유를 즐겨보세요.\n\n한의학박물관과 엑스포주제관에서 \n동의보감의 이야기를 살펴보고, \n한방테마공원과 한방미로공원 곳곳을 둘러보며 \n몸과 마음을 편안하게 쉬어가는 시간을 가져보세요✨\n\n🌿 #동의보감촌\n📍 경상남도 산청군 금서면 동의보감로555번길 45-6\n⏰ 동의보감촌 연중 개방 (시설별 운영시간 상이)\n💸 어른 2,000원 / 청소년·군인 1,500원 / 어린이 1,000원\n🌳 한방미로공원, 한방테마공원 등 자연 속 산책 즐기기\n🧘 한방 기체험과 족욕 등 다양한 힐링 프로그램 체험하기\n\n*자세한 관광지는 한국관광100선에서 확인하세요 🌐\n*다음 관광지 계속 소개해드릴게요 💛",
+   "is_event": false,
+   "ending": "*다음 관광지 계속 소개해드릴게요 💛"
   }
  ]
 }
