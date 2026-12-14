@@ -2,7 +2,7 @@
 """대시보드에서 고른 후보 3개를 예약 대기열에 넣는다.
   python3 scripts/apply_selection.py 2026-12-09 1,2,5        (일간)
   python3 scripts/apply_selection.py W2026-12-14 1,4,...(21개) (주간)
-선택 순서대로 슬롯 1, 2, 3 에 배정. 사용자가 고른 것만 approved=true."""
+선택 순서대로 슬롯 1, 2, 3 에 배정. 12-14부터는 완성본을 사용자에게 보여주고 확인받은 뒤 scripts/approve.py 로 approved=true."""
 import json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -79,7 +79,7 @@ def main(date, nums):
         tmp = f'/tmp/cand_{date}_{n}.json'
         content = by_no[n]['content'] if 'content' in by_no[n] else json.load(open(os.path.join(ROOT, 'data', 'content', date, f'{n}.json'), encoding='utf-8'))
         json.dump(content, open(tmp, 'w', encoding='utf-8'), ensure_ascii=False)
-        args = [sys.executable, os.path.join(ROOT, 'scripts', 'queue_post.py'), '--date', d, '--slot', str(slot), '--approved', tmp]
+        args = [sys.executable, os.path.join(ROOT, 'scripts', 'queue_post.py'), '--date', d, '--slot', str(slot), tmp]  # 12-14 사용자 규칙: 완성본을 사용자가 확인한 뒤 scripts/approve.py 로 승인
         if t:
             args[2:2] = ['--time', t]
         subprocess.run(args, check=True)
