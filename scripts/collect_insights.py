@@ -61,6 +61,15 @@ def main():
         if mid in ins and age_h > 24 * 7 + 12:
             continue
         m = media_insights(mid)
+        if p.get('kind') == 'reel':  # 릴스: 평균 시청 시간(초) — 첫 3초 훅이 통했는지 보는 지표
+            for name, key in [('ig_reels_avg_watch_time', 'avg_watch_sec'), ('ig_reels_video_view_total_time', 'total_watch_sec')]:
+                try:
+                    d = ig.call('GET', f'{mid}/insights', metric=name).get('data', [])
+                    if d:
+                        v = d[0]['values'][0]['value'] if d[0].get('values') else d[0].get('total_value', {}).get('value')
+                        m[key] = round(v / 1000, 1) if v is not None else None
+                except ig.ApiError:
+                    pass
         for k, v in basic(mid).items():
             if m.get(k) is None:
                 m[k] = v
