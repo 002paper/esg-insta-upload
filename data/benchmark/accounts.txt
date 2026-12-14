@@ -20,7 +20,7 @@ kto9suk9suk
 visitkorea100
 gbtourbiz
 jejuolletrail
-fairtravel.ruha
+# fairtravel.ruha  (12-14: 비즈니스 계정 아님 → 조회 불가)
 # 해외 지속가능관광
 gstcouncil
 kindtraveler

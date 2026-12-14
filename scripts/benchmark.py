@@ -99,7 +99,14 @@ def main():
     # 최근 60일 게시물만, 자기 평균의 1.5배 이상 잘 된 것 = '잘 된 게시물'
     cut = (now - dt.timedelta(days=60)).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S')
     recent = [p for p in posts if (p['timestamp'] or '') >= cut and p['lift'] is not None]
+    # 경품·이벤트·공지 글은 반응이 튀어서 '내용' 비교에서 따로 본다
+    EV = re.compile(r'EVENT|이벤트|경품|추첨|증정|공모전|선물|당첨|모집|마감|종료|안내|달성|출시|OPEN', re.I)
+    for p in recent:
+        p['is_event'] = bool(EV.search(p['caption'][:300]))
+        lines = [x.strip() for x in p['caption'].splitlines() if x.strip() and not x.strip().startswith('#')]
+        p['ending'] = lines[-1][:120] if lines else ''
     top = sorted(recent, key=lambda p: -p['lift'])[:TOP_N]
+    top_content = sorted([p for p in recent if not p['is_event']], key=lambda p: -p['lift'])[:TOP_N]
 
     by_fmt = {}
     for f in sorted({p['format'] for p in recent}):
@@ -113,13 +120,15 @@ def main():
         'by_format': by_fmt,
         'caption_len': {'top': med('caption_len', top), 'all': med('caption_len', recent)},
         'hashtags': {'top': med('hashtags', top), 'all': med('hashtags', recent)},
+        'event_share_of_top': round(sum(p['is_event'] for p in top) / len(top), 2) if top else None,
+        'question_ending_content_top': round(sum(p['question'] for p in top_content) / len(top_content), 2) if top_content else None,
         'question_ending': {'top': round(sum(p['question'] for p in top) / len(top), 2) if top else None,
                             'all': round(sum(p['question'] for p in recent) / len(recent), 2) if recent else None},
     }
 
     tdir = f'data/benchmark/thumbs/{today}'
     os.makedirs(tdir, exist_ok=True)
-    for i, p in enumerate(top[:THUMBS], 1):
+    for i, p in enumerate(top_content[:THUMBS], 1):
         if p.get('img'):
             path = f'{tdir}/{i:02d}_{p["account"]}.jpg'
             if save_thumb(p['img'], path):
@@ -128,10 +137,12 @@ def main():
         p.pop('img', None)
 
     out = {'date': today, 'updated_at': now.isoformat(timespec='minutes'), 'accounts': accs,
-           'errors': errors, 'summary': summary, 'top': top}
+           'errors': errors, 'summary': summary, 'top': top, 'top_content': top_content}
     os.makedirs('data/benchmark/history', exist_ok=True)
     for path in ['data/benchmark/latest.json', f'data/benchmark/history/{today}.json']:
         json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump([{k: v for k, v in p.items() if k != 'caption'} | {'caption': p['caption'][:600]} for p in recent],
+              open('data/benchmark/posts.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('계정', len(accs), '실패', len(errors), '최근 게시물', len(recent), '상위', len(top))
     print(json.dumps(summary, ensure_ascii=False))
 
