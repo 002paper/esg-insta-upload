@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "n": 16,
+ "date": "2026-12-15",
+ "n": 18,
  "followers": [
   {
    "date": "2026-12-09",
@@ -24,150 +24,130 @@
   },
   {
    "date": "2026-12-14",
-   "followers": 17
+   "followers": 18
   }
  ],
  "groups": {
   "format": {
    "캐러셀": {
-    "n": 11,
-    "avg_reach": 5.5,
-    "avg_likes": 2.9,
+    "n": 12,
+    "avg_reach": 6.1,
+    "avg_likes": 2.8,
     "avg_saved": 0,
     "avg_shares": 0,
-    "avg_profile_visits": 0.3,
+    "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 72.8
+    "avg_score": 62.2
    },
    "릴스": {
-    "n": 5,
-    "avg_reach": 58.6,
+    "n": 6,
+    "avg_reach": 68.5,
     "avg_likes": 2.2,
-    "avg_saved": 0,
+    "avg_saved": 0.2,
     "avg_shares": 0,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 8.5
+    "avg_score": 7.6
    }
   },
   "band": {
    "저녁": {
-    "n": 9,
-    "avg_reach": 17.3,
-    "avg_likes": 2.3,
+    "n": 10,
+    "avg_reach": 16.6,
+    "avg_likes": 2.2,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0.1,
     "avg_follows": 0,
-    "avg_score": 49.0
+    "avg_score": 43.7
    },
    "-": {
-    "n": 4,
-    "avg_reach": 44.5,
-    "avg_likes": 2.5,
-    "avg_saved": 0,
+    "n": 5,
+    "avg_reach": 59.2,
+    "avg_likes": 2.4,
+    "avg_saved": 0.2,
     "avg_shares": 0,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 10.4
+    "avg_score": 9.0
    },
    "아침": {
     "n": 3,
-    "avg_reach": 6.3,
+    "avg_reach": 7.3,
     "avg_likes": 4,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0.7,
     "avg_follows": 0,
-    "avg_score": 120.4
+    "avg_score": 103.7
    }
   },
   "caption_type": {
    "short": {
     "n": 6,
-    "avg_reach": 6,
+    "avg_reach": 6.7,
     "avg_likes": 3,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0,
     "avg_follows": 0,
-    "avg_score": 49.1
+    "avg_score": 44.9
    },
    "-": {
-    "n": 5,
-    "avg_reach": 58.6,
+    "n": 6,
+    "avg_reach": 68.5,
     "avg_likes": 2.2,
-    "avg_saved": 0,
+    "avg_saved": 0.2,
     "avg_shares": 0,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 8.5
+    "avg_score": 7.6
    },
    "long": {
-    "n": 5,
-    "avg_reach": 4.8,
-    "avg_likes": 2.8,
+    "n": 6,
+    "avg_reach": 5.5,
+    "avg_likes": 2.5,
     "avg_saved": 0,
     "avg_shares": 0,
-    "avg_profile_visits": 0.6,
+    "avg_profile_visits": 0.5,
     "avg_follows": 0,
-    "avg_score": 101.3
+    "avg_score": 79.6
    }
   },
   "hashtag_type": {
    "broad": {
     "n": 6,
-    "avg_reach": 5,
+    "avg_reach": 5.3,
     "avg_likes": 2.7,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0.3,
     "avg_follows": 0,
-    "avg_score": 71.7
+    "avg_score": 68.9
    },
    "-": {
-    "n": 5,
-    "avg_reach": 58.6,
+    "n": 6,
+    "avg_reach": 68.5,
     "avg_likes": 2.2,
-    "avg_saved": 0,
+    "avg_saved": 0.2,
     "avg_shares": 0,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 8.5
+    "avg_score": 7.6
    },
    "niche": {
-    "n": 5,
-    "avg_reach": 6,
-    "avg_likes": 3.2,
+    "n": 6,
+    "avg_reach": 6.8,
+    "avg_likes": 2.8,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 74.2
+    "avg_score": 55.6
    }
   }
  },
  "best": [
-  {
-   "id": "2026-12-12-1",
-   "title": "유럽발 휴가 비행기, 탄소값이 붙는다?",
-   "format": "캐러셀",
-   "time": "08:30",
-   "band": "아침",
-   "caption_type": "long",
-   "hashtag_type": "niche",
-   "permalink": "https://www.instagram.com/p/Dg06qHWDIA1/",
-   "score": 166.7,
-   "reach": 3,
-   "views": 10,
-   "likes": 2,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "profile_visits": 1,
-   "follows": 0,
-   "avg_watch_sec": null
-  },
   {
    "id": "2026-12-10-1",
    "title": "사람에 치이는 여행지, 대신 어디로 갈까?",
@@ -181,6 +161,26 @@
    "reach": 5,
    "views": 10,
    "likes": 4,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 1,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-12-1",
+   "title": "유럽발 휴가 비행기, 탄소값이 붙는다?",
+   "format": "캐러셀",
+   "time": "08:30",
+   "band": "아침",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/Dg06qHWDIA1/",
+   "score": 125.0,
+   "reach": 4,
+   "views": 11,
+   "likes": 2,
    "comments": 0,
    "saved": 0,
    "shares": 0,
@@ -209,26 +209,6 @@
    "avg_watch_sec": null
   },
   {
-   "id": "2026-12-09-7",
-   "title": "회사 출장 비행기표에 탄소값이 붙는다?",
-   "format": "캐러셀",
-   "time": "22:30",
-   "band": "저녁",
-   "caption_type": "short",
-   "hashtag_type": "broad",
-   "permalink": "https://www.instagram.com/p/DgutJpblz9W/",
-   "score": 60.0,
-   "reach": 5,
-   "views": 17,
-   "likes": 3,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "profile_visits": 0,
-   "follows": 0,
-   "avg_watch_sec": null
-  },
-  {
    "id": "2026-12-09-8",
    "title": "제주 렌터카, 전기차로 바뀌는 이유",
    "format": "캐러셀",
@@ -247,9 +227,49 @@
    "profile_visits": 0,
    "follows": 0,
    "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-09-4",
+   "title": "쓰레기 줍는 여행, 왜 무료일까?",
+   "format": "캐러셀",
+   "time": "22:25",
+   "band": "저녁",
+   "caption_type": "short",
+   "hashtag_type": "broad",
+   "permalink": "https://www.instagram.com/p/DgusUMPDX6f/",
+   "score": 50.0,
+   "reach": 4,
+   "views": 8,
+   "likes": 2,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
   }
  ],
  "best_reach": [
+  {
+   "id": "2026-12-12-2-reel",
+   "title": "폐식용유로 나는 비행기가 있다?",
+   "format": "릴스",
+   "time": "12:10",
+   "band": null,
+   "caption_type": null,
+   "hashtag_type": null,
+   "permalink": "https://www.instagram.com/reel/Dg1T5tEBZDK/",
+   "score": 3.4,
+   "reach": 118,
+   "views": 125,
+   "likes": 2,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "profile_visits": null,
+   "follows": null,
+   "avg_watch_sec": 4.8
+  },
   {
    "id": "2026-12-09-3-reel",
    "title": "교토 버스, 관광객은 왜 더 내게 될까? (릴스)",
@@ -268,7 +288,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.6
   },
   {
    "id": "2026-12-11-2-reel",
@@ -288,7 +308,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 5.1
   },
   {
    "id": "2026-12-10-2-reel",
@@ -308,7 +328,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.8
   },
   {
    "id": "2026-12-09-6-reel",
@@ -328,27 +348,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
-  },
-  {
-   "id": "2026-12-09-9-reel",
-   "title": "누구나 갈 수 있는 여행지, 열린관광지란?",
-   "format": "릴스",
-   "time": "22:30",
-   "band": null,
-   "caption_type": null,
-   "hashtag_type": null,
-   "permalink": "https://www.instagram.com/reel/DgutQd3hsoX/",
-   "score": 20.0,
-   "reach": 15,
-   "views": 18,
-   "likes": 3,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "profile_visits": null,
-   "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.6
   }
  ],
  "worst": [
@@ -370,7 +370,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.6
   },
   {
    "id": "2026-12-11-2-reel",
@@ -390,33 +390,33 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 5.1
   },
   {
-   "id": "2026-12-09-6-reel",
-   "title": "관광공사가 ESG 대상을 2년 연속 받은 비결",
+   "id": "2026-12-12-2-reel",
+   "title": "폐식용유로 나는 비행기가 있다?",
    "format": "릴스",
-   "time": "22:30",
+   "time": "12:10",
    "band": null,
    "caption_type": null,
    "hashtag_type": null,
-   "permalink": "https://www.instagram.com/reel/Dgus_-2zAJV/",
-   "score": 9.1,
-   "reach": 22,
-   "views": 27,
+   "permalink": "https://www.instagram.com/reel/Dg1T5tEBZDK/",
+   "score": 3.4,
+   "reach": 118,
+   "views": 125,
    "likes": 2,
    "comments": 0,
-   "saved": 0,
+   "saved": 1,
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.8
   }
  ],
  "last7": {
-  "n": 16,
-  "avg_reach": 22.1,
-  "avg_score": 52.7
+  "n": 18,
+  "avg_reach": 26.9,
+  "avg_score": 44.0
  },
  "rows": [
   {
@@ -457,7 +457,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.6
   },
   {
    "id": "2026-12-09-0gw",
@@ -468,9 +468,9 @@
    "caption_type": "short",
    "hashtag_type": "broad",
    "permalink": "https://www.instagram.com/p/DgusOS7lRuF/",
-   "score": 40.0,
-   "reach": 5,
-   "views": 9,
+   "score": 33.3,
+   "reach": 6,
+   "views": 10,
    "likes": 2,
    "comments": 0,
    "saved": 0,
@@ -537,7 +537,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.6
   },
   {
    "id": "2026-12-09-7",
@@ -548,8 +548,8 @@
    "caption_type": "short",
    "hashtag_type": "broad",
    "permalink": "https://www.instagram.com/p/DgutJpblz9W/",
-   "score": 60.0,
-   "reach": 5,
+   "score": 50.0,
+   "reach": 6,
    "views": 17,
    "likes": 3,
    "comments": 0,
@@ -597,7 +597,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 6.5
   },
   {
    "id": "2026-12-10-1",
@@ -637,7 +637,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 4.8
   },
   {
    "id": "2026-12-10-3",
@@ -668,9 +668,9 @@
    "caption_type": "short",
    "hashtag_type": "niche",
    "permalink": "https://www.instagram.com/p/DgyO_gjjMNa/",
-   "score": 54.5,
-   "reach": 11,
-   "views": 24,
+   "score": 46.2,
+   "reach": 13,
+   "views": 29,
    "likes": 6,
    "comments": 0,
    "saved": 0,
@@ -697,7 +697,7 @@
    "shares": 0,
    "profile_visits": null,
    "follows": null,
-   "avg_watch_sec": null
+   "avg_watch_sec": 5.1
   },
   {
    "id": "2026-12-11-3-fix",
@@ -728,14 +728,54 @@
    "caption_type": "long",
    "hashtag_type": "niche",
    "permalink": "https://www.instagram.com/p/Dg06qHWDIA1/",
-   "score": 166.7,
-   "reach": 3,
-   "views": 10,
+   "score": 125.0,
+   "reach": 4,
+   "views": 11,
    "likes": 2,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "profile_visits": 1,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-12-2-reel",
+   "title": "폐식용유로 나는 비행기가 있다?",
+   "format": "릴스",
+   "time": "12:10",
+   "band": null,
+   "caption_type": null,
+   "hashtag_type": null,
+   "permalink": "https://www.instagram.com/reel/Dg1T5tEBZDK/",
+   "score": 3.4,
+   "reach": 118,
+   "views": 125,
+   "likes": 2,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "profile_visits": null,
+   "follows": null,
+   "avg_watch_sec": 4.8
+  },
+  {
+   "id": "2026-12-12-3",
+   "title": "여름 휴가, 봄으로 옮겨질까?",
+   "format": "캐러셀",
+   "time": "21:30",
+   "band": "저녁",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/Dg2T8lSoGf0/",
+   "score": 12.5,
+   "reach": 8,
+   "views": 15,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 0,
    "follows": 0,
    "avg_watch_sec": null
   }
