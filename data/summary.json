@@ -1,5 +1,5 @@
 {
- "n_posts": 21,
+ "n_posts": 22,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -12,10 +12,10 @@
   {
    "value": "08:30",
    "label": "08:30",
-   "n": 2,
-   "avg_score": 132.5,
-   "avg_reach": 4.5,
-   "avg_profile_visits": 1.0
+   "n": 3,
+   "avg_score": 95.0,
+   "avg_reach": 4.7,
+   "avg_profile_visits": 0.67
   },
   {
    "value": "19:00",
@@ -102,10 +102,10 @@
   {
    "value": "아침",
    "label": "아침",
-   "n": 4,
-   "avg_score": 77.79,
-   "avg_reach": 7.0,
-   "avg_profile_visits": 0.5
+   "n": 5,
+   "avg_score": 66.23,
+   "avg_reach": 6.6,
+   "avg_profile_visits": 0.4
   },
   {
    "value": "저녁",
@@ -128,9 +128,9 @@
   {
    "value": "photo",
    "label": "photo",
-   "n": 21,
-   "avg_score": 37.05,
-   "avg_reach": 29.5,
+   "n": 22,
+   "avg_score": 36.28,
+   "avg_reach": 28.4,
    "avg_profile_visits": 0.14
   }
  ],
@@ -138,9 +138,9 @@
   {
    "value": "number",
    "label": "숫자 카드형",
-   "n": 21,
-   "avg_score": 37.05,
-   "avg_reach": 29.5,
+   "n": 22,
+   "avg_score": 36.28,
+   "avg_reach": 28.4,
    "avg_profile_visits": 0.14
   }
  ],
@@ -148,9 +148,9 @@
   {
    "value": "photo+number",
    "label": "photo+number",
-   "n": 21,
-   "avg_score": 37.05,
-   "avg_reach": 29.5,
+   "n": 22,
+   "avg_score": 36.28,
+   "avg_reach": 28.4,
    "avg_profile_visits": 0.14
   }
  ],
@@ -166,10 +166,10 @@
   {
    "value": "B",
    "label": "CTA B(팀과 나눠요)",
-   "n": 7,
-   "avg_score": 33.68,
-   "avg_reach": 38.9,
-   "avg_profile_visits": 0.14
+   "n": 8,
+   "avg_score": 31.97,
+   "avg_reach": 34.6,
+   "avg_profile_visits": 0.12
   },
   {
    "value": null,
@@ -184,10 +184,10 @@
   {
    "value": "long",
    "label": "정보+질문 캡션",
-   "n": 8,
-   "avg_score": 59.51,
-   "avg_reach": 6.0,
-   "avg_profile_visits": 0.38
+   "n": 9,
+   "avg_score": 55.12,
+   "avg_reach": 5.9,
+   "avg_profile_visits": 0.33
   },
   {
    "value": "short",
@@ -218,10 +218,10 @@
   {
    "value": "broad",
    "label": "대형 해시태그",
-   "n": 8,
-   "avg_score": 50.83,
-   "avg_reach": 5.9,
-   "avg_profile_visits": 0.25
+   "n": 9,
+   "avg_score": 47.41,
+   "avg_reach": 5.8,
+   "avg_profile_visits": 0.22
   },
   {
    "value": null,
