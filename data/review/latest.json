@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "n": 18,
+ "date": "2026-12-16",
+ "n": 21,
  "followers": [
   {
    "date": "2026-12-09",
@@ -25,125 +25,129 @@
   {
    "date": "2026-12-14",
    "followers": 18
+  },
+  {
+   "date": "2026-12-15",
+   "followers": 19
   }
  ],
  "groups": {
   "format": {
    "캐러셀": {
-    "n": 12,
-    "avg_reach": 6.1,
-    "avg_likes": 2.8,
+    "n": 14,
+    "avg_reach": 6.4,
+    "avg_likes": 2.4,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 62.2
+    "avg_score": 52.3
    },
    "릴스": {
+    "n": 7,
+    "avg_reach": 75.6,
+    "avg_likes": 2,
+    "avg_saved": 0.1,
+    "avg_shares": 0,
+    "avg_profile_visits": null,
+    "avg_follows": null,
+    "avg_score": 6.6
+   }
+  },
+  "band": {
+   "저녁": {
+    "n": 11,
+    "avg_reach": 16.1,
+    "avg_likes": 2,
+    "avg_saved": 0,
+    "avg_shares": 0,
+    "avg_profile_visits": 0.1,
+    "avg_follows": 0,
+    "avg_score": 38.3
+   },
+   "-": {
     "n": 6,
-    "avg_reach": 68.5,
+    "avg_reach": 69,
     "avg_likes": 2.2,
     "avg_saved": 0.2,
     "avg_shares": 0,
     "avg_profile_visits": null,
     "avg_follows": null,
     "avg_score": 7.6
-   }
-  },
-  "band": {
-   "저녁": {
-    "n": 10,
-    "avg_reach": 16.6,
-    "avg_likes": 2.2,
-    "avg_saved": 0,
-    "avg_shares": 0,
-    "avg_profile_visits": 0.1,
-    "avg_follows": 0,
-    "avg_score": 43.7
-   },
-   "-": {
-    "n": 5,
-    "avg_reach": 59.2,
-    "avg_likes": 2.4,
-    "avg_saved": 0.2,
-    "avg_shares": 0,
-    "avg_profile_visits": null,
-    "avg_follows": null,
-    "avg_score": 9.0
    },
    "아침": {
-    "n": 3,
-    "avg_reach": 7.3,
-    "avg_likes": 4,
+    "n": 4,
+    "avg_reach": 7,
+    "avg_likes": 3,
     "avg_saved": 0,
     "avg_shares": 0,
-    "avg_profile_visits": 0.7,
+    "avg_profile_visits": 0.5,
     "avg_follows": 0,
-    "avg_score": 103.7
+    "avg_score": 77.8
    }
   },
   "caption_type": {
    "short": {
     "n": 6,
-    "avg_reach": 6.7,
+    "avg_reach": 7,
     "avg_likes": 3,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0,
     "avg_follows": 0,
-    "avg_score": 44.9
+    "avg_score": 42.6
    },
    "-": {
-    "n": 6,
-    "avg_reach": 68.5,
-    "avg_likes": 2.2,
-    "avg_saved": 0.2,
+    "n": 7,
+    "avg_reach": 75.6,
+    "avg_likes": 2,
+    "avg_saved": 0.1,
     "avg_shares": 0,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 7.6
+    "avg_score": 6.6
    },
    "long": {
-    "n": 6,
-    "avg_reach": 5.5,
-    "avg_likes": 2.5,
+    "n": 8,
+    "avg_reach": 6,
+    "avg_likes": 1.9,
     "avg_saved": 0,
     "avg_shares": 0,
-    "avg_profile_visits": 0.5,
+    "avg_profile_visits": 0.4,
     "avg_follows": 0,
-    "avg_score": 79.6
+    "avg_score": 59.5
    }
   },
   "hashtag_type": {
    "broad": {
-    "n": 6,
-    "avg_reach": 5.3,
-    "avg_likes": 2.7,
+    "n": 8,
+    "avg_reach": 5.9,
+    "avg_likes": 2,
     "avg_saved": 0,
     "avg_shares": 0,
-    "avg_profile_visits": 0.3,
+    "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 68.9
+    "avg_score": 50.8
    },
    "-": {
-    "n": 6,
-    "avg_reach": 68.5,
-    "avg_likes": 2.2,
-    "avg_saved": 0.2,
+    "n": 7,
+    "avg_reach": 75.6,
+    "avg_likes": 2,
+    "avg_saved": 0.1,
     "avg_shares": 0,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 7.6
+    "avg_score": 6.6
    },
    "niche": {
     "n": 6,
-    "avg_reach": 6.8,
+    "avg_reach": 7.2,
     "avg_likes": 2.8,
     "avg_saved": 0,
     "avg_shares": 0,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 55.6
+    "avg_score": 54.2
    }
   }
  },
@@ -271,6 +275,26 @@
    "avg_watch_sec": 4.8
   },
   {
+   "id": "2026-12-13-2-reel",
+   "title": "예약 없이 가는 국립공원 13곳",
+   "format": "릴스",
+   "time": "13:10",
+   "band": null,
+   "caption_type": null,
+   "hashtag_type": null,
+   "permalink": "https://www.instagram.com/reel/Dg3_dSSgm2U/",
+   "score": 0.9,
+   "reach": 117,
+   "views": 129,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": null,
+   "follows": null,
+   "avg_watch_sec": 7.7
+  },
+  {
    "id": "2026-12-09-3-reel",
    "title": "교토 버스, 관광객은 왜 더 내게 될까? (릴스)",
    "format": "릴스",
@@ -329,29 +353,49 @@
    "profile_visits": null,
    "follows": null,
    "avg_watch_sec": 4.8
-  },
-  {
-   "id": "2026-12-09-6-reel",
-   "title": "관광공사가 ESG 대상을 2년 연속 받은 비결",
-   "format": "릴스",
-   "time": "22:30",
-   "band": null,
-   "caption_type": null,
-   "hashtag_type": null,
-   "permalink": "https://www.instagram.com/reel/Dgus_-2zAJV/",
-   "score": 9.1,
-   "reach": 22,
-   "views": 27,
-   "likes": 2,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "profile_visits": null,
-   "follows": null,
-   "avg_watch_sec": 4.6
   }
  ],
  "worst": [
+  {
+   "id": "2026-12-13-1",
+   "title": "휠체어로도 가는 여행, 30곳 더 늘어요",
+   "format": "캐러셀",
+   "time": "07:30",
+   "band": "아침",
+   "caption_type": "long",
+   "hashtag_type": "broad",
+   "permalink": "https://www.instagram.com/p/Dg3YplIiZfy/",
+   "score": 0.0,
+   "reach": 6,
+   "views": 13,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-13-3",
+   "title": "동해 바다, 휠체어로도 편하게 본다",
+   "format": "캐러셀",
+   "time": "19:00",
+   "band": "저녁",
+   "caption_type": "long",
+   "hashtag_type": "broad",
+   "permalink": "https://www.instagram.com/p/Dg4nlfxoLLy/",
+   "score": 0.0,
+   "reach": 8,
+   "views": 14,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
   {
    "id": "2026-12-09-3-reel",
    "title": "교토 버스, 관광객은 왜 더 내게 될까? (릴스)",
@@ -371,52 +415,12 @@
    "profile_visits": null,
    "follows": null,
    "avg_watch_sec": 4.6
-  },
-  {
-   "id": "2026-12-11-2-reel",
-   "title": "2030년 제주에서는 새 차 100% 전기차",
-   "format": "릴스",
-   "time": "13:10",
-   "band": null,
-   "caption_type": null,
-   "hashtag_type": null,
-   "permalink": "https://www.instagram.com/reel/Dgy13j1xsg_/",
-   "score": 1.8,
-   "reach": 113,
-   "views": 120,
-   "likes": 2,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "profile_visits": null,
-   "follows": null,
-   "avg_watch_sec": 5.1
-  },
-  {
-   "id": "2026-12-12-2-reel",
-   "title": "폐식용유로 나는 비행기가 있다?",
-   "format": "릴스",
-   "time": "12:10",
-   "band": null,
-   "caption_type": null,
-   "hashtag_type": null,
-   "permalink": "https://www.instagram.com/reel/Dg1T5tEBZDK/",
-   "score": 3.4,
-   "reach": 118,
-   "views": 125,
-   "likes": 2,
-   "comments": 0,
-   "saved": 1,
-   "shares": 0,
-   "profile_visits": null,
-   "follows": null,
-   "avg_watch_sec": 4.8
   }
  ],
  "last7": {
-  "n": 18,
-  "avg_reach": 26.9,
-  "avg_score": 44.0
+  "n": 21,
+  "avg_reach": 29.5,
+  "avg_score": 37.1
  },
  "rows": [
   {
@@ -428,9 +432,9 @@
    "caption_type": "short",
    "hashtag_type": "broad",
    "permalink": "https://www.instagram.com/p/Dgul0cgIPsQ/",
-   "score": 40.0,
-   "reach": 5,
-   "views": 9,
+   "score": 33.3,
+   "reach": 6,
+   "views": 10,
    "likes": 2,
    "comments": 0,
    "saved": 0,
@@ -528,9 +532,9 @@
    "caption_type": null,
    "hashtag_type": null,
    "permalink": "https://www.instagram.com/reel/Dgus_-2zAJV/",
-   "score": 9.1,
-   "reach": 22,
-   "views": 27,
+   "score": 8.7,
+   "reach": 23,
+   "views": 28,
    "likes": 2,
    "comments": 0,
    "saved": 0,
@@ -708,9 +712,9 @@
    "caption_type": "short",
    "hashtag_type": "niche",
    "permalink": "https://www.instagram.com/p/Dgz7l2bID2f/",
-   "score": 50.0,
-   "reach": 6,
-   "views": 13,
+   "score": 42.9,
+   "reach": 7,
+   "views": 18,
    "likes": 3,
    "comments": 0,
    "saved": 0,
@@ -768,10 +772,70 @@
    "caption_type": "long",
    "hashtag_type": "niche",
    "permalink": "https://www.instagram.com/p/Dg2T8lSoGf0/",
-   "score": 12.5,
-   "reach": 8,
-   "views": 15,
+   "score": 11.1,
+   "reach": 9,
+   "views": 16,
    "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-13-1",
+   "title": "휠체어로도 가는 여행, 30곳 더 늘어요",
+   "format": "캐러셀",
+   "time": "07:30",
+   "band": "아침",
+   "caption_type": "long",
+   "hashtag_type": "broad",
+   "permalink": "https://www.instagram.com/p/Dg3YplIiZfy/",
+   "score": 0.0,
+   "reach": 6,
+   "views": 13,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-13-2-reel",
+   "title": "예약 없이 가는 국립공원 13곳",
+   "format": "릴스",
+   "time": "13:10",
+   "band": null,
+   "caption_type": null,
+   "hashtag_type": null,
+   "permalink": "https://www.instagram.com/reel/Dg3_dSSgm2U/",
+   "score": 0.9,
+   "reach": 117,
+   "views": 129,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": null,
+   "follows": null,
+   "avg_watch_sec": 7.7
+  },
+  {
+   "id": "2026-12-13-3",
+   "title": "동해 바다, 휠체어로도 편하게 본다",
+   "format": "캐러셀",
+   "time": "19:00",
+   "band": "저녁",
+   "caption_type": "long",
+   "hashtag_type": "broad",
+   "permalink": "https://www.instagram.com/p/Dg4nlfxoLLy/",
+   "score": 0.0,
+   "reach": 8,
+   "views": 14,
+   "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
