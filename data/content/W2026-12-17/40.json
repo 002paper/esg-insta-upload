@@ -1,0 +1,123 @@
+{
+ "topic": "생태관광과 지속가능관광 차이",
+ "kind": "term",
+ "source_url": "https://ecotourism.org/ties-overview",
+ "title": [
+  "둘 다 친환경 여행,",
+  "[[뭐가]] 다를까?"
+ ],
+ "subtitle": "생태관광과 지속가능관광, 정의로 비교해요",
+ "source": "출처 · TIES 생태관광 정의(1990) · UNEP·UN Tourism (2005)",
+ "photos": {
+  "cover": "eco_binoculars",
+  "end": "eco_wetland"
+ },
+ "story": [
+  {
+   "label": "생태관광",
+   "photo": "eco_boardwalk",
+   "q": "생태관광은 무엇인가요?",
+   "head": "자연 지역으로 떠나는 [[책임 있는 여행]]",
+   "body": [
+    "환경을 보전하고 지역 주민의 삶을 낫게 하는 여행이에요.",
+    "국제생태관광협회(TIES)가 1990년에 내린 정의예요(번역)."
+   ],
+   "quote": true
+  },
+  {
+   "label": "지속가능관광",
+   "photo": "eco_pavilion",
+   "q": "지속가능관광은 무엇인가요?",
+   "head": "경제·사회·환경 영향을 [[모두 따지는]] 관광",
+   "body": [
+    "지금과 미래의 영향을 함께 고려하는 관광이에요.",
+    "UNEP와 UN Tourism이 2005년 정책 안내서에 실은 정의예요(번역)."
+   ],
+   "quote": true
+  },
+  {
+   "label": "차이 1",
+   "photo": "eco_birds",
+   "q": "생태관광의 무대는 어디인가요?",
+   "head": "생태관광은 [[자연 지역]]이 무대예요",
+   "body": [
+    "생태관광은 정의부터 자연 지역으로 가는 여행을 말해요.",
+    "숲이나 습지를 둘러보는 여행을 떠올리면 쉬워요."
+   ]
+  },
+  {
+   "label": "차이 2",
+   "photo": "eco_wetland",
+   "q": "지속가능관광은 어디에 적용되나요?",
+   "head": "지속가능관광은 [[모든 관광]]의 기준이에요",
+   "body": [
+    "UN Tourism은 이 원칙이 대규모 관광을 포함한 모든 관광에 적용된다고 설명해요.",
+    "도시 여행이나 리조트 휴가도 지속가능관광의 대상이에요."
+   ]
+  },
+  {
+   "label": "정리하면",
+   "photo": "eco_binoculars",
+   "q": "두 말의 공통점은?",
+   "head": "둘 다 [[환경과 주민]]을 함께 챙겨요",
+   "body": [
+    "생태관광은 자연 여행에 초점을 두고, 지속가능관광은 모든 여행에 쓰는 기준이에요.",
+    "두 정의 모두 환경 보전과 지역 주민의 삶을 함께 담고 있어요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "자연 여행 vs",
+   "[[모든 여행]]의 기준"
+  ],
+  "items": [
+   "생태관광: 자연 지역으로 가는 책임 있는 여행",
+   "지속가능관광: 모든 관광의 경제·사회·환경 기준",
+   "공통점: 환경 보전과 지역 주민의 삶"
+  ]
+ },
+ "caption_short": "생태관광과 지속가능관광, 뭐가 다를까요? 🦜\n생태관광은 자연 여행, 지속가능관광은 모든 여행의 기준이에요.",
+ "caption_long": "생태관광과 지속가능관광, 뭐가 다를까요? 🦜\n\n둘 다 친환경 여행처럼 들리지만, 정의를 보면 범위가 달라요. 생태관광은 자연 지역으로 가는 여행이고, 지속가능관광은 모든 관광에 쓰는 기준이에요.\n\n• 생태관광: 자연 지역으로 떠나 환경을 보전하고 지역 주민의 삶을 낫게 하는 책임 있는 여행(TIES, 1990, 번역)\n• 지속가능관광: 지금과 미래의 경제·사회·환경 영향을 모두 따지는 관광(UNEP·UN Tourism, 2005, 번역)\n• 범위: 지속가능관광 원칙은 대규모 관광을 포함한 모든 관광에 적용\n• 공통점: 환경 보전과 지역 주민의 삶을 함께 챙김\n\n생태관광은 자연에 초점을 둔 여행이고, 지속가능관광은 도시 여행이든 리조트 휴가든 모든 여행을 돌아보는 기준이에요.\n\n출처: 국제생태관광협회(TIES) 누리집 / UN Tourism 누리집(UNEP·UN Tourism, Making Tourism More Sustainable, 2005)\n\n여러분이 다녀온 여행 중 생태관광이라고 부를 만한 곳이 있었나요? 예/아니오로 답해 주세요 👇",
+ "hashtags_broad": [
+  "#ESG",
+  "#여행",
+  "#지속가능성",
+  "#친환경",
+  "#여행정보"
+ ],
+ "hashtags_niche": [
+  "#생태관광",
+  "#지속가능관광",
+  "#에코투어",
+  "#ESG용어",
+  "#ESG강의"
+ ],
+ "facts": [
+  {
+   "claim": "TIES 1990 정의: responsible travel to natural areas that conserves the environment and improves the well-being of local people",
+   "source_url": "https://ecotourism.org/ties-overview",
+   "quote_or_location": "TIES Overview"
+  },
+  {
+   "claim": "지속가능관광 정의(UNEP·UN Tourism 2005)",
+   "source_url": "https://www.untourism.int/sustainable-development",
+   "quote_or_location": "Sustainable development 페이지"
+  },
+  {
+   "claim": "모든 형태의 관광에 적용(대중관광 포함)",
+   "source_url": "https://www.untourism.int/sustainable-development",
+   "quote_or_location": "applicable to all forms of tourism"
+  }
+ ],
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "2026-12-16T10:20+09:00",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ },
+ "tag": "ESG × TOURISM",
+ "theme": "photo",
+ "style": "number"
+}

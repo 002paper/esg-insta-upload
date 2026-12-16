@@ -1,0 +1,141 @@
+{
+  "topic": "지속가능관광 정의",
+  "kind": "term",
+  "source_url": "https://www.untourism.int/sustainable-development",
+  "title": [
+    "지속가능관광,",
+    "[[한 문장]]으로?"
+  ],
+  "subtitle": "UN Tourism이 내린 정의와 세 가지 조건",
+  "source": "출처 · UNEP·UN Tourism, Making Tourism More Sustainable (2005)",
+  "photos": {
+    "cover": "stt_alley",
+    "end": "stt_cabins"
+  },
+  "story": [
+    {
+      "label": "정의",
+      "photo": "stt_market",
+      "q": "UN Tourism은 어떻게 정의하나요?",
+      "head": "지금과 미래의 [[경제·사회·환경]] 영향을 모두 따지는 관광",
+      "body": [
+        "방문객, 관광업계, 환경, 지역 주민의 필요를 함께 챙기는 관광이에요.",
+        "UN Tourism의 정의를 우리말로 옮겼어요(번역)."
+      ],
+      "quote": true
+    },
+    {
+      "label": "조건 1",
+      "photo": "stt_cabins",
+      "q": "첫째 조건은?",
+      "head": "자연을 [[알맞게 쓰는]] 관광",
+      "body": [
+        "관광의 바탕인 자연 자원을 알맞게 쓰고, 생태계와 생물다양성 보전을 도와요."
+      ],
+      "num": "환경"
+    },
+    {
+      "label": "조건 2",
+      "photo": "stt_market_old",
+      "q": "둘째 조건은?",
+      "head": "주민의 [[문화를 존중]]하는 관광",
+      "body": [
+        "지역의 전통과 생활 문화를 지키고, 서로 다른 문화를 이해하게 도와요."
+      ],
+      "num": "문화"
+    },
+    {
+      "label": "조건 3",
+      "photo": "stt_market",
+      "q": "셋째 조건은?",
+      "head": "이익이 [[고르게 돌아가는]] 관광",
+      "body": [
+        "오래 이어지는 사업으로 주민에게 안정된 일자리와 소득을 나눠요."
+      ],
+      "num": "경제"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "stt_alley",
+      "q": "특별한 여행만 해당되나요?",
+      "head": "모든 여행에 [[적용되는]] 기준이에요",
+      "body": [
+        "UN Tourism은 이 원칙이 대규모 관광을 포함한 모든 관광에 적용된다고 설명해요.",
+        "특별한 여행 상품만이 아니라 평범한 여행에도 쓰는 기준이에요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "자연·문화·이익,",
+      "[[세 가지]] 균형"
+    ],
+    "items": [
+      "자연 자원을 알맞게 쓰고 생물다양성 보전",
+      "주민의 전통과 생활 문화 존중",
+      "이익을 지역 주민에게 고르게 나누기"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "정의: current and future economic, social and environmental impacts / needs of visitors, industry, environment, host communities",
+      "source_url": "https://www.untourism.int/sustainable-development",
+      "quote_or_location": "페이지 첫 정의"
+    },
+    {
+      "claim": "출처 문서: UNEP·UN Tourism, Making Tourism More Sustainable (2005) pp.11-12",
+      "source_url": "https://www.untourism.int/sustainable-development",
+      "quote_or_location": "페이지 하단 인용"
+    },
+    {
+      "claim": "조건1 환경 자원 최적 사용·생물다양성 보전",
+      "source_url": "https://www.untourism.int/sustainable-development",
+      "quote_or_location": "optimal use of environmental resources ... biodiversity"
+    },
+    {
+      "claim": "조건2 사회문화 진정성 존중",
+      "source_url": "https://www.untourism.int/sustainable-development",
+      "quote_or_location": "Respect the socio-cultural authenticity of host communities"
+    },
+    {
+      "claim": "조건3 장기 경제 운영, 이익 공정 분배·안정 고용",
+      "source_url": "https://www.untourism.int/sustainable-development",
+      "quote_or_location": "Ensure viable, long-term economic operations ... fairly distributed"
+    },
+    {
+      "claim": "모든 형태의 관광(대중관광 포함)에 적용",
+      "source_url": "https://www.untourism.int/sustainable-development",
+      "quote_or_location": "applicable to all forms of tourism in all types of destinations"
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-16T10:20+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-17-3",
+  "date": "2026-12-17",
+  "day": 9,
+  "slot": 3,
+  "band": "저녁",
+  "publish_at": "2026-12-17T17:30:00+09:00",
+  "cta": "B",
+  "caption_type": "long",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#ESG",
+    "#여행",
+    "#지속가능성",
+    "#친환경",
+    "#여행정보"
+  ],
+  "title_text": "지속가능관광, 한 문장으로?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
