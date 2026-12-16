@@ -1,0 +1,146 @@
+{
+  "topic": "ESG 정의",
+  "kind": "term",
+  "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+  "title": [
+    "ESG, 한 문장으로",
+    "[[말하면]]?"
+  ],
+  "subtitle": "환경·사회·지배구조, 투자에서 시작된 말",
+  "source": "출처 · UN 글로벌콤팩트·IFC 외, Future Proof? 보고서 (2009.1)",
+  "photos": {
+    "cover": "esg_solar_install",
+    "end": "esg_forest_road"
+  },
+  "story": [
+    {
+      "label": "무슨 뜻?",
+      "photo": "esg_panels",
+      "q": "ESG는 무슨 말의 줄임말인가요?",
+      "head": "ESG는 [[환경·사회·지배구조]]의 머리글자예요",
+      "body": [
+        "Environmental, Social, Governance를 줄인 말이에요.",
+        "투자자는 이 세 가지를 기업 평가에 함께 봐요."
+      ],
+      "num": "E·S·G"
+    },
+    {
+      "label": "어디서?",
+      "photo": "esg_meeting",
+      "q": "이 말은 어디서 쓰이기 시작했나요?",
+      "head": "UN이 [[금융기관]]에 먼저 제안했어요",
+      "body": [
+        "2004년 UN 글로벌콤팩트가 Who Cares Wins 이니셔티브를 시작했어요.",
+        "처음 참여한 금융기관 20곳의 자산은 6조 달러가 넘었어요."
+      ],
+      "num": "2004년"
+    },
+    {
+      "label": "E · 환경",
+      "photo": "esg_forest",
+      "q": "E는 무엇을 보나요?",
+      "head": "E는 [[기후변화]]·물 부족 같은 환경 문제",
+      "body": [
+        "보고서는 기후변화와 물 부족에 따른 위험과 기회를 예로 들어요."
+      ]
+    },
+    {
+      "label": "S · G",
+      "photo": "esg_meeting",
+      "q": "S와 G는 무엇을 보나요?",
+      "head": "S는 [[노동·인권]], G는 [[부패 관리]]",
+      "body": [
+        "S는 회사와 공급망 안의 노동·인권 문제예요.",
+        "G는 부패와 뇌물을 어떻게 관리하는지예요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "esg_solar_install",
+      "q": "여행에 대입하면 어떻게 볼 수 있나요?",
+      "head": "여행업에 대입하면 [[이렇게]] 볼 수 있어요",
+      "body": [
+        "E는 숙소의 에너지와 물, S는 직원과 지역 주민, G는 투명한 운영이에요.",
+        "이번 주에는 여행에 맞춘 ESG 용어를 하나씩 알아봐요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "ESG = 환경·사회·",
+      "[[지배구조]]"
+    ],
+    "items": [
+      "E: 기후변화·물 부족 같은 환경 위험",
+      "S: 회사·공급망의 노동과 인권",
+      "G: 부패·뇌물 관리 같은 경영 투명성"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "ESG = environmental, social and governance; 보고서 제목",
+      "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+      "quote_or_location": "Future Proof? Embedding environmental, social and governance issues in investment markets (표지)"
+    },
+    {
+      "claim": "2004년 UN 사무총장 글로벌콤팩트 사무소가 시작",
+      "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+      "quote_or_location": "p.7 initiated by the Global Compact Office in 2004; foreword early 2004"
+    },
+    {
+      "claim": "금융기관 20곳, 자산 6조 달러 이상",
+      "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+      "quote_or_location": "20 financial institutions with combined assets of over USD 6 trillion"
+    },
+    {
+      "claim": "E 예: 기후변화·물 부족 위험과 기회",
+      "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+      "quote_or_location": "Climate change, water scarcity — related risks and opportunities"
+    },
+    {
+      "claim": "S 예: 회사·공급망 노동과 인권",
+      "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+      "quote_or_location": "Labour and human rights issues within companies and their supply chains"
+    },
+    {
+      "claim": "G 예: 부패·뇌물 관리",
+      "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+      "quote_or_location": "Management of corruption and bribery issues"
+    },
+    {
+      "claim": "ESG를 처음 만든 말이라는 주장은 하지 않음(원문에 없음)",
+      "source_url": "",
+      "quote_or_location": ""
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-16T10:20+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-17-1",
+  "date": "2026-12-17",
+  "day": 9,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2026-12-17T07:30:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#ESG",
+    "#여행",
+    "#지속가능성",
+    "#친환경",
+    "#여행정보"
+  ],
+  "title_text": "ESG, 한 문장으로 말하면?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}

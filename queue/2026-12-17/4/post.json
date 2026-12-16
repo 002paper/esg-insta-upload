@@ -1,0 +1,148 @@
+{
+  "topic": "국립공원 겨울 입산시간",
+  "kind": "news",
+  "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+  "title": [
+    "겨울 산행,",
+    "[[몇 시]]까지 오를까?"
+  ],
+  "subtitle": "국립공원 입산시간지정제, 겨울엔 통제가 빨라져요",
+  "source": "출처 · 국립공원공단 입산시간지정제 안내 (2026.12.16 확인)",
+  "photos": {
+    "cover": "np_hikers",
+    "end": "np_peaks"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "np_road",
+      "q": "겨울엔 무엇이 바뀌나요?",
+      "head": "국립공원은 겨울에 [[입산 시간]]이 바뀌어요",
+      "body": [
+        "국립공원공단은 탐방로마다 오를 수 있는 시간과 통제 시간을 정해 둬요.",
+        "21개 공원 중 18곳이 11월부터 3월까지 겨울 시간을 적용해요."
+      ],
+      "num": "11~3월"
+    },
+    {
+      "label": "얼마나?",
+      "photo": "np_headlamp",
+      "q": "얼마나 빨라지나요?",
+      "head": "일부 탐방로는 [[통제 시각]]이 이만큼 앞당겨져요",
+      "body": [
+        "계룡산 천정탐방지원센터는 오후 5시이던 통제가 겨울엔 오후 3시예요.",
+        "속리산 법주사~천왕봉 코스도 오후 2시에서 낮 12시로 당겨져요."
+      ],
+      "num": "2시간"
+    },
+    {
+      "label": "출발",
+      "photo": "np_bridge",
+      "q": "아침엔 언제부터 오를 수 있나요?",
+      "head": "겨울엔 [[출발 시각]]도 늦어져요",
+      "body": [
+        "가야산과 계룡산은 여름에 오전 4시이던 입산이 겨울엔 오전 5시부터예요."
+      ],
+      "num": "오전 5시"
+    },
+    {
+      "label": "왜?",
+      "photo": "np_headlamp",
+      "q": "왜 시간을 정하나요?",
+      "head": "야간 사고를 줄이려고 만든 [[제도]]예요",
+      "body": [
+        "지리산은 시행 뒤 야간 안전사고가 3년 평균 38명에서 2013년 12명으로 줄었어요.",
+        "2015년 5월부터 태안해안을 뺀 전국 국립공원에서 시행하고 있어요."
+      ],
+      "num": "68%↓"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "np_hikers",
+      "q": "산행 전에 무엇을 해야 하나요?",
+      "head": "출발 전 [[탐방로별 시간]]을 확인하세요",
+      "body": [
+        "국립공원공단 누리집에서 탐방로마다 입산·통제 시간을 볼 수 있어요.",
+        "해가 짧은 겨울에는 일찍 출발해야 안전하게 내려올 수 있어요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "겨울 산행은",
+      "[[일찍 출발]]"
+    ],
+    "items": [
+      "18개 공원이 11~3월 겨울 시간 적용",
+      "일부 탐방로는 통제가 2시간 빨라짐",
+      "출발 전 누리집에서 탐방로별 시간 확인"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "입산시간지정제 정의: 탐방로별 입산·통제시간 지정",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "입산시간지정제는 무엇인가요?"
+    },
+    {
+      "claim": "21개 공원 표 중 18개 동절기 11~3월, 북한산·무등산 12~2월, 한려해상 11~4월",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "탐방로별 입산시간 지정 표(21개)"
+    },
+    {
+      "claim": "계룡산 천정탐방지원센터 동절기 05:00~15:00 / 하절기 04:00~17:00",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "계룡산 표"
+    },
+    {
+      "claim": "속리산 법주사~천왕봉 05:00~12:00 / 04:00~14:00",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "속리산 표"
+    },
+    {
+      "claim": "가야산 입산 동절기 05:00, 하절기 04:00",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "가야산 표"
+    },
+    {
+      "claim": "지리산 3년 평균('10~'12) 38명 → 2013년 12명(68%↓)",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "어떤 효과가 있나요?"
+    },
+    {
+      "claim": "2015년 5월 16일부터 태안해안 제외 전국 시행",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "입산시간지정제 시행 공원은?"
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-16T10:20+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-17-4",
+  "date": "2026-12-17",
+  "day": 9,
+  "slot": 4,
+  "band": "아침",
+  "publish_at": "2026-12-17T19:00:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#국립공원",
+    "#등산",
+    "#겨울산행",
+    "#국내여행",
+    "#ESG"
+  ],
+  "title_text": "겨울 산행, 몇 시까지 오를까?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
