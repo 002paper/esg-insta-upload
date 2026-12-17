@@ -120,7 +120,8 @@
     "#ESG강의"
   ],
   "title_text": "무장애관광, 법은 뭐라고 할까?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
