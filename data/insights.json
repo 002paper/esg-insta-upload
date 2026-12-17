@@ -1420,8 +1420,8 @@
   "total_interactions": 3,
   "profile_visits": 1,
   "follows": 0,
-  "age_hours": 174.9,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 179.5,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 8.9,
@@ -1534,6 +1534,14 @@
     "shares": 0,
     "profile_visits": 1,
     "follows": 0
+   },
+   {
+    "age_hours": 179.5,
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 1,
+    "follows": 0
    }
   ]
  },
@@ -1547,8 +1555,8 @@
   "total_interactions": 6,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 162.4,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 167.0,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 11.3,
@@ -1653,6 +1661,14 @@
     "shares": 0,
     "profile_visits": 0,
     "follows": 0
+   },
+   {
+    "age_hours": 167.0,
+    "reach": 13,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
    }
   ]
  },
@@ -1668,8 +1684,8 @@
   "follows": null,
   "avg_watch_sec": 5.1,
   "total_watch_sec": 603.3,
-  "age_hours": 156.8,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 161.3,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 5.7,
@@ -1774,6 +1790,14 @@
     "shares": 0,
     "profile_visits": null,
     "follows": null
+   },
+   {
+    "age_hours": 161.3,
+    "reach": 113,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": null,
+    "follows": null
    }
   ]
  },
@@ -1787,8 +1811,8 @@
   "total_interactions": 3,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 146.6,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 151.2,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 22.3,
@@ -1885,6 +1909,14 @@
     "shares": 0,
     "profile_visits": 0,
     "follows": 0
+   },
+   {
+    "age_hours": 151.2,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
    }
   ]
  },
@@ -1898,8 +1930,8 @@
   "total_interactions": 2,
   "profile_visits": 1,
   "follows": 0,
-  "age_hours": 137.4,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 142.0,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 13.1,
@@ -1996,6 +2028,14 @@
     "shares": 0,
     "profile_visits": 1,
     "follows": 0
+   },
+   {
+    "age_hours": 142.0,
+    "reach": 4,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 1,
+    "follows": 0
    }
   ]
  },
@@ -2011,8 +2051,8 @@
   "follows": null,
   "avg_watch_sec": 4.9,
   "total_watch_sec": 597.7,
-  "age_hours": 133.7,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 138.3,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 9.4,
@@ -2109,6 +2149,14 @@
     "shares": 0,
     "profile_visits": null,
     "follows": null
+   },
+   {
+    "age_hours": 138.3,
+    "reach": 118,
+    "saved": 1,
+    "shares": 0,
+    "profile_visits": null,
+    "follows": null
    }
   ]
  },
@@ -2122,8 +2170,8 @@
   "total_interactions": 2,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 124.4,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 129.0,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 0.1,
@@ -2220,6 +2268,14 @@
     "shares": 0,
     "profile_visits": 0,
     "follows": 0
+   },
+   {
+    "age_hours": 129.0,
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
    }
   ]
  },
@@ -2233,8 +2289,8 @@
   "total_interactions": 0,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 114.4,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 119.0,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 9.7,
@@ -2315,6 +2371,14 @@
     "shares": 0,
     "profile_visits": 0,
     "follows": 0
+   },
+   {
+    "age_hours": 119.0,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
    }
   ]
  },
@@ -2330,8 +2394,8 @@
   "follows": null,
   "avg_watch_sec": 7.7,
   "total_watch_sec": 934.6,
-  "age_hours": 108.8,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 113.3,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 4.0,
@@ -2412,6 +2476,14 @@
     "shares": 0,
     "profile_visits": null,
     "follows": null
+   },
+   {
+    "age_hours": 113.3,
+    "reach": 117,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": null,
+    "follows": null
    }
   ]
  },
@@ -2425,8 +2497,8 @@
   "total_interactions": 0,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 102.9,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 107.5,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 14.1,
@@ -2499,6 +2571,14 @@
     "shares": 0,
     "profile_visits": 0,
     "follows": 0
+   },
+   {
+    "age_hours": 107.5,
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
    }
   ]
  },
@@ -2512,8 +2592,8 @@
   "total_interactions": 1,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 89.4,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 94.0,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 0.6,
@@ -2586,6 +2666,14 @@
     "shares": 0,
     "profile_visits": 0,
     "follows": 0
+   },
+   {
+    "age_hours": 94.0,
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
    }
   ]
  },
@@ -2599,8 +2687,8 @@
   "total_interactions": 1,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 78.9,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 83.5,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 4.9,
@@ -2665,6 +2753,14 @@
     "shares": 0,
     "profile_visits": 0,
     "follows": 0
+   },
+   {
+    "age_hours": 83.5,
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
    }
   ]
  },
@@ -2680,8 +2776,8 @@
   "follows": null,
   "avg_watch_sec": 13.8,
   "total_watch_sec": 428.4,
-  "age_hours": 76.4,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 81.0,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 2.4,
@@ -2746,12 +2842,20 @@
     "shares": 0,
     "profile_visits": null,
     "follows": null
+   },
+   {
+    "age_hours": 81.0,
+    "reach": 25,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": null,
+    "follows": null
    }
   ]
  },
  "18148348688502565": {
-  "reach": 90,
-  "views": 103,
+  "reach": 104,
+  "views": 117,
   "likes": 0,
   "comments": 0,
   "saved": 0,
@@ -2759,10 +2863,10 @@
   "total_interactions": 0,
   "profile_visits": null,
   "follows": null,
-  "avg_watch_sec": 3.5,
-  "total_watch_sec": 318.8,
-  "age_hours": 12.6,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "avg_watch_sec": 3.2,
+  "total_watch_sec": 344.1,
+  "age_hours": 17.1,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 6.2,
@@ -2775,6 +2879,14 @@
    {
     "age_hours": 12.6,
     "reach": 90,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": null,
+    "follows": null
+   },
+   {
+    "age_hours": 17.1,
+    "reach": 104,
     "saved": 0,
     "shares": 0,
     "profile_visits": null,
@@ -2792,8 +2904,8 @@
   "total_interactions": 0,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 8.4,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 13.0,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 2.1,
@@ -2805,6 +2917,14 @@
    },
    {
     "age_hours": 8.4,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
+   },
+   {
+    "age_hours": 13.0,
     "reach": 1,
     "saved": 0,
     "shares": 0,
@@ -2823,8 +2943,8 @@
   "total_interactions": 0,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 6.9,
-  "updated_at": "2026-12-18T01:57+09:00",
+  "age_hours": 11.5,
+  "updated_at": "2026-12-18T06:31+09:00",
   "history": [
    {
     "age_hours": 0.6,
@@ -2836,6 +2956,14 @@
    },
    {
     "age_hours": 6.9,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
+   },
+   {
+    "age_hours": 11.5,
     "reach": 1,
     "saved": 0,
     "shares": 0,
