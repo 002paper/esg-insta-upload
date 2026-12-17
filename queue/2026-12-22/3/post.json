@@ -1,0 +1,139 @@
+{
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-17",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "topic": "여행지 회복력 지수 2026",
+  "kind": "news",
+  "region": "해외",
+  "source_url": "https://www.oxfordeconomics.com/resource/global-destination-resilience-index-2026/",
+  "title": [
+    "여행지 회복력,",
+    "[[무엇으로]] 잴까?"
+  ],
+  "subtitle": "옥스퍼드 이코노믹스 여행지 회복력 지수 2026",
+  "source": "출처 · Oxford Economics 연구 브리핑 (2026.12.8)",
+  "photos": {
+    "cover": "resil_a",
+    "end": "resil_d"
+  },
+  "story": [
+    {
+      "label": "지수",
+      "photo": "resil_b",
+      "q": "무엇을 평가했나요?",
+      "head": "이 지수가 평가한 [[세계 주요 여행지]]의 수예요",
+      "num": "50곳",
+      "body": [
+        "옥스퍼드 이코노믹스는 2026년 12월 8일 여행지 회복력 지수 2026을 발표했어요.",
+        "기후·교통·환경·경제 위험을 얼마나 잘 견딜 수 있는지 비교했어요."
+      ]
+    },
+    {
+      "label": "기준",
+      "photo": "resil_c",
+      "q": "무엇으로 재나요?",
+      "head": "회복력을 재는 [[평가 기둥]]의 수예요",
+      "num": "5가지",
+      "body": [
+        "교통 구성, 관광 집중도, 환경, 기후, 거시경제를 따져요.",
+        "다섯 기둥은 모두 상위 8곳 중 적어도 한 곳의 가장 큰 강점이었어요."
+      ]
+    },
+    {
+      "label": "유럽",
+      "photo": "resil_a",
+      "q": "어느 지역이 강했나요?",
+      "head": "가장 강한 10곳 가운데 [[유럽 여행지]]의 수예요",
+      "num": "6곳",
+      "body": [
+        "가장 약한 10곳에도 유럽 여행지가 4곳 들어 있어요.",
+        "튀르키예, 포르투갈, 그리스, 스페인이 하위 10곳에 들었어요."
+      ]
+    },
+    {
+      "label": "약점",
+      "photo": "resil_b",
+      "q": "무엇이 약점이었나요?",
+      "head": "[[혼잡과 폭염]]이 약점이었어요",
+      "body": [
+        "브리핑은 성수기 혼잡, 크루즈 방문, 폭염, 기록적 산불이 지중해 여행지에 부담이라고 밝혔어요.",
+        "싱가포르와 아랍에미리트는 먼 나라 관광객 의존이 커서 항공 여행 변화에 가장 약해요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "resil_c",
+      "q": "여행지들은 어떻게 대응하나요?",
+      "head": "여행지들은 [[비수기 여행]]을 권해요",
+      "body": [
+        "여행지들은 방문세, 조기 경보 시스템, 비수기 여행 장려책으로 대응하고 있어요.",
+        "여행 시기를 고를 때 성수기 혼잡과 폭염도 함께 따져 보세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "버티는 여행지",
+      "[[다섯 가지]] 기준"
+    ],
+    "items": [
+      "세계 주요 여행지 50곳 평가",
+      "교통·관광 집중도·환경·기후·경제",
+      "지중해는 혼잡·폭염·산불에 취약"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "2026.12.8 발표, 50곳, 기후·교통·환경·경제 위험, 5개 기둥",
+      "source_url": "https://www.oxfordeconomics.com/resource/global-destination-resilience-index-2026/",
+      "quote_or_location": "'ranks the world's top 50 travel destinations'; 'five pillars: transport mix, tourism intensity, environment, climate, and macroeconomics' (08 Dec 2026)"
+    },
+    {
+      "claim": "각 기둥은 상위 8곳 중 한 곳 이상의 주된 강점",
+      "source_url": "https://www.oxfordeconomics.com/resource/global-destination-resilience-index-2026/",
+      "quote_or_location": "'Each of the five pillars is the main strength of at least one top-eight destination.'"
+    },
+    {
+      "claim": "유럽 상위10 중 6, 하위10 중 4; 튀르키예·포르투갈·그리스·스페인 하위10; 혼잡·크루즈·폭염·산불",
+      "source_url": "https://www.oxfordeconomics.com/resource/global-destination-resilience-index-2026/",
+      "quote_or_location": "'six of the ten most resilient destinations and four of the ten least resilient'; 'Turkey, Portugal, Greece, and Spain all rank in the bottom ten. Peak-season crowding, cruise traffic, extreme heat, and record wildfires are weighing on them.'"
+    },
+    {
+      "claim": "싱가포르·UAE 장거리 의존으로 항공 위험 가장 큼; 대응: 방문세·조기경보·비수기 장려",
+      "source_url": "https://www.oxfordeconomics.com/resource/global-destination-resilience-index-2026/",
+      "quote_or_location": "'Singapore and the UAE are the most exposed to costlier or less attractive air travel'; 'visitor levies, early warning systems, and incentives to travel outside peak season'"
+    },
+    {
+      "claim": "후보 원래 주제 '페루 1위'는 원문 브리핑에서 확인 불가(전체 보고서는 신청서 제출 필요) → 실지 않음",
+      "source_url": "https://www.oxfordeconomics.com/resource/global-destination-resilience-index-2026/",
+      "quote_or_location": "공개 브리핑에 국가별 순위 없음 (12-17 확인)"
+    }
+  ],
+  "id": "2026-12-22-3",
+  "date": "2026-12-22",
+  "day": 14,
+  "slot": 3,
+  "band": "저녁",
+  "publish_at": "2026-12-22T19:00:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#ESG",
+    "#여행",
+    "#해외여행",
+    "#유럽여행",
+    "#여행정보"
+  ],
+  "title_text": "여행지 회복력, 무엇으로 잴까?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
