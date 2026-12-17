@@ -135,7 +135,8 @@
     "#ESG"
   ],
   "title_text": "일본 출국세 3배, 얼마 더 낼까?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
