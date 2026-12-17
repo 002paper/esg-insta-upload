@@ -119,7 +119,8 @@
     "#여행정보"
   ],
   "title_text": "재생관광, 다음 단계일까?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
