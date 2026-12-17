@@ -133,7 +133,8 @@
     "#여행정보"
   ],
   "title_text": "여행지 회복력, 무엇으로 잴까?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }

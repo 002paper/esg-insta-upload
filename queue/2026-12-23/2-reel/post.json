@@ -15,7 +15,7 @@
   "source_folder": "queue/2026-12-23/2",
   "duration": 18.5,
   "voice": "ko-KR-SunHiNeural",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
   "id": "2026-12-23-2-reel",
   "publish_at": "2026-12-23T13:10:00+09:00",
@@ -23,5 +23,6 @@
   "slot": 2,
   "date": "2026-12-23",
   "day": 15,
-  "band": "점심"
+  "band": "점심",
+  "review_status": "user_approved"
 }
