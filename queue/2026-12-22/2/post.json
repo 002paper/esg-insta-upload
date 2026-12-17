@@ -1,0 +1,129 @@
+{
+ "topic": "싱가포르 SAF 부담금",
+ "kind": "news",
+ "region": "해외",
+ "source_url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
+ "title": [
+  "싱가포르 출발 항공권,",
+  "[[녹색연료]] 부담금?"
+ ],
+ "subtitle": "2027년 1월 출발편부터 SAF 부담금 적용",
+ "source": "출처 · 싱가포르 민간항공청 보도자료 (2025.11.10, 2026.9.3)",
+ "photos": {
+  "cover": "sgsaf_a",
+  "end": "sgsaf_d"
+ },
+ "story": [
+  {
+   "label": "시작",
+   "photo": "sgsaf_b",
+   "q": "언제부터 붙나요?",
+   "head": "이날부터 싱가포르를 [[출발하는 항공편]]에 붙어요",
+   "body": [
+    "싱가포르 민간항공청은 2026년 10월 1일부터 파는 항공권에 부담금을 매긴다고 밝혔어요.",
+    "처음 발표보다 출발 기준일이 3개월 늦춰졌어요."
+   ],
+   "num": "2027.1.1"
+  },
+  {
+   "label": "금액",
+   "photo": "sgsaf_c",
+   "q": "한국행은 얼마인가요?",
+   "head": "한국행 일반석 승객이 내는 [[부담금]]이에요",
+   "body": [
+    "한국이 속한 동북아시아는 거리별 4개 구간 중 2구간이에요.",
+    "프리미엄석은 일반석의 4배인 11.20싱가포르달러예요."
+   ],
+   "num": "S$2.80"
+  },
+  {
+   "label": "환승",
+   "photo": "sgsaf_a",
+   "q": "환승만 해도 내나요?",
+   "head": "환승만 하면 [[내지 않아요]]",
+   "body": [
+    "부담금은 싱가포르를 거쳐 가는 환승객에게는 붙지 않아요.",
+    "미주행 일반석은 10.40싱가포르달러로 가장 비싼 구간이에요."
+   ]
+  },
+  {
+   "label": "목표",
+   "photo": "sgsaf_d",
+   "q": "모은 돈은 어디에 쓰나요?",
+   "head": "2030년까지 높이려는 [[SAF 사용 비율]]이에요",
+   "body": [
+    "싱가포르는 2026년 SAF 목표를 1%로 정했어요.",
+    "부담금은 모두 SAF 기금에 모여 SAF 구매에 쓰여요."
+   ],
+   "num": "3~5%"
+  },
+  {
+   "label": "우리에게는?",
+   "photo": "sgsaf_b",
+   "q": "여행자는 무엇을 확인하면 되나요?",
+   "head": "싱가포르 여행 예산에 [[부담금]]도 넣어 두세요",
+   "body": [
+    "2027년 이후 싱가포르에서 출발하는 항공권이라면 부담금이 붙는지 확인해 보세요.",
+    "부담금은 목적지까지의 거리와 좌석 등급에 따라 달라져요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "싱가포르 출발편",
+   "[[SAF 부담금]] 확인"
+  ],
+  "items": [
+   "2027.1.1 출발편부터 적용",
+   "한국행 일반석 S$2.80",
+   "환승객은 내지 않음"
+  ]
+ },
+ "facts": [
+  {
+   "claim": "금액표(일반석/프리미엄, 4구간), 프리미엄=4배, 환승객 제외, 2026 1%·2030 3~5% 목표",
+   "source_url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+   "quote_or_location": "CAAS 2025.11.10: Band II Northeast Asia, South Asia, Australia, PNG — Economy S$2.80 / Premium S$11.20; Band I SE Asia S$1.00; Band IV Americas S$10.40; 'only apply to Origin-Destination passengers and not those transiting through Singapore'; '1% SAF uplift target for 2026, ... 3 to 5% by 2030'"
+  },
+  {
+   "claim": "2026.10.1 판매분·2027.1.1 출발편부터, 기금은 SAF 구매",
+   "source_url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
+   "quote_or_location": "CAAS 2026.9.3: tickets sold from 1 October 2026, flights departing Singapore from 1 January 2027; 'channelled to a statutory SAF Fund', 'used to purchase SAF and/or related environmental attributes'"
+  },
+  {
+   "claim": "연기(원래 2026.10.1 출발), 금액 변동 없음",
+   "source_url": "https://www.mot.gov.sg/news-resources/newsroom/review-of-implementation-timeline-for-and-quantum-of-sustainable-aviation-fuel-levy-amid-rising-fuel-prices/",
+   "quote_or_location": "MOT 2026.4.7: 'tickets and services sold from 1 October 2026, for flights departing from 1 January 2027'; 'no change to the levy quantum announced by the CAAS in November 2025'"
+  }
+ ],
+ "tag": "ESG × TOURISM",
+ "theme": "photo",
+ "style": "number",
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "2026-12-17",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ },
+ "id": "2026-12-22-2",
+ "date": "2026-12-22",
+ "day": 14,
+ "slot": 2,
+ "band": "점심",
+ "publish_at": "2026-12-22T12:10:00+09:00",
+ "cta": "A",
+ "caption_type": "long",
+ "hashtag_type": "niche",
+ "hashtags": [
+  "#SAF",
+  "#지속가능항공유",
+  "#탄소중립",
+  "#ESG관광",
+  "#ESG강의"
+ ],
+ "title_text": "싱가포르 출발 항공권, 녹색연료 부담금?",
+ "approved": false,
+ "status": "reel_source",
+ "count": 8
+}
