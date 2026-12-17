@@ -16,5 +16,12 @@
   "duration": 18.5,
   "voice": "ko-KR-SunHiNeural",
   "approved": false,
-  "status": "draft"
+  "status": "scheduled",
+  "id": "2026-12-21-2-reel",
+  "publish_at": "2026-12-21T13:10:00+09:00",
+  "cta": "A",
+  "slot": 2,
+  "date": "2026-12-21",
+  "day": 13,
+  "band": "점심"
 }
