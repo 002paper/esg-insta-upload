@@ -761,5 +761,32 @@
       "#ESG강의"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-17-3",
+    "date": "2026-12-17",
+    "day": 9,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-17T17:30:00+09:00",
+    "published_at": "2026-12-17T08:32:40+0000",
+    "media_id": "17942778264409448",
+    "permalink": "https://www.instagram.com/p/DhCwdQ0EWgE/",
+    "kind": "term",
+    "title_text": "지속가능관광, 한 문장으로?",
+    "topic": "지속가능관광 정의",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#여행",
+      "#지속가능성",
+      "#친환경",
+      "#여행정보"
+    ],
+    "count": 8
   }
 ]
