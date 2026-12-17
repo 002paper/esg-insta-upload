@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>esgtour.official 인스타 스튜디오</title>
-<meta name="dash-build" content="20261217033043">
+<meta name="dash-build" content="20261217034958">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css">
 <style>
 
@@ -363,6 +363,10 @@ body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans
   <div class="dash">
     <div>
       <div class="kpis" id="kpis"></div>
+      <div class="panel chartp" id="hQueue">
+        <div class="ph"><h2>게시 대기 목록</h2><span id="hqNote"></span><a class="btn sm" href="#queue" style="margin-left:auto">전체 보기</a></div>
+        <div class="tblbox"><table class="tbl" id="hqTbl"><thead><tr><th>게시 시각</th><th>제목</th><th>형식</th><th>상태</th></tr></thead><tbody></tbody></table></div>
+      </div>
       <div class="panel chartp">
         <div class="ph"><h2>게시물별 도달·반응</h2><span id="barsNote"></span><div class="sorts" id="barSort"><button data-s="new" aria-pressed="true">최신순</button><button data-s="reach" aria-pressed="false">도달순</button></div>
           <div class="legend"><span><i style="background:linear-gradient(90deg,#1aa8ff,#3fe0ff)"></i>도달</span><span><i style="background:linear-gradient(90deg,#b9a7ff,#ff9ecb)"></i>반응(좋아요·댓글·저장·공유)</span></div></div>
@@ -575,6 +579,17 @@ function renderQueue(){const q=S.queue;$('#qCount').textContent=q.length;$('#qSu
   const sel=q[S.qsel==null?0:S.qsel];
   monitor($('#mon2'),sel?{title:sel.title,meta:`${sel.reel?'릴스':'캐러셀'} · ${sel.at.toLocaleString('ko-KR',{month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Seoul'})} 예정`,
     video:sel.reel?sel.base+'reel.mp4':null,poster:sel.reel?sel.cover:null,slides:sel.reel?[]:sel.slides,links:[]}:null);}
+function renderHomeQueue(){const q=S.queue,tb=$('#hqTbl tbody');tb.replaceChildren();
+  const wait=q.filter(x=>!x.ok).length;$('#hqNote').textContent=`${q.length}편 대기`+(wait?` · 확인 대기 ${wait}편`:'');
+  if(!q.length){const tr=el('tr');const td=el('td','empty','게시 대기 중인 게시물이 없습니다.');td.colSpan=4;tr.append(td);tb.append(tr);return;}
+  q.slice(0,8).forEach((x,i)=>{const tr=el('tr','row qrow');
+    const w=el('td','when',x.at.toLocaleString('ko-KR',{month:'numeric',day:'numeric',weekday:'short',timeZone:'Asia/Seoul'}));w.append(el('small',null,x.at.toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Seoul'})));tr.append(w);
+    const tt=el('td','tt');tt.append(el('b',null,x.title));if(x.topic)tt.append(el('span',null,x.topic));tr.append(tt);
+    const f=el('td');f.append(el('span','st '+(x.reel?'reel':'car'),x.reel?'릴스':'캐러셀'));tr.append(f);
+    const s=el('td');s.append(el('span','st '+(x.ok?'ok':'wait'),x.ok?'확인 완료':'확인 대기'));tr.append(s);
+    tr.onclick=()=>monitor($('#mon'),{title:x.title,meta:`${x.reel?'릴스':'캐러셀'} · ${x.at.toLocaleString('ko-KR',{month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Seoul'})} 예정`,video:x.reel?x.base+'reel.mp4':null,poster:x.reel?x.cover:null,slides:x.reel?[]:x.slides,links:[]});
+    tb.append(tr);});
+  if(q.length>8){const tr=el('tr');const td=el('td','empty',`외 ${q.length-8}편은 게시 예약 메뉴에서 볼 수 있어요.`);td.colSpan=4;tr.append(td);tb.append(tr);}}
 function tick(){const n=S.queue[0];if(!n){$('#qClock').textContent='--:--';return;}let s=Math.max(0,Math.floor((n.at-Date.now())/1000));
   const h=Math.floor(s/3600),m=Math.floor(s%3600/60),ss=s%60;$('#qClock').textContent=(h?h+'시간 ':'')+String(m).padStart(2,'0')+'분 '+String(ss).padStart(2,'0')+'초';}
 setInterval(tick,1000);
@@ -654,7 +669,7 @@ function renderPick(){const A=$('#pickArea');A.replaceChildren();const c=S.cands
     catch(e){go.disabled=false;go.textContent='선택 확정하고 게시 예약';toast(String(e.message||e));}};}
 
 /* ---------- wiring ---------- */
-function renderAll(){renderHome();renderQueue();renderInsights();renderAnalysis();renderPick();tick();}
+function renderAll(){renderHome();renderQueue();renderHomeQueue();renderInsights();renderAnalysis();renderPick();tick();}
 $('#period').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.period=+b.dataset.d;$$('#period button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderHome();};
 $('#barSort').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.sort=b.dataset.s;$$('#barSort button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderHome();};
 $$('[data-sync]').forEach(b=>b.onclick=()=>{loadAll().then(()=>toast('최신 데이터로 새로고침했어요.'));});
