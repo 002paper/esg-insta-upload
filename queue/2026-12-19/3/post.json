@@ -1,0 +1,137 @@
+{
+  "topic": "바르셀로나 숙박세 시 할증 인상",
+  "kind": "news",
+  "source_url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+  "title": [
+    "바르셀로나 숙박,",
+    "[[세금]] 또 오를까?"
+  ],
+  "subtitle": "시 할증, 2027년 4월부터 하루 6유로",
+  "source": "출처 · 바르셀로나시 조례 2.2, 바르셀로나주 관보 (2026.2.2)",
+  "photos": {
+    "cover": "bcn_a",
+    "end": "bcn_d"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "bcn_b",
+      "q": "무엇이 오르나요?",
+      "head": "2027년 4월부터 붙는 [[시 할증]]이에요",
+      "body": [
+        "바르셀로나시는 카탈루냐 관광 숙박세에 시 할증을 따로 붙여요.",
+        "2027년 4월 1일부터 이 할증이 숙박 하루마다 6유로가 돼요."
+      ],
+      "num": "6유로"
+    },
+    {
+      "label": "얼마나?",
+      "photo": "bcn_c",
+      "q": "앞으로 얼마나 오르나요?",
+      "head": "할증은 해마다 [[1유로씩]] 올라요",
+      "body": [
+        "2026년 4월부터 5유로, 2027년 4월부터 6유로, 2028년 4월부터 7유로예요.",
+        "조례가 정한 최종 금액은 8유로예요."
+      ],
+      "num": "5→6→7"
+    },
+    {
+      "label": "누가?",
+      "photo": "bcn_a",
+      "q": "누가 내나요?",
+      "head": "호텔·관광 숙소·[[크루즈]] 손님 모두 내요",
+      "body": [
+        "조례는 호텔 등급, 관광용 주택, 캠핑장, 크루즈선 모두에 할증을 매겨요."
+      ]
+    },
+    {
+      "label": "언제 정했나?",
+      "photo": "bcn_d",
+      "q": "언제 확정됐나요?",
+      "head": "시의회가 [[최종 승인]]한 날이에요",
+      "body": [
+        "바르셀로나 시의회가 2026년 1월 30일 조례를 확정했어요.",
+        "조례는 2026년 2월 2일 바르셀로나주 관보에 실렸어요."
+      ],
+      "num": "2026.1.30"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "bcn_b",
+      "q": "여행자는 무엇을 확인해야 하나요?",
+      "head": "카탈루냐 관광세에 [[더해]] 내요",
+      "body": [
+        "이 할증은 카탈루냐 관광 숙박세 위에 따로 붙는 시 세금이에요.",
+        "숙소를 예약할 때 세금이 요금에 포함됐는지 확인하세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "바르셀로나 시 할증",
+      "[[하루 6유로]]"
+    ],
+    "items": [
+      "2027년 4월 1일부터 숙박 하루마다 6유로",
+      "해마다 1유로씩, 최종 8유로",
+      "호텔·관광 숙소·크루즈 손님 모두"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "조례 2.2 관광 숙박세 할증, 시의회 2026.1.30 확정, 관보 2026.2.2",
+      "source_url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+      "quote_or_location": "BOPB 2026.2.2, CVE 202610021075"
+    },
+    {
+      "claim": "경과 규정: 2026.4.1~ 5유로, 2027.4.1~ 6유로, 2028.4.1~ 7유로",
+      "source_url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+      "quote_or_location": "Disposició transitòria"
+    },
+    {
+      "claim": "최종 요율 8유로(모든 숙소 유형·크루즈)",
+      "source_url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+      "quote_or_location": "article 2.2 tarifa 8,00 €"
+    },
+    {
+      "claim": "부과 단위: 숙박(estada) 하루 단위",
+      "source_url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+      "quote_or_location": "el nombre d'estades per l'import establert / per dies o fraccions"
+    },
+    {
+      "claim": "후보 뉴스의 '스페인 2027 규제 강화'는 원문 확인 가능한 바르셀로나 할증으로 좁힘",
+      "source_url": "",
+      "quote_or_location": ""
+    }
+  ],
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "id": "2026-12-19-3",
+  "date": "2026-12-19",
+  "day": 11,
+  "slot": 3,
+  "band": "저녁",
+  "publish_at": "2026-12-19T21:30:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#관광세",
+    "#오버투어리즘",
+    "#바르셀로나여행",
+    "#지속가능관광",
+    "#ESG강의"
+  ],
+  "title_text": "바르셀로나 숙박, 세금 또 오를까?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}

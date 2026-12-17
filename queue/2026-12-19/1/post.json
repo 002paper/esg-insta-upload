@@ -1,0 +1,126 @@
+{
+  "topic": "책임관광 정의",
+  "kind": "term",
+  "source_url": "https://gdrc.org/uem/eco-tour/cape-town-delcaration.html",
+  "title": [
+    "책임관광,",
+    "[[누가]] 책임질까?"
+  ],
+  "subtitle": "2002년 케이프타운 선언이 말하는 책임관광",
+  "source": "출처 · 케이프타운 책임관광 선언 (2002.8)",
+  "photos": {
+    "cover": "resp_a",
+    "end": "resp_d"
+  },
+  "story": [
+    {
+      "label": "무슨 선언?",
+      "photo": "resp_b",
+      "q": "책임관광은 어디서 나왔나요?",
+      "head": "케이프타운에서 [[책임관광 선언]]이 나왔어요",
+      "body": [
+        "2002년 8월 남아공 케이프타운에서 20개 나라 참가자들이 선언을 채택했어요.",
+        "선언은 사람이 살기 좋고 여행하기 좋은 곳을 만들자고 해요."
+      ],
+      "num": "2002년"
+    },
+    {
+      "label": "특징 1",
+      "photo": "resp_c",
+      "q": "무엇을 줄이고 무엇을 늘리나요?",
+      "head": "나쁜 영향은 줄이고 [[주민 소득]]은 늘려요",
+      "body": [
+        "책임관광은 경제·환경·사회에 미치는 나쁜 영향을 줄여요.",
+        "지역 주민에게 더 많은 소득과 더 나은 일자리를 줘요."
+      ]
+    },
+    {
+      "label": "특징 2",
+      "photo": "resp_a",
+      "q": "주민은 어떤 역할을 하나요?",
+      "head": "주민이 [[결정에 참여]]해요",
+      "body": [
+        "주민은 자기 삶에 영향을 주는 관광 결정에 함께해요.",
+        "책임관광은 자연과 문화유산을 지키는 데도 힘을 보태요."
+      ]
+    },
+    {
+      "label": "특징 3",
+      "photo": "resp_d",
+      "q": "여행자에게는 무엇이 달라지나요?",
+      "head": "누구나 [[함께]] 여행할 수 있어요",
+      "body": [
+        "책임관광은 장애가 있는 사람도 여행할 수 있게 해요.",
+        "지역 문화를 존중하고 주민과 깊이 교류하는 경험을 줘요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "resp_b",
+      "q": "책임은 누구에게 있나요?",
+      "head": "책임은 [[모두]]에게 있어요",
+      "body": [
+        "선언은 정부, 기업, 지역 주민 모두에게 행동을 요청해요.",
+        "여행자는 지역 가게를 이용하고 문화를 존중하는 것부터 시작할 수 있어요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "살기 좋은 곳이",
+      "[[여행하기 좋은]] 곳"
+    ],
+    "items": [
+      "나쁜 영향 줄이고 주민 소득·일자리 늘리기",
+      "주민이 관광 결정에 참여",
+      "장애인도 여행할 수 있게, 지역 문화 존중"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "2002년 8월 케이프타운에서 채택, 20개국",
+      "source_url": "https://gdrc.org/uem/eco-tour/cape-town-delcaration.html",
+      "quote_or_location": "Cape Town, August 2002; 20 countries"
+    },
+    {
+      "claim": "better places for people to live in and for people to visit",
+      "source_url": "https://gdrc.org/uem/eco-tour/cape-town-delcaration.html",
+      "quote_or_location": "declaration text"
+    },
+    {
+      "claim": "특징 7가지(나쁜 영향 최소화, 주민 소득·일자리, 결정 참여, 자연·문화유산 보전, 의미 있는 교류, 장애인 접근, 문화 존중)",
+      "source_url": "https://gdrc.org/uem/eco-tour/cape-town-delcaration.html",
+      "quote_or_location": "Responsible Tourism characteristics"
+    }
+  ],
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "id": "2026-12-19-1",
+  "date": "2026-12-19",
+  "day": 11,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2026-12-19T07:30:00+09:00",
+  "cta": "B",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#책임관광",
+    "#책임여행",
+    "#지속가능관광",
+    "#ESG용어",
+    "#ESG강의"
+  ],
+  "title_text": "책임관광, 누가 책임질까?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
