@@ -177,3 +177,4 @@ euent_b.jpg https://unsplash.com/photos/0QUf_a6ggHE (Unsplash License)
 euent_c.jpg https://unsplash.com/photos/WuD-H9IQnfg (Unsplash License)
 euent_d.jpg https://unsplash.com/photos/21UdVhT6YwI (Unsplash License)
 blog_saf_thumb.jpg https://unsplash.com/photos/r1sVib5QYU4 (Unsplash License) [네이버 블로그 01 SAF 썸네일, Unleashed Agency]
+blog_ees_thumb.jpg https://unsplash.com/photos/e1RI3wRelqM (Unsplash License) [네이버 블로그 02 EES·ETIAS 썸네일, Daniel Schludi]
