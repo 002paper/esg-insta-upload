@@ -15,10 +15,11 @@
   "source_folder": "queue/2026-12-17/2",
   "duration": 19.5,
   "voice": "ko-KR-SunHiNeural",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
   "id": "2026-12-17-2-reel",
   "publish_at": "2026-12-17T13:10:00+09:00",
   "cta": "A",
-  "slot": 2
+  "slot": 2,
+  "review_status": "user_approved"
 }

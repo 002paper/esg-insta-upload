@@ -135,7 +135,8 @@
     "#여행정보"
   ],
   "title_text": "지속가능관광, 한 문장으로?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
