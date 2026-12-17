@@ -122,7 +122,8 @@
     "#ESG강의"
   ],
   "title_text": "생물다양성, 여행과 무슨 상관?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }

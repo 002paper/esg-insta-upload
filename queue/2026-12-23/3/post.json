@@ -128,7 +128,8 @@
     "#ESG강의"
   ],
   "title_text": "유럽 여행, 입국이 달라져요",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
