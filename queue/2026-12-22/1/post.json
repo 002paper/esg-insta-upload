@@ -1,0 +1,125 @@
+{
+  "topic": "재생관광 정의",
+  "kind": "term",
+  "source_url": "https://transition-pathways.europa.eu/tourism/articles/sustainability-regeneration-rethinking-destination-management-europe",
+  "title": [
+    "재생관광,",
+    "[[다음 단계]]일까?"
+  ],
+  "subtitle": "EU 관광 플랫폼이 설명한 재생관광",
+  "source": "출처 · EU 관광 전환 플랫폼(EU 집행위원회) 기사 (2025.9.2)",
+  "photos": {
+    "cover": "regen_a",
+    "end": "regen_d"
+  },
+  "story": [
+    {
+      "label": "정의",
+      "photo": "regen_b",
+      "q": "재생관광은 무엇인가요?",
+      "head": "지속가능관광을 [[넓힌]] 관광이에요",
+      "body": [
+        "EU 관광 플랫폼은 재생관광을 가치 중심으로 지속가능관광을 넓힌 것이라고 설명해요.",
+        "관광으로 생태계 건강, 문화의 활력, 사회적 형평을 높이는 것이 목표예요."
+      ]
+    },
+    {
+      "label": "차이",
+      "photo": "regen_c",
+      "q": "지속가능관광과 무엇이 다른가요?",
+      "head": "줄이기에 [[되살리기]]를 더해요",
+      "body": [
+        "재생관광은 효율과 영향 줄이기를 그대로 두고 복원, 호혜, 공동체의 행복을 더해요.",
+        "지속가능관광을 대체하는 것이 아니라 넓히는 거예요."
+      ]
+    },
+    {
+      "label": "사례 1",
+      "photo": "regen_a",
+      "q": "어디서 하고 있나요?",
+      "head": "암스테르담은 [[도넛 경제]]를 관광에 써요",
+      "body": [
+        "암스테르담은 도넛 경제 이론을 관광 정책에 적용하고 있어요.",
+        "EU 관광 플랫폼이 소개한 사례예요."
+      ]
+    },
+    {
+      "label": "사례 2",
+      "photo": "regen_d",
+      "q": "다른 사례도 있나요?",
+      "head": "이탄 채굴지가 [[걷는 길]]이 됐어요",
+      "body": [
+        "아일랜드의 옛 이탄 채굴 지역에는 자전거길과 걷기 길이 생겼어요.",
+        "습지 복원도 함께 이루어지고 있어요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "regen_b",
+      "q": "여행자는 무엇을 할 수 있나요?",
+      "head": "여행지를 [[더 좋게]] 남기는 여행이에요",
+      "body": [
+        "재생관광은 덜 해치는 데서 나아가 지역을 되살리는 데 초점을 둬요.",
+        "여행지에서 복원 활동이나 주민 사업에 참여하는 것도 방법이에요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "줄이기에서",
+      "[[되살리기]]로"
+    ],
+    "items": [
+      "지속가능관광을 넓힌 개념",
+      "복원·호혜·공동체 행복을 더함",
+      "사례: 암스테르담, 아일랜드"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "정의·목표",
+      "source_url": "https://transition-pathways.europa.eu/tourism/articles/sustainability-regeneration-rethinking-destination-management-europe",
+      "quote_or_location": "Regenerative tourism is a values-driven extension of sustainable tourism ... improve ecological health, cultural vitality, and social equity (2025.9.2, EU Tourism Platform / DG MOVE)"
+    },
+    {
+      "claim": "차이: 복원·호혜·공동체 행복 추가, 대체 아닌 확장",
+      "source_url": "https://transition-pathways.europa.eu/tourism/articles/sustainability-regeneration-rethinking-destination-management-europe",
+      "quote_or_location": "retain efficiency and impact reduction, add restoration, reciprocity, community well-being; extending, not replacing"
+    },
+    {
+      "claim": "암스테르담 도넛 경제, 아일랜드 이탄지 자전거·걷기 길·습지 복원",
+      "source_url": "https://transition-pathways.europa.eu/tourism/articles/sustainability-regeneration-rethinking-destination-management-europe",
+      "quote_or_location": "Amsterdam applies Doughnut Economics to tourism policy; Ireland former peat-cutting areas cycling/walking networks and wetland restoration"
+    }
+  ],
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-17",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "id": "2026-12-22-1",
+  "date": "2026-12-22",
+  "day": 14,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2026-12-22T08:30:00+09:00",
+  "cta": "B",
+  "caption_type": "long",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#ESG",
+    "#여행",
+    "#지속가능성",
+    "#친환경",
+    "#여행정보"
+  ],
+  "title_text": "재생관광, 다음 단계일까?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
