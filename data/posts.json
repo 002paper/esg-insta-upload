@@ -815,5 +815,32 @@
       "#ESG"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-18-1",
+    "date": "2026-12-18",
+    "day": 10,
+    "slot": 1,
+    "band": "아침",
+    "publish_at": "2026-12-18T08:30:00+09:00",
+    "published_at": "2026-12-17T23:32:50+0000",
+    "media_id": "17981729565150758",
+    "permalink": "https://www.instagram.com/p/DhEXdiAjWX0/",
+    "kind": "term",
+    "title_text": "둘 다 친환경 여행, 뭐가 다를까?",
+    "topic": "생태관광과 지속가능관광 차이",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#여행",
+      "#지속가능성",
+      "#친환경",
+      "#여행정보"
+    ],
+    "count": 8
   }
 ]
