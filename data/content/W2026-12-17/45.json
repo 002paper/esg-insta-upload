@@ -1,0 +1,128 @@
+{
+ "topic": "오버투어리즘 정의",
+ "kind": "term",
+ "source_url": "https://www.e-unwto.org/doi/book/10.18111/9789284419999",
+ "title": [
+  "오버투어리즘,",
+  "[[정확히]] 뭘까?"
+ ],
+ "subtitle": "UN Tourism 2018년 보고서의 정의",
+ "source": "출처 · UN Tourism, Overtourism? 보고서 (2018.9)",
+ "photos": {
+  "cover": "overt_a",
+  "end": "overt_d"
+ },
+ "story": [
+  {
+   "label": "정의",
+   "photo": "overt_b",
+   "q": "UN Tourism은 어떻게 정의하나요?",
+   "head": "관광이 [[삶의 질]]을 지나치게 떨어뜨리는 상태",
+   "body": [
+    "관광이 주민이 느끼는 삶의 질이나 방문객의 경험을 지나치게 나쁘게 만드는 영향이에요.",
+    "UN Tourism이 2018년 보고서에 쓴 정의예요(번역)."
+   ],
+   "quote": true
+  },
+  {
+   "label": "기준",
+   "photo": "overt_c",
+   "q": "관광객이 몇 명이면 과잉인가요?",
+   "head": "정의의 기준은 [[숫자]]가 아니라 영향이에요",
+   "body": [
+    "정의에는 관광객이 몇 명이면 과잉이라는 숫자가 없어요.",
+    "주민과 방문객이 느끼는 삶과 경험의 질이 기준이에요."
+   ]
+  },
+  {
+   "label": "조사",
+   "photo": "overt_a",
+   "q": "보고서는 무엇을 조사했나요?",
+   "head": "유럽 도시 주민의 [[생각]]을 조사했어요",
+   "body": [
+    "보고서는 암스테르담, 바르셀로나 등 유럽 8개 도시 주민의 인식을 분석했어요."
+   ],
+   "num": "8개 도시"
+  },
+  {
+   "label": "해법",
+   "photo": "overt_d",
+   "q": "어떤 해법을 내놓았나요?",
+   "head": "보고서가 내놓은 [[관리 전략]]의 수예요",
+   "body": [
+    "보고서는 11가지 전략과 68가지 실행 방안을 제시했어요.",
+    "지역이 감당할 수 있는 한계를 지키는 계획을 강조했어요."
+   ],
+   "num": "11가지"
+  },
+  {
+   "label": "우리에게는?",
+   "photo": "overt_b",
+   "q": "여행자는 무엇을 할 수 있나요?",
+   "head": "여행자도 [[분산]]에 힘을 보탤 수 있어요",
+   "body": [
+    "사람이 몰리는 시간과 장소를 피하면 주민의 부담을 덜 수 있어요.",
+    "유명 명소 대신 주변 지역을 찾아보는 것도 방법이에요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "숫자가 아닌",
+   "[[삶의 질]] 문제"
+  ],
+  "items": [
+   "정의: 주민 삶의 질·방문객 경험을 지나치게 해치는 관광",
+   "유럽 8개 도시 주민 인식 분석",
+   "해법: 11가지 전략, 68가지 실행 방안"
+  ]
+ },
+ "caption_short": "오버투어리즘, 정확히 무슨 뜻일까요? 🏙️\nUN Tourism은 관광객 수가 아니라 삶의 질로 정의해요.",
+ "caption_long": "오버투어리즘, 정확히 무슨 뜻일까요? 🏙️\n\nUN Tourism은 2018년 보고서에서 오버투어리즘을 관광이 여행지나 그 일부에서 주민이 느끼는 삶의 질이나 방문객의 경험을 지나치게 나쁘게 만드는 영향이라고 정의했어요(번역).\n\n• 기준: 관광객 숫자가 아니라 주민과 방문객이 느끼는 질\n• 조사: 암스테르담, 바르셀로나 등 유럽 8개 도시 주민 인식 분석\n• 해법: 11가지 전략과 68가지 실행 방안\n• 강조점: 지역이 감당할 수 있는 한계를 지키는 계획\n\n정의의 기준은 관광객 수가 아니라 주민과 방문객이 느끼는 삶과 경험의 질이에요. 여행자도 붐비는 시간과 장소를 피하는 것으로 힘을 보탤 수 있어요.\n\n출처: UN Tourism 외, Overtourism? Understanding and Managing Urban Tourism Growth beyond Perceptions(2018.9)\n\n여러분은 여행지에서 너무 붐벼서 불편했던 적이 있나요? 예/아니오로 답해 주세요 👇",
+ "hashtags_broad": [
+  "#ESG",
+  "#여행",
+  "#지속가능성",
+  "#친환경",
+  "#여행정보"
+ ],
+ "hashtags_niche": [
+  "#오버투어리즘",
+  "#과잉관광",
+  "#지속가능관광",
+  "#ESG용어",
+  "#ESG강의"
+ ],
+ "facts": [
+  {
+   "claim": "정의: the impact of tourism on a destination, or parts thereof, that excessively influences perceived quality of life of citizens and/or quality of visitors experiences in a negative way (UNWTO 2018, p.6)",
+   "source_url": "https://futurium.ec.europa.eu/system/files/2022-04/20220406_compendium.pdf",
+   "quote_or_location": "EU 집행위 Compendium p.13이 UNWTO 2018 p.6 인용 (보고서 PDF 직접 열람은 사이트 차단)"
+  },
+  {
+   "claim": "8개 유럽 도시(암스테르담·바르셀로나·베를린·코펜하겐·리스본·뮌헨·잘츠부르크·탈린) 주민 인식",
+   "source_url": "https://www.untourism.int/global/press-release/2018-09-17/new-unwto-report-helps-cities-manage-impact-tourism",
+   "quote_or_location": "UN Tourism 보도자료 2018.9.17"
+  },
+  {
+   "claim": "11가지 전략, 68가지 방안",
+   "source_url": "https://www.untourism.int/global/press-release/2018-09-17/new-unwto-report-helps-cities-manage-impact-tourism",
+   "quote_or_location": "eleven strategies and 68 measures"
+  },
+  {
+   "claim": "수용 한계를 지키는 계획 강조",
+   "source_url": "https://www.untourism.int/global/press-release/2018-09-17/new-unwto-report-helps-cities-manage-impact-tourism",
+   "quote_or_location": "planning that respects destination capacity limits"
+  }
+ ],
+ "tag": "ESG × TOURISM",
+ "theme": "photo",
+ "style": "number",
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ }
+}
