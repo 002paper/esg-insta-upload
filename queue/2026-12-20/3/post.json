@@ -120,7 +120,8 @@
     "#ESG강의"
   ],
   "title_text": "공정관광, 여행비는 어디로?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
