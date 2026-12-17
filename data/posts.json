@@ -734,5 +734,32 @@
       "#ESG강의"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-17-2-reel",
+    "date": null,
+    "day": null,
+    "slot": 2,
+    "band": null,
+    "publish_at": "2026-12-17T13:10:00+09:00",
+    "published_at": "2026-12-17T04:22:43+0000",
+    "media_id": "18148348688502565",
+    "permalink": "https://www.instagram.com/reel/DhCTzTdio_7/",
+    "kind": "reel",
+    "title_text": "비행기 대신 침대 열차 탈까?",
+    "topic": "함부르크-뮌헨 야간열차",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#야간열차",
+      "#슬로우트래블",
+      "#저탄소여행",
+      "#지속가능관광",
+      "#ESG강의"
+    ],
+    "count": null
   }
 ]

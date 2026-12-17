@@ -16,10 +16,13 @@
   "duration": 19.5,
   "voice": "ko-KR-SunHiNeural",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "id": "2026-12-17-2-reel",
   "publish_at": "2026-12-17T13:10:00+09:00",
   "cta": "A",
   "slot": 2,
-  "review_status": "user_approved"
+  "review_status": "user_approved",
+  "media_id": "18148348688502565",
+  "permalink": "https://www.instagram.com/reel/DhCTzTdio_7/",
+  "published_at": "2026-12-17T04:22:43+0000"
 }
