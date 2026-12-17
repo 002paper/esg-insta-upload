@@ -788,5 +788,32 @@
       "#여행정보"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-17-4",
+    "date": "2026-12-17",
+    "day": 9,
+    "slot": 4,
+    "band": "아침",
+    "publish_at": "2026-12-17T19:00:00+09:00",
+    "published_at": "2026-12-17T10:02:40+0000",
+    "media_id": "18113157635349866",
+    "permalink": "https://www.instagram.com/p/DhC6wi8DNW2/",
+    "kind": "news",
+    "title_text": "겨울 산행, 몇 시까지 오를까?",
+    "topic": "국립공원 겨울 입산시간",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#국립공원",
+      "#등산",
+      "#겨울산행",
+      "#국내여행",
+      "#ESG"
+    ],
+    "count": 8
   }
 ]
