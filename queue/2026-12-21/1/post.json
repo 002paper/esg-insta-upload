@@ -1,0 +1,137 @@
+{
+  "topic": "GSTC 기준",
+  "kind": "term",
+  "source_url": "https://www.gstc.org/gstc-criteria/",
+  "title": [
+    "GSTC 기준,",
+    "[[무엇을]] 볼까?"
+  ],
+  "subtitle": "세계 지속가능관광 기준의 4개 축",
+  "source": "출처 · GSTC, GSTC Standards 안내 (2026.12 확인)",
+  "photos": {
+    "cover": "gstc_a",
+    "end": "gstc_d"
+  },
+  "story": [
+    {
+      "label": "정의",
+      "photo": "gstc_b",
+      "q": "GSTC 기준은 무엇인가요?",
+      "head": "여행·관광의 [[세계 기준]]으로 쓰여요",
+      "body": [
+        "GSTC 기준은 여행·관광 지속가능성의 세계 기준으로 쓰여요.",
+        "예전 이름은 GSTC Criteria이고, 지금은 GSTC Standards라고 불러요."
+      ]
+    },
+    {
+      "label": "4개 축",
+      "photo": "gstc_c",
+      "q": "기준은 어떻게 나뉘나요?",
+      "head": "기준을 나누는 [[큰 틀]]이에요",
+      "body": [
+        "지속가능한 관리, 사회경제적 영향, 문화적 영향, 환경적 영향으로 나뉘어요.",
+        "환경에는 자원 사용, 오염 줄이기, 생물다양성 보전이 들어가요."
+      ],
+      "num": "4개 축"
+    },
+    {
+      "label": "최소 기준",
+      "photo": "gstc_a",
+      "q": "높은 목표인가요?",
+      "head": "기준은 [[최대가 아니라 최소]]예요",
+      "body": [
+        "GSTC는 이 기준이 기업·정부·여행지가 이뤄야 할 최소라고 밝혔어요.",
+        "지역 사정에 맞게 기준을 더할 수도 있어요."
+      ]
+    },
+    {
+      "label": "종류",
+      "photo": "gstc_d",
+      "q": "누구에게 쓰이나요?",
+      "head": "대상별로 나뉜 [[기준의 종류]]예요",
+      "body": [
+        "여행지, 호텔, 여행사, MICE, 관광명소, 식음료 기준이 따로 있어요.",
+        "관광명소 기준은 테마파크, 박물관, 국립공원 등에 쓰여요."
+      ],
+      "num": "6가지"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "gstc_b",
+      "q": "여행자는 어떻게 활용하나요?",
+      "head": "인증을 볼 때 [[기준]]을 떠올려 보세요",
+      "body": [
+        "GSTC 기준은 인증의 바탕으로도 쓰여요.",
+        "숙소의 친환경 인증이 어떤 기준을 따르는지 확인해 보세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "여행지를 재는",
+      "[[세계 공통]] 잣대"
+    ],
+    "items": [
+      "4개 축: 관리·사회경제·문화·환경",
+      "최대가 아닌 최소 기준",
+      "여행지·호텔·여행사 등 6가지 기준"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "세계 기준, 예전 이름 Criteria",
+      "source_url": "https://www.gstc.org/gstc-criteria/",
+      "quote_or_location": "The GSTC Standards (known previously as GSTC Criteria) serve as the global standards for sustainability in travel and tourism."
+    },
+    {
+      "claim": "4개 축과 환경 세부",
+      "source_url": "https://www.gstc.org/gstc-criteria/",
+      "quote_or_location": "Sustainable management / Socioeconomic impacts / Cultural impacts / Environmental impacts (including consumption of resources, reducing pollution, and conserving biodiversity and landscapes)"
+    },
+    {
+      "claim": "최소 기준, 지역 사정에 맞게 보완",
+      "source_url": "https://www.gstc.org/gstc-criteria/",
+      "quote_or_location": "The Standards are the minimum, not the maximum ... designed to be adapted to local conditions and supplemented by additional criteria"
+    },
+    {
+      "claim": "용도: 교육·정책·평가·인증의 바탕",
+      "source_url": "https://www.gstc.org/gstc-criteria/",
+      "quote_or_location": "education and awareness-raising, policy-making ..., measurement and evaluation, and as a basis for certification"
+    },
+    {
+      "claim": "기준 종류 6가지, 관광명소 예시",
+      "source_url": "https://www.gstc.org/gstc-criteria/gstc-destination-criteria/",
+      "quote_or_location": "Destination, Hotel, Tour Operator, MICE, Attraction (theme parks, museums, and national parks), Food and Beverage Standard"
+    }
+  ],
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-17",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "id": "2026-12-21-1",
+  "date": "2026-12-21",
+  "day": 13,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2026-12-21T07:30:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "broad",
+  "hashtags": [
+    "#ESG",
+    "#여행",
+    "#지속가능성",
+    "#친환경",
+    "#여행정보"
+  ],
+  "title_text": "GSTC 기준, 무엇을 볼까?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
