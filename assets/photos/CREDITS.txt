@@ -176,3 +176,4 @@ euent_a.jpg https://unsplash.com/photos/LlPsdNGerxQ (Unsplash License)
 euent_b.jpg https://unsplash.com/photos/0QUf_a6ggHE (Unsplash License)
 euent_c.jpg https://unsplash.com/photos/WuD-H9IQnfg (Unsplash License)
 euent_d.jpg https://unsplash.com/photos/21UdVhT6YwI (Unsplash License)
+blog_saf_thumb.jpg https://unsplash.com/photos/r1sVib5QYU4 (Unsplash License) [네이버 블로그 01 SAF 썸네일, Unleashed Agency]
