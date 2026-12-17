@@ -77,8 +77,8 @@
    "value": "21:30",
    "label": "21:30",
    "n": 2,
-   "avg_score": 6.63,
-   "avg_reach": 17.5,
+   "avg_score": 6.54,
+   "avg_reach": 18.0,
    "avg_profile_visits": 0.0
   },
   {
@@ -119,8 +119,8 @@
    "value": null,
    "label": null,
    "n": 7,
-   "avg_score": 6.91,
-   "avg_reach": 62.7,
+   "avg_score": 6.88,
+   "avg_reach": 62.9,
    "avg_profile_visits": 0.0
   }
  ],
@@ -129,8 +129,8 @@
    "value": "photo",
    "label": "photo",
    "n": 24,
-   "avg_score": 33.57,
-   "avg_reach": 27.5,
+   "avg_score": 33.56,
+   "avg_reach": 27.6,
    "avg_profile_visits": 0.12
   }
  ],
@@ -139,8 +139,8 @@
    "value": "number",
    "label": "숫자 카드형",
    "n": 24,
-   "avg_score": 33.57,
-   "avg_reach": 27.5,
+   "avg_score": 33.56,
+   "avg_reach": 27.6,
    "avg_profile_visits": 0.12
   }
  ],
@@ -149,8 +149,8 @@
    "value": "photo+number",
    "label": "photo+number",
    "n": 24,
-   "avg_score": 33.57,
-   "avg_reach": 27.5,
+   "avg_score": 33.56,
+   "avg_reach": 27.6,
    "avg_profile_visits": 0.12
   }
  ],
@@ -159,8 +159,8 @@
    "value": "A",
    "label": "CTA A(강의 필요?)",
    "n": 13,
-   "avg_score": 40.28,
-   "avg_reach": 17.4,
+   "avg_score": 40.26,
+   "avg_reach": 17.5,
    "avg_profile_visits": 0.15
   },
   {
@@ -201,8 +201,8 @@
    "value": null,
    "label": null,
    "n": 8,
-   "avg_score": 6.15,
-   "avg_reach": 69.2,
+   "avg_score": 6.13,
+   "avg_reach": 69.4,
    "avg_profile_visits": 0.0
   }
  ],
@@ -227,8 +227,8 @@
    "value": null,
    "label": null,
    "n": 8,
-   "avg_score": 6.15,
-   "avg_reach": 69.2,
+   "avg_score": 6.13,
+   "avg_reach": 69.4,
    "avg_profile_visits": 0.0
   }
  ],
