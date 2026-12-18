@@ -22,20 +22,21 @@ DEFAULT_TAGS = {
 }
 
 
-BRAND_TAGS = ['#ESG강의', '#ESG투어']  # 매 게시물 고정(강의 문의 + 계정 고유 태그)
-BIG_TAGS = {'#ESG', '#여행', '#해외여행', '#국내여행', '#여행정보', '#친환경', '#지속가능성', '#환경',
-            '#자연', '#호텔', '#유럽여행', '#일본여행', '#기후위기', '#ESG용어'}
+HASHTAGS = json.load(open(os.path.join(ROOT, 'data', 'hashtags.json'), encoding='utf-8'))
+FIXED_TAGS = HASHTAGS['fixed']  # 매 게시물 고정
 
 
 def niche_tags(cands):
-    """주제 니치 태그 3개 + 고정 태그 2개 = 5개(인스타 게시물당 최대 5개)."""
-    topic = [t for t in cands if t not in BIG_TAGS and t not in BRAND_TAGS]
-    for t in DEFAULT_TAGS['niche']:
+    """12-18 사용자 기준: 검색량 있는 태그만(data/hashtags.json ok 목록, 게시물 1천~10만).
+    주제 태그 3개 + 고정 2개 = 5개. 목록에 없는 태그는 쓰지 않는다(새 태그는 먼저 게시물 수를 확인해 ok 에 추가)."""
+    ok = {'#' + t for t in HASHTAGS['ok']}
+    topic = [t for t in cands if t in ok and t not in FIXED_TAGS]
+    for t in ['#친환경여행', '#착한여행', '#녹색여행', '#에코투어']:
         if len(topic) >= 3:
             break
-        if t not in topic and t not in BRAND_TAGS:
+        if t not in topic:
             topic.append(t)
-    return topic[:3] + BRAND_TAGS
+    return topic[:3] + FIXED_TAGS
 
 
 def plan_slot(date, slot):
