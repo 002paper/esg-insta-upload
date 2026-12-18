@@ -117,13 +117,13 @@
   "publish_at": "2026-12-19T13:10:00+09:00",
   "cta": "B",
   "caption_type": "long",
-  "hashtag_type": "broad",
+  "hashtag_type": "niche",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#지속가능성",
-    "#친환경",
-    "#여행정보"
+    "#오버투어리즘",
+    "#과잉관광",
+    "#지속가능관광",
+    "#ESG강의",
+    "#ESG투어"
   ],
   "title_text": "오버투어리즘, 정확히 뭘까?",
   "approved": false,

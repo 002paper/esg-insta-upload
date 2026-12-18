@@ -18,8 +18,24 @@ CTA_LINE = {
 }
 DEFAULT_TAGS = {
     'broad': ['#ESG', '#지속가능성', '#친환경', '#여행', '#환경'],
-    'niche': ['#지속가능관광', '#ESG경영', '#그린투어리즘', '#친환경여행', '#ESG강의'],
+    'niche': ['#지속가능관광', '#ESG관광', '#책임여행', '#친환경여행', '#ESG강의'],
 }
+
+
+BRAND_TAGS = ['#ESG강의', '#ESG투어']  # 매 게시물 고정(강의 문의 + 계정 고유 태그)
+BIG_TAGS = {'#ESG', '#여행', '#해외여행', '#국내여행', '#여행정보', '#친환경', '#지속가능성', '#환경',
+            '#자연', '#호텔', '#유럽여행', '#일본여행', '#기후위기', '#ESG용어'}
+
+
+def niche_tags(cands):
+    """주제 니치 태그 3개 + 고정 태그 2개 = 5개(인스타 게시물당 최대 5개)."""
+    topic = [t for t in cands if t not in BIG_TAGS and t not in BRAND_TAGS]
+    for t in DEFAULT_TAGS['niche']:
+        if len(topic) >= 3:
+            break
+        if t not in topic and t not in BRAND_TAGS:
+            topic.append(t)
+    return topic[:3] + BRAND_TAGS
 
 
 def plan_slot(date, slot):
@@ -59,9 +75,9 @@ def main():
     day, s = plan_slot(a.date, a.slot)
     time = a.time or s['time']
     # 12-11 사용자 규칙: 본문은 항상 긴 형식(슬라이드 내용의 약 3분의 1). 짧은 본문 테스트는 중단.
-    cap_type, tag_type = 'long', s['hashtag']
-    tags = c.get(f'hashtags_{tag_type}') or DEFAULT_TAGS[tag_type]
-    tags = tags[:5]  # 인스타 정책: 게시물당 해시태그 최대 5개
+    # 12-18 사용자 결정: 큰 태그(#여행 #ESG 등)는 신규 계정 글이 묻혀 검색에 안 보임 → 항상 니치 태그
+    cap_type, tag_type = 'long', 'niche'
+    tags = niche_tags(c.get('hashtags_niche') or DEFAULT_TAGS['niche'])
     body = c['caption_short'] if cap_type == 'short' else c['caption_long']
     caption = f"{body.strip()}\n\n{CTA_LINE[s['cta']]}\n\n{' '.join(tags)}"
 

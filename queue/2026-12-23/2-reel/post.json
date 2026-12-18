@@ -3,11 +3,11 @@
   "source_url": "https://www.iso.org/standard/71206.html",
   "title_text": "탄소발자국, 여행에선 얼마?",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#기후위기",
-    "#친환경",
-    "#여행정보"
+    "#탄소발자국",
+    "#탄소중립",
+    "#지속가능관광",
+    "#ESG강의",
+    "#ESG투어"
   ],
   "theme": "photo",
   "style": "number",
@@ -24,5 +24,6 @@
   "date": "2026-12-23",
   "day": 15,
   "band": "점심",
-  "review_status": "user_approved"
+  "review_status": "user_approved",
+  "hashtag_type": "niche"
 }
