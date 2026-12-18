@@ -1,0 +1,137 @@
+{
+ "topic": "일본 출국세 인상",
+ "kind": "news",
+ "source_url": "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+ "title": [
+  "일본 출국세 3배,",
+  "[[얼마]] 더 낼까?"
+ ],
+ "subtitle": "2026년 7월부터 1인 3,000엔",
+ "source": "출처 · 일본 관광청 국제관광여객세 안내 (2026.12 확인)",
+ "photos": {
+  "cover": "jptax_a",
+  "end": "jptax_d"
+ },
+ "story": [
+  {
+   "label": "무슨 일?",
+   "photo": "jptax_b",
+   "q": "무엇이 바뀌었나요?",
+   "head": "일본을 떠날 때 내는 [[출국세]]예요",
+   "body": [
+    "일본은 2026년 7월 1일부터 국제관광여객세를 1,000엔에서 3,000엔으로 올렸어요.",
+    "일본을 출국할 때마다 한 사람이 한 번씩 내요."
+   ],
+   "num": "3,000엔"
+  },
+  {
+   "label": "어떻게?",
+   "photo": "jptax_c",
+   "q": "어떻게 내나요?",
+   "head": "항공권 값에 [[함께]] 붙어요",
+   "body": [
+    "항공사와 선박회사가 보통 표값에 더해 걷어서 나라에 내요.",
+    "2026년 6월 30일까지 발권한 대상 항공권은 예전 금액이 적용돼요."
+   ]
+  },
+  {
+   "label": "면제",
+   "photo": "jptax_a",
+   "q": "안 내는 사람도 있나요?",
+   "head": "출국세를 [[내지 않는]] 나이예요",
+   "body": [
+    "2세 미만 유아는 국제관광여객세가 면제돼요."
+   ],
+   "num": "2세 미만"
+  },
+  {
+   "label": "어디에?",
+   "photo": "jptax_d",
+   "q": "세금은 어디에 쓰나요?",
+   "head": "늘어난 세금은 [[혼잡 줄이기]]에 써요",
+   "body": [
+    "일본 관광청은 이 세금을 혼잡 완화, 방문객 매너 대책, 지역 관광자원 개발에 쓴다고 밝혔어요."
+   ]
+  },
+  {
+   "label": "우리에게는?",
+   "photo": "jptax_b",
+   "q": "가족 여행이면 얼마인가요?",
+   "head": "2세 이상 [[4인 가족]]이 한 번 출국할 때 내요",
+   "body": [
+    "4인 가족이면 1,000엔이던 때보다 8,000엔을 더 내요.",
+    "항공권 값을 비교할 때 세금이 포함됐는지 확인하세요."
+   ],
+   "num": "12,000엔"
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "일본 출국세",
+   "[[1인 3,000엔]]"
+  ],
+  "items": [
+   "2026년 7월 1일부터 1,000엔 → 3,000엔",
+   "항공권 값에 더해 걷음, 2세 미만 면제",
+   "혼잡 완화·매너 대책·지역 자원에 사용"
+  ]
+ },
+ "caption_short": "일본 출국세가 3배로 올랐어요. 얼마나 더 낼까요? 🗾\n2026년 7월부터 1인 3,000엔이에요.",
+ "caption_long": "일본 출국세가 3배로 올랐어요. 얼마나 더 낼까요? 🗾\n\n일본은 2026년 7월 1일부터 국제관광여객세(출국세)를 1인당 1,000엔에서 3,000엔으로 올렸어요. 일본을 떠날 때마다 한 번씩 내고, 보통 항공권 값에 함께 붙어요.\n\n• 금액: 1,000엔 → 3,000엔(2026.7.1부터)\n• 내는 방법: 항공사·선박회사가 표값에 더해 걷음\n• 면제: 2세 미만 유아\n• 쓰임: 혼잡 완화, 방문객 매너 대책, 지역 관광자원 개발\n\n2세 이상 4인 가족이면 출국세만 12,000엔이에요. 일본 여행 경비를 계산할 때 항공권에 세금이 포함됐는지 꼭 확인하세요.\n\n출처: 일본 관광청 국제관광여객세 안내(2026.12 확인)\n\n출국세가 올라도 여러분은 일본 여행을 계속 가시겠어요? 예/아니오로 답해 주세요 👇",
+ "hashtags_broad": [
+  "#일본여행",
+  "#해외여행",
+  "#여행정보",
+  "#여행",
+  "#ESG"
+ ],
+ "hashtags_niche": [
+  "#출국세",
+  "#일본출국세",
+  "#오버투어리즘",
+  "#지속가능관광",
+  "#ESG강의"
+ ],
+ "facts": [
+  {
+   "claim": "1,000엔 → 3,000엔, 2026.7.1부터, 출국 1회당",
+   "source_url": "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+   "quote_or_location": "The International Tourist Tax will be increased to JPY 3,000"
+  },
+  {
+   "claim": "2026.6.30까지 발권한 대상 항공권은 1,000엔",
+   "source_url": "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+   "quote_or_location": "transitional rule"
+  },
+  {
+   "claim": "항공·선박사가 표값에 더해 걷음",
+   "source_url": "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+   "quote_or_location": "collected by carriers"
+  },
+  {
+   "claim": "2세 미만 면제",
+   "source_url": "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+   "quote_or_location": "Infants under the age of 2 are exempt from the tax"
+  },
+  {
+   "claim": "쓰임: 혼잡 완화·방문객 행동·지역 관광자원",
+   "source_url": "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+   "quote_or_location": "revenue use"
+  },
+  {
+   "claim": "4인 12,000엔, 차이 8,000엔은 계산값",
+   "source_url": "",
+   "quote_or_location": "3,000×4, (3,000-1,000)×4"
+  }
+ ],
+ "tag": "ESG × TOURISM",
+ "theme": "photo",
+ "style": "number",
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ }
+}

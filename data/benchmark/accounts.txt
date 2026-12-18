@@ -1,0 +1,26 @@
+# 벤치마킹 대상 (비즈니스·크리에이터 계정만 조회 가능). 한 줄에 하나, # 뒤는 메모.
+# 주 1회 이 계정들의 최근 게시물 반응을 모아 '자기 평균보다 잘 된 게시물'을 찾는다.
+# ESG·기후 정보 카드뉴스
+newneek.official
+understand_social
+climatuscollege
+greenish_weekly
+climeet.info
+thegreenlab.official
+ecoya_earth
+blisgo_
+# 환경단체·공공
+greenpeacekorea
+wwfkorea
+koreagreenfund
+mceekorea
+koreanationalpark
+# 관광
+kto9suk9suk
+visitkorea100
+gbtourbiz
+jejuolletrail
+# fairtravel.ruha  (12-14: 비즈니스 계정 아님 → 조회 불가)
+# 해외 지속가능관광
+gstcouncil
+kindtraveler

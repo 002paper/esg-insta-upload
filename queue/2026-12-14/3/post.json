@@ -3,8 +3,8 @@
   "source_url": "https://live.comune.venezia.it/it/2026/07/contributo-di-accesso-i-dati-provvisori-del-2026-calano-la-media-giornaliera-dei-voucher-e",
   "tag": "ESG × TOURISM",
   "title": [
-    "하루만 들러도",
-    "[[입장료]]를 내는 도시"
+    "당일치기 여행에",
+    "[[10유로]]까지 낸다고?"
   ],
   "subtitle": "베네치아 당일 방문객 요금",
   "source": "출처 · 베네치아시 발표 (2026.7.29)",
@@ -99,7 +99,7 @@
   ],
   "title_text": "하루만 들러도 입장료를 내는 도시",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "count": 8,
   "facts": [
     {
@@ -124,5 +124,9 @@
     "facts": "ok",
     "checked_at": "2026-12-11T23:23+09:00",
     "by": "게시 전 검수(12-11 사용자 규칙)"
-  }
+  },
+  "review_status": "user_approved",
+  "media_id": "18125595001933672",
+  "permalink": "https://www.instagram.com/p/Dg7MW1QDgv9/",
+  "published_at": "2026-12-14T10:02:34+0000"
 }

@@ -1,0 +1,120 @@
+{
+ "tag": "ESG × TOURISM",
+ "theme": "photo",
+ "style": "number",
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "2026-12-17",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ },
+ "topic": "탄소발자국 정의와 여행 이동 배출",
+ "kind": "term",
+ "region": "공통",
+ "source_url": "https://www.iso.org/standard/71206.html",
+ "title": [
+  "탄소발자국,",
+  "[[여행]]에선 얼마?"
+ ],
+ "subtitle": "ISO 14067 정의와 유엔관광 보고서",
+ "source": "출처 · ISO 14067 (2018), 유엔관광 보도자료 (2019.12.4)",
+ "photos": {
+  "cover": "cfoot_a",
+  "end": "cfoot_d"
+ },
+ "story": [
+  {
+   "label": "정의",
+   "photo": "cfoot_b",
+   "q": "탄소발자국은 무엇인가요?",
+   "head": "탄소발자국은 [[온실가스]] 셈법이에요",
+   "body": [
+    "ISO 14067은 제품의 탄소발자국을 셈하고 보고하는 국제표준이에요(2018년 제1판).",
+    "전과정평가 표준인 ISO 14040·14044와 같은 방식으로 셈해요."
+   ]
+  },
+  {
+   "label": "범위",
+   "photo": "cfoot_c",
+   "q": "무엇을 다루나요?",
+   "head": "탄소발자국이 [[다루는]] 범위예요",
+   "num": "1가지",
+   "body": [
+    "ISO 14067은 여러 환경 영향 가운데 기후변화 하나만 다뤄요.",
+    "탄소 상쇄는 이 표준의 범위 밖이에요."
+   ]
+  },
+  {
+   "label": "여행 이동",
+   "photo": "cfoot_a",
+   "q": "여행 이동 배출은 얼마나 되나요?",
+   "head": "2016년 인류 배출에서 여행 이동이 차지한 [[비중]]이에요",
+   "num": "5%",
+   "body": [
+    "유엔관광과 국제교통포럼은 관광 이동 배출을 15억 9,700만 톤으로 계산했어요.",
+    "같은 해 전체 교통 배출의 22%에 해당해요."
+   ]
+  },
+  {
+   "label": "전망",
+   "photo": "cfoot_b",
+   "q": "앞으로는 어떻게 되나요?",
+   "head": "2030년까지 예상되는 여행 이동 배출의 [[증가 폭]]이에요",
+   "num": "25%",
+   "body": [
+    "2030년 배출은 19억 9,800만 톤으로 예상돼요.",
+    "같은 기간 관광객 도착은 200억 회에서 370억 회로 늘어나요."
+   ]
+  },
+  {
+   "label": "우리에게는?",
+   "photo": "cfoot_c",
+   "q": "여행자는 무엇부터 보면 되나요?",
+   "head": "[[이동 수단]]부터 살펴보세요",
+   "body": [
+    "보고서는 여행 배출 가운데 이동 부문을 따로 계산했어요.",
+    "여행을 계획할 때 이동 수단별 배출을 비교해 보는 것이 첫걸음이에요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "여행 탄소,",
+   "[[이동]]부터 보기"
+  ],
+  "items": [
+   "탄소발자국은 기후변화만 셈함",
+   "여행 이동 = 2016년 인류 배출 5%",
+   "2030년까지 25% 증가 전망"
+  ]
+ },
+ "caption_short": "탄소발자국, 여행에서는 얼마나 될까요? ✈️",
+ "caption_long": "여행 이동이 남기는 탄소, 얼마나 될까요? ✈️\n\n탄소발자국은 제품이 남기는 온실가스를 셈한 값이에요. 국제표준 ISO 14067(2018)은 제품의 탄소발자국을 전과정평가 방식으로 셈하고 보고하는 기준을 정하고 있어요.\n\n• 범위: ISO 14067은 기후변화 한 가지 영향만 다룸, 탄소 상쇄는 범위 밖\n• 여행 이동: 2016년 15억 9,700만 톤, 인류 배출의 5%\n• 교통 중 비중: 전체 교통 배출의 22%\n• 전망: 2030년 19억 9,800만 톤, 25% 증가\n\n유엔관광과 국제교통포럼은 여행 배출 가운데 이동 부문을 따로 계산했어요. 여행의 탄소발자국을 줄이려면 이동 수단부터 비교해 보는 것이 좋아요.\n\n출처: ISO 14067:2018, 유엔관광(UN Tourism) 보도자료(2019.12.4, 국제교통포럼 공동 보고서)\n\n여러분은 여행지를 고를 때 비행기 말고 기차로 갈 수 있는지 따져 보나요? 예/아니오로 답해 주세요 👇",
+ "hashtags_broad": [
+  "#ESG",
+  "#여행",
+  "#기후위기",
+  "#친환경",
+  "#여행정보"
+ ],
+ "hashtags_niche": [
+  "#탄소발자국",
+  "#탄소중립",
+  "#지속가능관광",
+  "#ESG용어",
+  "#ESG강의"
+ ],
+ "facts": [
+  {
+   "claim": "ISO 14067 범위·제1판 2018, LCA 표준과 일관, 기후변화 단일 영향, 상쇄 범위 밖",
+   "source_url": "https://www.iso.org/standard/71206.html",
+   "quote_or_location": "'quantification and reporting of the carbon footprint of a product (CFP)'; 'consistent with ... ISO 14040 and ISO 14044'; 'only a single impact category: climate change'; 'Carbon offsetting ... outside the scope'; Edition 1 2018-08"
+  },
+  {
+   "claim": "2016 1,597 Mt·인류 배출 5%·교통 22%; 2030 1,998 Mt·+25%; 관광객 도착 200억→370억",
+   "source_url": "https://www.untourism.int/news/tourisms-carbon-emissions-measured-in-landmark-report-launched-at-cop25",
+   "quote_or_location": "UN Tourism 2019.12.4: '1,597 million tonnes', '5% of all man-made emissions in 2016', '22% of all transport emissions', '1,998 million tonnes', '25% rise', arrivals 'from 20 billion to 37 billion'"
+  }
+ ]
+}

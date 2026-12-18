@@ -1,0 +1,132 @@
+{
+  "topic": "탄소중립과 넷제로",
+  "kind": "term",
+  "source_url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법",
+  "title": [
+    "탄소중립·넷제로,",
+    "[[같은 말]]일까?"
+  ],
+  "subtitle": "탄소중립기본법과 IPCC의 설명",
+  "source": "출처 · 탄소중립기본법, IPCC FAQ 1.3 (2022)",
+  "photos": {
+    "cover": "cn_a",
+    "end": "cn_d"
+  },
+  "story": [
+    {
+      "label": "법의 정의",
+      "photo": "cn_b",
+      "q": "우리 법은 어떻게 정하나요?",
+      "head": "순배출량이 [[0]]이 되는 상태예요",
+      "body": [
+        "탄소중립기본법은 온실가스 배출량에서 흡수량을 뺀 순배출량이 0이 되는 상태를 탄소중립이라고 정해요.",
+        "제2조 제3호에 담긴 정의예요."
+      ]
+    },
+    {
+      "label": "목표",
+      "photo": "cn_c",
+      "q": "언제까지 이루나요?",
+      "head": "법이 정한 [[탄소중립 목표]] 시점이에요",
+      "body": [
+        "정부는 2050년까지 탄소중립을 목표로 삼아요.",
+        "탄소중립기본법 제7조가 국가비전으로 정했어요."
+      ],
+      "num": "2050년"
+    },
+    {
+      "label": "중간 목표",
+      "photo": "cn_a",
+      "q": "그 전에는요?",
+      "head": "2030년까지 줄일 [[온실가스]] 비율이에요",
+      "body": [
+        "2018년 배출량보다 35% 이상 범위에서 대통령령으로 정한 만큼 줄이는 것이 목표예요.",
+        "제8조가 정한 중장기 감축 목표예요."
+      ],
+      "num": "35% 이상"
+    },
+    {
+      "label": "IPCC 설명",
+      "photo": "cn_d",
+      "q": "넷제로와 같은 말인가요?",
+      "head": "IPCC는 [[겹치는 개념]]이라고 설명해요",
+      "body": [
+        "지구 전체로 보면 넷제로와 탄소중립은 같은 뜻이에요.",
+        "작은 단위에서는 넷제로가 국가·부문 배출에, 탄소중립은 기업·상품·행사에도 쓰여요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "cn_b",
+      "q": "여행자는 무엇을 볼까요?",
+      "head": "탄소중립 표시는 [[범위]]를 확인하세요",
+      "body": [
+        "IPCC는 기업·상품의 탄소중립에 공급망 배출과 상쇄가 포함될 수 있다고 설명해요.",
+        "여행 상품의 탄소중립 표시도 무엇을 포함했는지 살펴보세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "지구 전체로는",
+      "[[같은 뜻]]"
+    ],
+    "items": [
+      "법의 탄소중립: 순배출량 0",
+      "목표: 2050년 탄소중립",
+      "작은 단위에선 다루는 범위가 달라요"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "탄소중립 정의 제2조 3호",
+      "source_url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법",
+      "quote_or_location": "“탄소중립”이란 대기 중에 배출ㆍ방출 또는 누출되는 온실가스의 양에서 온실가스 흡수의 양을 상쇄한 순배출량이 영(零)이 되는 상태 (2026.11.12 시행본)"
+    },
+    {
+      "claim": "2050 탄소중립 국가비전 제7조①",
+      "source_url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법",
+      "quote_or_location": "정부는 2050년까지 탄소중립을 목표로 하여 ... 국가비전으로 한다"
+    },
+    {
+      "claim": "2030 중장기감축목표 제8조①",
+      "source_url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법",
+      "quote_or_location": "2030년까지 2018년의 국가 온실가스 배출량 대비 35퍼센트 이상의 범위에서 대통령령으로 정하는 비율만큼 감축"
+    },
+    {
+      "claim": "IPCC: 겹치는 개념, 지구 규모에선 동일, 작은 단위 차이, Scope 3·상쇄",
+      "source_url": "https://www.ipcc.ch/report/ar6/wg3/downloads/faqs/IPCC_AR6_WGIII_FAQ_Chapter_01.pdf",
+      "quote_or_location": "FAQ 1.3: overlapping concepts; equivalent at global scale; net zero CO2 for emissions under direct control of a country/sector; carbon neutrality also for firms, products, events incl. Scope 3 and offsets"
+    }
+  ],
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-17",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "id": "2026-12-21-2",
+  "date": "2026-12-21",
+  "day": 13,
+  "slot": 2,
+  "band": "점심",
+  "publish_at": "2026-12-21T13:10:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#탄소중립",
+    "#넷제로",
+    "#지속가능관광",
+    "#ESG강의",
+    "#ESG투어"
+  ],
+  "title_text": "탄소중립·넷제로, 같은 말일까?",
+  "approved": false,
+  "status": "reel_source",
+  "count": 8
+}

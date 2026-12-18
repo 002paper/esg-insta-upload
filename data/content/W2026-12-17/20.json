@@ -1,0 +1,128 @@
+{
+ "topic": "영국 SAF 의무화",
+ "kind": "news",
+ "source_url": "https://www.gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+ "title": [
+  "영국 항공유,",
+  "[[무엇이]] 바뀌나?"
+ ],
+ "subtitle": "2030년 10%, 영국 SAF 의무화",
+ "source": "출처 · 영국 정부 SAF 의무화 안내 (2024.12.19)",
+ "photos": {
+  "cover": "saf_a",
+  "end": "saf_d"
+ },
+ "story": [
+  {
+   "label": "무엇?",
+   "photo": "saf_b",
+   "q": "SAF는 무엇인가요?",
+   "head": "SAF는 온실가스를 [[줄이는]] 항공유예요",
+   "body": [
+    "영국 정부는 SAF를 일반 항공유보다 전 과정 온실가스를 줄이는 연료로 설명해요.",
+    "등유를 완전히 대체하면 평균 70% 넘게 줄일 수 있다고 밝혔어요."
+   ]
+  },
+  {
+   "label": "시작",
+   "photo": "saf_c",
+   "q": "얼마나 섞나요?",
+   "head": "2025년 공급하는 항공유에 [[의무로 채울]] 비율이에요",
+   "body": [
+    "의무 대상은 항공유를 공급하는 연료 회사예요.",
+    "2025년 의무 비율은 공급하는 항공유의 2%예요."
+   ],
+   "num": "2%"
+  },
+  {
+   "label": "목표",
+   "photo": "saf_a",
+   "q": "앞으로는요?",
+   "head": "SAF 의무 비율은 [[해마다]] 늘어요",
+   "body": [
+    "의무 비율은 2030년 10%, 2040년 22%까지 높아져요."
+   ],
+   "num": "10%→22%"
+  },
+  {
+   "label": "합성연료",
+   "photo": "saf_d",
+   "q": "새로 생기는 의무도 있나요?",
+   "head": "2028년부터 생기는 [[합성연료]] 의무 비율이에요",
+   "body": [
+    "전기로 만드는 합성연료(PtL) 의무가 2028년 0.2%로 시작해요.",
+    "HEFA 연료가 SAF에서 차지할 수 있는 몫은 2030년 71%, 2040년 35%로 줄어요."
+   ],
+   "num": "0.2%"
+  },
+  {
+   "label": "우리에게는?",
+   "photo": "saf_b",
+   "q": "항공권 값은 오를까요?",
+   "head": "정부 안내에는 [[항공권 값]] 이야기가 없어요",
+   "body": [
+    "영국 정부 안내서는 항공권 가격 변화를 다루지 않아요.",
+    "정부는 2040년까지 해마다 최대 630만 톤의 탄소를 줄일 수 있다고 밝혔어요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "영국 항공유",
+   "[[2030년 10%]]"
+  ],
+  "items": [
+   "2025년 2% → 2030년 10% → 2040년 22%",
+   "2028년 합성연료 0.2%부터",
+   "2040년 연간 최대 630만 톤 감축 전망"
+  ]
+ },
+ "caption_short": "영국 비행기 연료, 무엇이 바뀔까요? ✈️\n2030년까지 SAF 10%를 의무로 채워야 해요.",
+ "caption_long": "영국 비행기 연료, 무엇이 바뀔까요? ✈️\n\n영국은 항공유를 공급하는 연료 회사에 지속가능항공유(SAF)를 일정 비율 채우도록 의무를 정했어요. SAF는 일반 항공유보다 전 과정 온실가스를 줄이는 연료예요.\n\n• 의무 비율: 2025년 2% → 2030년 10% → 2040년 22%\n• 합성연료(PtL): 2028년 0.2%부터 의무\n• HEFA 연료 상한: 2030년 71%, 2040년 35%\n• 효과: 2040년까지 해마다 최대 630만 톤 탄소 감축 가능(정부 추정)\n\n영국 정부는 SAF가 등유를 완전히 대체하면 평균 70% 넘게 온실가스를 줄일 수 있다고 밝혔어요. 다만 정부 안내서는 항공권 가격 변화를 다루지 않아요.\n\n출처: 영국 정부(GOV.UK), The SAF mandate: an essential guide(2024.12.19)\n\n친환경 연료로 나는 비행기라면 항공권 값을 조금 더 낼 생각이 있나요? 예/아니오로 답해 주세요 👇",
+ "hashtags_broad": [
+  "#ESG",
+  "#여행",
+  "#지속가능성",
+  "#친환경",
+  "#여행정보"
+ ],
+ "hashtags_niche": [
+  "#지속가능항공유",
+  "#SAF",
+  "#친환경항공",
+  "#탄소감축",
+  "#ESG강의"
+ ],
+ "facts": [
+  {
+   "claim": "SAF 정의, 평균 70% 넘게 감축",
+   "source_url": "https://www.gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+   "quote_or_location": "fuels that reduce greenhouse gas emissions...; can achieve an average of over 70% greenhouse gas emissions savings on a lifecycle basis"
+  },
+  {
+   "claim": "2025 2%, 2030 10%, 2040 22%",
+   "source_url": "https://www.gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+   "quote_or_location": "In 2025, the main obligation is set at 2% ... increase annually to reach 10% in 2030 and 22% in 2040"
+  },
+  {
+   "claim": "PtL 2028 0.2%, HEFA 상한 71%·35%",
+   "source_url": "https://www.gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+   "quote_or_location": "power-to-liquid obligation ... from 2028 at 0.2%; HEFA ... decreasing to 71% in 2030 and 35% in 2040"
+  },
+  {
+   "claim": "연 최대 630만 톤, 항공권 가격 언급 없음",
+   "source_url": "https://www.gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+   "quote_or_location": "could deliver up to 6.3 megatonnes of carbon savings per year by 2040; no mention of ticket prices"
+  }
+ ],
+ "tag": "ESG × TOURISM",
+ "theme": "photo",
+ "style": "number",
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "2026-12-17",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ }
+}

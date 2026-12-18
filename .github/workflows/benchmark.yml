@@ -1,0 +1,38 @@
+name: 주간 성과 분석·벤치마킹
+
+# 매주 화요일 18:00 KST: 우리 게시물 주간 정리 + 유사 계정 잘 된 게시물 수집 (읽기 전용).
+# 결과를 바탕으로 19:30 주간 예약 작업(Claude)이 gen/INSIGHTS.md 규칙을 갱신하고,
+# 20:40 주간 후보 50개 고를 때 반영한다.
+on:
+  schedule:
+    - cron: "0 9 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - name: 우리 게시물 주간 정리
+        run: python3 scripts/weekly_review.py
+      - name: 유사 계정 벤치마킹
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841475342656451"
+        run: python3 scripts/benchmark.py
+      - name: 기록
+        run: |
+          git config user.name "esg-bot"
+          git config user.email "esg-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "주간 성과 분석·벤치마킹"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

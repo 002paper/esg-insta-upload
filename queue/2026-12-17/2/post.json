@@ -1,0 +1,144 @@
+{
+  "topic": "함부르크-뮌헨 야간열차",
+  "kind": "news",
+  "source_url": "https://noxmobility.com/en",
+  "title": [
+    "비행기 대신",
+    "[[침대 열차]] 탈까?"
+  ],
+  "subtitle": "함부르크~뮌헨 야간열차, 2027년 3월 운행",
+  "source": "출처 · Nox Mobility 공식 누리집 (2026.12.16 확인)",
+  "photos": {
+    "cover": "nt_bunk",
+    "end": "nt_window"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "nt_dusk",
+      "q": "어떤 열차인가요?",
+      "head": "독일 남북을 잇는 [[새 야간열차]]가 달려요",
+      "body": [
+        "Nox Mobility가 함부르크와 뮌헨을 밤새 잇는 열차를 운행해요.",
+        "2027년 3월 운행분 예약이 이미 열렸어요."
+      ],
+      "num": "2027.3"
+    },
+    {
+      "label": "얼마나?",
+      "photo": "nt_station",
+      "q": "몇 시에 타고 내리나요?",
+      "head": "저녁에 타서 [[아침에 도착]]해요",
+      "body": [
+        "함부르크에서 밤 9시 22분에 출발해 뮌헨에 아침 8시 14분에 내려요.",
+        "밤사이에는 새로 타는 손님이 없어 조용히 잘 수 있어요."
+      ],
+      "num": "21:22→08:14"
+    },
+    {
+      "label": "자세히",
+      "photo": "nt_cabin",
+      "q": "객실은 어떤가요?",
+      "head": "좌석을 [[평평한 침대]]로 바꿔요",
+      "body": [
+        "모든 손님이 스위트라는 개인 공간을 써요.",
+        "좌석, 라운지, 침대 세 가지 모드로 직접 바꿀 수 있어요."
+      ],
+      "num": "2m"
+    },
+    {
+      "label": "가격",
+      "photo": "nt_bunk",
+      "q": "얼마부터인가요?",
+      "head": "공식 누리집이 밝힌 [[시작 가격]]이에요",
+      "body": [
+        "2027년 3월 운행분 예약이 87유로부터 열렸어요.",
+        "가격은 날짜와 좌석에 따라 달라질 수 있어요."
+      ],
+      "num": "87유로~"
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "nt_window",
+      "q": "여행자에게는 어떤 의미일까요?",
+      "head": "이동하는 밤이 [[숙박]]이 되는 여행",
+      "body": [
+        "밤에 이동하면 호텔 1박과 이른 아침 비행을 함께 줄일 수 있어요.",
+        "유럽 일정을 짤 때 야간열차도 선택지에 넣어 보세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "밤에 타고",
+      "[[아침에 도착]]"
+    ],
+    "items": [
+      "함부르크 21:22 → 뮌헨 08:14",
+      "좌석이 2m 평평한 침대로 변신",
+      "2027년 3월 운행분 87유로부터 예약"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "2027년 3월 운행분 예약 오픈, 87유로부터",
+      "source_url": "https://noxmobility.com/en",
+      "quote_or_location": "Bookings now open for March 2027 starting at €87"
+    },
+    {
+      "claim": "함부르크 21:22 출발, 뮌헨 08:14 도착",
+      "source_url": "https://noxmobility.com/en",
+      "quote_or_location": "JOURNEY: Evening departures 21:22 / 08:14 Arrive refreshed"
+    },
+    {
+      "claim": "밤사이 새 승객 없음(정차 4번: 22:30 전 2번, 아침 2번)",
+      "source_url": "https://noxmobility.com/en",
+      "quote_or_location": "no one new comes on board"
+    },
+    {
+      "claim": "스위트: 좌석·라운지·침대 3가지 모드, 2m 평평한 침대",
+      "source_url": "https://noxmobility.com/en",
+      "quote_or_location": "ONE SUITE, THREE WAYS / Lie fully flat across 2m"
+    },
+    {
+      "claim": "모든 손님이 스위트(업그레이드 아님)",
+      "source_url": "https://noxmobility.com/en",
+      "quote_or_location": "It's the only way to travel"
+    },
+    {
+      "claim": "뉴스의 65유로·주 3회는 공식 확인 안 돼 뺌",
+      "source_url": "",
+      "quote_or_location": ""
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-16T10:20+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-17-2",
+  "date": "2026-12-17",
+  "day": 9,
+  "slot": 2,
+  "band": "점심",
+  "publish_at": "2026-12-17T13:10:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#야간열차",
+    "#슬로우트래블",
+    "#저탄소여행",
+    "#지속가능관광",
+    "#ESG강의"
+  ],
+  "title_text": "비행기 대신 침대 열차 탈까?",
+  "approved": false,
+  "status": "reel_source",
+  "count": 8
+}

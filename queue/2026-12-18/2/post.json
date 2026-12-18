@@ -1,0 +1,148 @@
+{
+  "topic": "ETIAS 유럽 여행허가",
+  "kind": "news",
+  "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+  "title": [
+    "유럽 가기 전",
+    "[[20유로]] 더 낸다?"
+  ],
+  "subtitle": "EU 여행허가 ETIAS, 한국인도 대상이에요",
+  "source": "출처 · EU 공식 ETIAS 누리집 (2026.12.16 확인)",
+  "photos": {
+    "cover": "etias_passports",
+    "end": "etias_mountain"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "etias_board",
+      "q": "무엇이 생기나요?",
+      "head": "유럽 여행 전 [[온라인 허가]]가 필요해져요",
+      "body": [
+        "EU는 무비자 여행자에게 ETIAS(유럽 여행정보 인증 제도)를 받게 할 예정이에요.",
+        "한국도 대상 나라 목록에 들어 있어요."
+      ],
+      "num": "30개국"
+    },
+    {
+      "label": "비용",
+      "photo": "etias_stamps",
+      "q": "비용은 얼마인가요?",
+      "head": "신청할 때 내는 [[수수료]]예요",
+      "body": [
+        "18세 미만과 70세 초과는 수수료를 내지 않아요.",
+        "공식 누리집이나 공식 앱으로 신청해요."
+      ],
+      "num": "20유로"
+    },
+    {
+      "label": "기간",
+      "photo": "etias_passports",
+      "q": "한 번 받으면 얼마나 쓰나요?",
+      "head": "한 번 받으면 [[여러 번]] 쓸 수 있어요",
+      "body": [
+        "허가는 3년 또는 여권 만료일 중 먼저 오는 날까지 유효해요.",
+        "여권을 새로 만들면 허가도 다시 받아야 해요."
+      ],
+      "num": "최대 3년"
+    },
+    {
+      "label": "언제?",
+      "photo": "etias_station",
+      "q": "언제부터 시작하나요?",
+      "head": "시작일은 [[아직 미정]]이에요",
+      "body": [
+        "EU는 시행 몇 달 전에 시작일을 알리겠다고 밝혔어요.",
+        "지금은 신청을 받지 않아요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "etias_board",
+      "q": "신청하면 얼마나 걸리나요?",
+      "head": "신청은 대부분 [[몇 분 안에]] 처리돼요",
+      "body": [
+        "처리가 늦어지면 4일 안에 결과가 나오고, 추가 서류를 내면 더 걸릴 수 있어요.",
+        "시행 뒤에는 유럽 여행 일정을 정하자마자 미리 신청하세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "유럽 여행 전",
+      "[[ETIAS]] 체크"
+    ],
+    "items": [
+      "30개국, 무비자 여행자 대상(한국 포함)",
+      "수수료 20유로(18세 미만·70세 초과 면제)",
+      "최대 3년 유효, 시작일은 추후 발표"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "ETIAS 아직 미운영, 시작일은 몇 달 전 공지",
+      "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+      "quote_or_location": "ETIAS is currently not in operation ... several months prior to its launch"
+    },
+    {
+      "claim": "30개국, 무비자 국민 대상, 90/180일",
+      "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+      "quote_or_location": "ETIAS in a nutshell"
+    },
+    {
+      "claim": "최대 3년 또는 여권 만료, 새 여권이면 재발급",
+      "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+      "quote_or_location": "valid for up to three years or until the passport expires"
+    },
+    {
+      "claim": "수수료 20유로",
+      "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+      "quote_or_location": "costs EUR 20"
+    },
+    {
+      "claim": "18세 미만·70세 초과 면제",
+      "source_url": "https://travel-europe.europa.eu/etias/how-to-apply/what-you-need-to-apply",
+      "quote_or_location": "Applicants who are under 18 or above 70 years of age are exempt"
+    },
+    {
+      "claim": "한국(South Korea) 대상 국가 목록",
+      "source_url": "https://travel-europe.europa.eu/etias/about-etias/who-should-apply",
+      "quote_or_location": "South Korea"
+    },
+    {
+      "claim": "대부분 몇 분, 늦으면 4일, 추가서류 최대 14일·인터뷰 30일",
+      "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+      "quote_or_location": "Processing your ETIAS application"
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-16T10:20+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "tag": "ESG × TOURISM",
+  "theme": "photo",
+  "style": "number",
+  "id": "2026-12-18-2",
+  "date": "2026-12-18",
+  "day": 10,
+  "slot": 2,
+  "band": "점심",
+  "publish_at": "2026-12-18T12:10:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#ETIAS",
+    "#유럽여행허가",
+    "#여행준비",
+    "#지속가능관광",
+    "#ESG강의"
+  ],
+  "title_text": "유럽 가기 전 20유로 더 낸다?",
+  "approved": false,
+  "status": "reel_source",
+  "count": 8
+}

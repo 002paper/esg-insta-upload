@@ -45,15 +45,26 @@ def find_recent(caption, minutes=20, strict=False):
 
 def publish(creation_id, caption):
     """media_publish 가 '차단' 등 오류를 내도 실제로는 올라간 경우가 있어 확인 후 판단."""
-    try:
-        pub = call('POST', f'{UID}/media_publish', creation_id=creation_id)
-    except ApiError:
+    for attempt in range(6):
+        try:
+            pub = call('POST', f'{UID}/media_publish', creation_id=creation_id)
+            break
+        except ApiError as e:
+            # 2207027 '아직 준비가 완료되지 않음' 은 잠시 뒤 다시 시도하면 됨
+            if '2207027' in str(e) and attempt < 5:
+                print('  미디어 준비 중 → 20초 뒤 다시 시도')
+                time.sleep(20)
+                continue
+            err = e
+            pub = None
+            break
+    if pub is None:
         time.sleep(10)
         got = find_recent(caption)
         if got:
             print('  오류 응답이었지만 실제로 게시됨 → 게시 완료로 기록')
             return got
-        raise
+        raise err
     info = call('GET', pub['id'], fields='permalink,timestamp')
     return pub['id'], info.get('permalink', ''), info.get('timestamp', '')
 
@@ -81,11 +92,32 @@ def publish_carousel(urls, caption):
     return publish(car['id'], caption)
 
 
-def publish_reel(video_url, caption, cover_url=None):
-    params = dict(media_type='REELS', video_url=video_url, caption=caption, share_to_feed='true')
+def upload_resumable(path, caption, cover_url=None):
+    """video_url 방식이 500 을 낼 때 쓰는 직접 업로드(resumable)."""
+    params = dict(media_type='REELS', upload_type='resumable', caption=caption, share_to_feed='true')
     if cover_url:
         params['cover_url'] = cover_url
     c = call('POST', f'{UID}/media', **params)
+    data = open(path, 'rb').read()
+    uri = c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/v24.0/{c["id"]}'
+    req = urllib.request.Request(uri, data=data, method='POST', headers={
+        'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(len(data))})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            print('  업로드:', r.read().decode(errors='replace')[:200])
+    except urllib.error.HTTPError as e:
+        raise ApiError(f'{e.code} rupload: {e.read().decode(errors="replace")}')
+    return c
+
+
+def publish_reel(video_url, caption, cover_url=None, local_path=None):
+    if local_path:
+        c = upload_resumable(local_path, caption, cover_url)
+    else:
+        params = dict(media_type='REELS', video_url=video_url, caption=caption, share_to_feed='true')
+        if cover_url:
+            params['cover_url'] = cover_url
+        c = call('POST', f'{UID}/media', **params)
     for _ in range(100):  # 영상 처리는 오래 걸림
         code = call('GET', c['id'], fields='status_code').get('status_code')
         if code == 'FINISHED':

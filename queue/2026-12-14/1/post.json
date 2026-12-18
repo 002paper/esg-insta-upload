@@ -97,7 +97,7 @@
   ],
   "title_text": "관광지에도 국제 기준이 있다?",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "count": 8,
   "facts": [
     {
@@ -122,5 +122,8 @@
     "facts": "ok",
     "checked_at": "2026-12-11T23:23+09:00",
     "by": "게시 전 검수(12-11 사용자 규칙)"
-  }
+  },
+  "media_id": "18148912375581607",
+  "permalink": "https://www.instagram.com/p/Dg6EQQOmr__/",
+  "published_at": "2026-12-13T23:32:31+0000"
 }

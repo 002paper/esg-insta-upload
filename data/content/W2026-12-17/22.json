@@ -1,0 +1,130 @@
+{
+ "tag": "ESG × TOURISM",
+ "theme": "photo",
+ "style": "number",
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "2026-12-17",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ },
+ "topic": "유럽 입국 EES·ETIAS",
+ "kind": "news",
+ "region": "해외",
+ "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+ "title": [
+  "유럽 여행,",
+  "[[입국]]이 달라져요"
+ ],
+ "subtitle": "EES 출입국 등록과 ETIAS 여행허가",
+ "source": "출처 · EU 공식 EES·ETIAS 누리집 (2026.12.17 확인)",
+ "photos": {
+  "cover": "euent_a",
+  "end": "euent_d"
+ },
+ "story": [
+  {
+   "label": "EES",
+   "photo": "euent_b",
+   "q": "무엇이 바뀌나요?",
+   "head": "여권 [[도장]] 대신 디지털로 기록해요",
+   "body": [
+    "EES는 비EU 국민의 단기 체류 출입국을 전자로 등록하는 시스템이에요.",
+    "EES를 쓰는 나라에서는 여권에 도장을 찍지 않아요."
+   ]
+  },
+  {
+   "label": "대상국",
+   "photo": "euent_c",
+   "q": "어디에서 쓰나요?",
+   "head": "EES를 쓰는 [[유럽 국가]]의 수예요",
+   "num": "29개국",
+   "body": [
+    "처음 국경을 지날 때 얼굴 사진을 찍거나 지문을 스캔해요.",
+    "키프로스와 아일랜드에서는 계속 여권에 도장을 찍어요."
+   ]
+  },
+  {
+   "label": "ETIAS",
+   "photo": "euent_a",
+   "q": "ETIAS는 얼마인가요?",
+   "head": "ETIAS 여행허가 [[신청 수수료]]예요",
+   "num": "20유로",
+   "body": [
+    "ETIAS는 무비자로 유럽 30개국에 가는 여행자가 받아야 할 여행허가예요.",
+    "일부 여행자는 수수료가 면제돼요."
+   ]
+  },
+  {
+   "label": "유효기간",
+   "photo": "euent_b",
+   "q": "한 번 받으면 얼마나 쓰나요?",
+   "head": "ETIAS 여행허가의 최대 [[유효기간]]이에요",
+   "num": "3년",
+   "body": [
+    "여권이 먼저 만료되면 그날까지만 유효해요.",
+    "새 여권을 받으면 ETIAS도 새로 받아야 해요."
+   ]
+  },
+  {
+   "label": "우리에게는?",
+   "photo": "euent_c",
+   "q": "지금 신청해야 하나요?",
+   "head": "ETIAS는 [[아직]] 신청을 받지 않아요",
+   "body": [
+    "EU는 ETIAS가 아직 운영 전이며 신청을 받지 않는다고 밝혔어요.",
+    "시작일은 몇 달 전에 알린다고 하니 공식 누리집을 확인하세요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "유럽 입국,",
+   "[[두 가지]] 변화"
+  ],
+  "items": [
+   "EES: 도장 대신 얼굴·지문 등록",
+   "ETIAS: 20유로, 최대 3년",
+   "ETIAS는 아직 신청 전"
+  ]
+ },
+ "caption_short": "유럽 여행, 입국 절차가 달라져요 🛂",
+ "caption_long": "유럽 여행, 여권 도장이 사라지고 있어요 🛂\n\nEU의 EES(출입국 시스템)는 비EU 국민의 단기 체류 출입국을 전자로 등록해요. 무비자 여행자가 받아야 할 ETIAS 여행허가도 준비 중이에요.\n\n• EES: 29개국에서 도장 대신 얼굴 사진·지문으로 기록\n• 예외: 키프로스·아일랜드는 계속 도장\n• ETIAS: 신청 수수료 20유로, 일부 면제\n• 유효기간: 최대 3년 또는 여권 만료일까지\n\nEU는 ETIAS가 아직 운영 전이며 신청을 받지 않는다고 밝혔어요. 시작일은 몇 달 전에 미리 알린다고 하니 공식 누리집을 확인하세요.\n\n출처: EU 공식 EES·ETIAS 누리집(travel-europe.europa.eu, 2026.12.17 확인)\n\n여러분은 여권에 찍히는 입국 도장이 사라지는 게 아쉬운가요? 예/아니오로 답해 주세요 👇",
+ "hashtags_broad": [
+  "#ESG",
+  "#여행",
+  "#유럽여행",
+  "#해외여행",
+  "#여행정보"
+ ],
+ "hashtags_niche": [
+  "#ETIAS",
+  "#EES",
+  "#유럽입국",
+  "#ESG관광",
+  "#ESG강의"
+ ],
+ "facts": [
+  {
+   "claim": "EES 정의, 29개국 목록, 단기 90/180일, 키프로스·아일랜드 도장",
+   "source_url": "https://travel-europe.europa.eu/ees/what-is-the-ees",
+   "quote_or_location": "'automated IT system for registering non-EU nationals travelling for a short stay'; 국가 목록 Austria~Switzerland 29개; 'In Cyprus and Ireland ... passports will still be stamped manually'"
+  },
+  {
+   "claim": "첫 통과 시 얼굴 사진·지문, 도장 없음",
+   "source_url": "https://travel-europe.europa.eu/ees/ltr/how-does-the-ees-work",
+   "quote_or_location": "'Passport control officers will take a photo of your face and/or scan your fingerprints ... Your passport ... will not be stamped.'"
+  },
+  {
+   "claim": "ETIAS 30개국, 20유로·일부 면제, 최대 3년/여권 만료, 새 여권 시 재신청, 미운영·시작일 몇 달 전 공지",
+   "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+   "quote_or_location": "'ETIAS is currently not in operation and no applications ... are collected'; 'inform about the specific date ... several months prior'; 'valid for up to three years or until the passport expires'; 'If you get a new passport, you need to get a new ETIAS'; 'costs EUR 20, though some travellers are exempt'"
+  },
+  {
+   "claim": "후보 원래 주제 '2027 새 관광세'는 뉴스 기반·원문 미확인 → 제외, ETIAS 2027 시작도 공식 날짜 없음",
+   "source_url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+   "quote_or_location": "12-17 확인"
+  }
+ ]
+}

@@ -99,7 +99,7 @@
   ],
   "title_text": "여름 휴가, 봄으로 옮겨질까?",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "count": 8,
   "facts": [
     {
@@ -134,5 +134,8 @@
     "facts": "ok",
     "checked_at": "2026-12-11T23:23+09:00",
     "by": "게시 전 검수(12-11 사용자 규칙)"
-  }
+  },
+  "media_id": "18025179677731413",
+  "permalink": "https://www.instagram.com/p/Dg2T8lSoGf0/",
+  "published_at": "2026-12-12T12:32:42+0000"
 }

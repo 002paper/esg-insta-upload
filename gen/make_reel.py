@@ -141,10 +141,13 @@ def main():
     src, out = args[0], args[1]
     os.makedirs(out, exist_ok=True)
     slides = sorted(glob.glob(os.path.join(src, 'slide_*.jpg')))
-    n = len(slides)
     post = json.load(open(os.path.join(src, 'post.json'), encoding='utf-8'))
     rj = os.path.join(src, 'reel.json')
-    lines = json.load(open(rj, encoding='utf-8'))['narration'] if os.path.exists(rj) else auto_narration(post, n)
+    rjd = json.load(open(rj, encoding='utf-8')) if os.path.exists(rj) else {}
+    if rjd.get('slides'):  # 12-15 규칙: 릴스는 20초 이내, 3~4장만 (1부터 센 장 번호)
+        slides = [slides[k - 1] for k in rjd['slides']]
+    n = len(slides)
+    lines = rjd['narration'] if rjd else auto_narration(post, n)
     assert len(lines) == n, f'대사 {len(lines)}개 ≠ 슬라이드 {n}장'
 
     tmp = tempfile.mkdtemp()
