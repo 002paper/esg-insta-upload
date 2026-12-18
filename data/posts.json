@@ -869,5 +869,32 @@
       "#ESG강의"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-18-3",
+    "date": "2026-12-18",
+    "day": 10,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-18T17:30:00+09:00",
+    "published_at": "2026-12-18T08:35:27+0000",
+    "media_id": "18186961291437345",
+    "permalink": "https://www.instagram.com/p/DhFVkj0DTzH/",
+    "kind": "term",
+    "title_text": "생태관광, 법에는 뭐라고?",
+    "topic": "자연환경보전법 생태관광 정의",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "broad",
+    "hashtags": [
+      "#ESG",
+      "#국내여행",
+      "#자연",
+      "#친환경",
+      "#여행정보"
+    ],
+    "count": 8
   }
 ]
