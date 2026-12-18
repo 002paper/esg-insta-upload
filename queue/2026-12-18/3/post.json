@@ -118,7 +118,8 @@
   ],
   "title_text": "생태관광, 법에는 뭐라고?",
   "approved": true,
-  "status": "scheduled",
+  "status": "error",
   "count": 8,
-  "review_status": "user_approved"
+  "review_status": "user_approved",
+  "error": "400 17841475342656451/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"아직 준비가 완료되지 않아 미디어를 게시할 수 없습니다. 잠시만 기다려주세요\",\"error_user_title\":\"게시할 수 없음\",\"fbtrace_id\":\"Ay4gd27zGDW0RwhOn52rYCc\"}}"
 }
