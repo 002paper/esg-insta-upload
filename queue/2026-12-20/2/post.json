@@ -114,13 +114,13 @@
   "publish_at": "2026-12-20T12:10:00+09:00",
   "cta": "B",
   "caption_type": "long",
-  "hashtag_type": "broad",
+  "hashtag_type": "niche",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#호텔",
-    "#친환경",
-    "#여행정보"
+    "#일회용품줄이기",
+    "#제로웨이스트여행",
+    "#지속가능관광",
+    "#ESG강의",
+    "#ESG투어"
   ],
   "title_text": "호텔 칫솔·샴푸, 왜 안 줄까?",
   "approved": false,

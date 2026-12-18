@@ -3,11 +3,11 @@
   "source_url": "https://www.law.go.kr/법령/자원의절약과재활용촉진에관한법률",
   "title_text": "호텔 칫솔·샴푸, 왜 안 줄까?",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#호텔",
-    "#친환경",
-    "#여행정보"
+    "#일회용품줄이기",
+    "#제로웨이스트여행",
+    "#지속가능관광",
+    "#ESG강의",
+    "#ESG투어"
   ],
   "theme": "photo",
   "style": "number",
@@ -24,5 +24,6 @@
   "date": "2026-12-20",
   "day": 12,
   "band": "점심",
-  "review_status": "user_approved"
+  "review_status": "user_approved",
+  "hashtag_type": "niche"
 }

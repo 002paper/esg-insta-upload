@@ -110,13 +110,13 @@
   "publish_at": "2026-12-22T08:30:00+09:00",
   "cta": "B",
   "caption_type": "long",
-  "hashtag_type": "broad",
+  "hashtag_type": "niche",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#지속가능성",
-    "#친환경",
-    "#여행정보"
+    "#재생관광",
+    "#지속가능관광",
+    "#리제너러티브",
+    "#ESG강의",
+    "#ESG투어"
   ],
   "title_text": "재생관광, 다음 단계일까?",
   "approved": true,
