@@ -950,5 +950,32 @@
       "#ESG교육"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-19-2-reel",
+    "date": "2026-12-19",
+    "day": 11,
+    "slot": 2,
+    "band": "점심",
+    "publish_at": "2026-12-19T13:10:00+09:00",
+    "published_at": "2026-12-19T04:12:31+0000",
+    "media_id": "18006499664812509",
+    "permalink": "https://www.instagram.com/reel/DhHcOxuNrHq/",
+    "kind": "reel",
+    "title_text": "오버투어리즘, 정확히 뭘까?",
+    "topic": "오버투어리즘 정의",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#여행트렌드",
+      "#착한여행",
+      "#녹색여행",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": null
   }
 ]
