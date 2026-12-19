@@ -1004,5 +1004,32 @@
       "#ESG교육"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-20-1",
+    "date": "2026-12-20",
+    "day": 12,
+    "slot": 1,
+    "band": "아침",
+    "publish_at": "2026-12-20T08:30:00+09:00",
+    "published_at": "2026-12-19T23:32:45+0000",
+    "media_id": "18050105447831517",
+    "permalink": "https://www.instagram.com/p/DhJhDD3CXix/",
+    "kind": "term",
+    "title_text": "무장애관광, 법은 뭐라고 할까?",
+    "topic": "관광진흥법 무장애·취약계층 관광 지원",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#무장애여행",
+      "#무장애관광",
+      "#열린관광",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": 8
   }
 ]
