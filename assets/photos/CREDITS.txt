@@ -185,3 +185,4 @@ js_ambulance.jpg https://unsplash.com/photos/49c3OY5hHc0 (Unsplash License)
 js_end_coast.jpg https://unsplash.com/photos/rbmFBG9duEw (Unsplash License)
 blog_saf_thumb.jpg https://unsplash.com/photos/r1sVib5QYU4 (Unsplash License) [네이버 블로그 01 SAF 썸네일, Unleashed Agency]
 blog_ees_thumb.jpg https://unsplash.com/photos/e1RI3wRelqM (Unsplash License) [네이버 블로그 02 EES·ETIAS 썸네일, Daniel Schludi]
+blog_np_thumb.jpg https://unsplash.com/photos/kEdb44JSwK8 (Unsplash License) [네이버 블로그 03 국립공원 겨울 썸네일, Nicolas J Leclercq]
