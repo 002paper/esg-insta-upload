@@ -1,5 +1,5 @@
 {
- "n_posts": 28,
+ "n_posts": 29,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -66,19 +66,19 @@
    "avg_profile_visits": 0.0
   },
   {
-   "value": "12:10",
-   "label": "12:10",
-   "n": 2,
-   "avg_score": 7.05,
-   "avg_reach": 73.0,
-   "avg_profile_visits": 0.0
-  },
-  {
    "value": "21:30",
    "label": "21:30",
    "n": 2,
    "avg_score": 6.54,
    "avg_reach": 18.0,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": "12:10",
+   "label": "12:10",
+   "n": 3,
+   "avg_score": 5.67,
+   "avg_reach": 94.7,
    "avg_profile_visits": 0.0
   },
   {
@@ -126,9 +126,9 @@
   {
    "value": null,
    "label": null,
-   "n": 8,
-   "avg_score": 6.02,
-   "avg_reach": 68.1,
+   "n": 9,
+   "avg_score": 5.67,
+   "avg_reach": 75.9,
    "avg_profile_visits": 0.0
   }
  ],
@@ -136,40 +136,40 @@
   {
    "value": "photo",
    "label": "photo",
-   "n": 28,
-   "avg_score": 31.14,
-   "avg_reach": 28.0,
-   "avg_profile_visits": 0.11
+   "n": 29,
+   "avg_score": 30.16,
+   "avg_reach": 31.8,
+   "avg_profile_visits": 0.1
   }
  ],
  "style": [
   {
    "value": "number",
    "label": "숫자 카드형",
-   "n": 28,
-   "avg_score": 31.14,
-   "avg_reach": 28.0,
-   "avg_profile_visits": 0.11
+   "n": 29,
+   "avg_score": 30.16,
+   "avg_reach": 31.8,
+   "avg_profile_visits": 0.1
   }
  ],
  "combo": [
   {
    "value": "photo+number",
    "label": "photo+number",
-   "n": 28,
-   "avg_score": 31.14,
-   "avg_reach": 28.0,
-   "avg_profile_visits": 0.11
+   "n": 29,
+   "avg_score": 30.16,
+   "avg_reach": 31.8,
+   "avg_profile_visits": 0.1
   }
  ],
  "cta": [
   {
    "value": "A",
    "label": "CTA A(강의 필요?)",
-   "n": 15,
-   "avg_score": 36.2,
-   "avg_reach": 22.5,
-   "avg_profile_visits": 0.13
+   "n": 16,
+   "avg_score": 34.12,
+   "avg_reach": 29.7,
+   "avg_profile_visits": 0.12
   },
   {
    "value": "B",
@@ -208,9 +208,9 @@
   {
    "value": null,
    "label": null,
-   "n": 9,
-   "avg_score": 5.45,
-   "avg_reach": 73.3,
+   "n": 10,
+   "avg_score": 5.19,
+   "avg_reach": 79.8,
    "avg_profile_visits": 0.0
   }
  ],
@@ -234,9 +234,9 @@
   {
    "value": null,
    "label": null,
-   "n": 9,
-   "avg_score": 5.45,
-   "avg_reach": 73.3,
+   "n": 10,
+   "avg_score": 5.19,
+   "avg_reach": 79.8,
    "avg_profile_visits": 0.0
   }
  ],
