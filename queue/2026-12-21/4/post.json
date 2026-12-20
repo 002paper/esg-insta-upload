@@ -136,7 +136,8 @@
     "#ESG교육"
   ],
   "title_text": "고래 관광지 뒤 주민은 안녕할까요?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
