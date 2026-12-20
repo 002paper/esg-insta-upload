@@ -124,13 +124,13 @@
   "publish_at": "2026-12-22T19:00:00+09:00",
   "cta": "A",
   "caption_type": "long",
-  "hashtag_type": "broad",
+  "hashtag_type": "niche",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#해외여행",
-    "#유럽여행",
-    "#여행정보"
+    "#여행트렌드",
+    "#유럽여행팁",
+    "#기후행동",
+    "#지속가능한여행",
+    "#ESG교육"
   ],
   "title_text": "여행지 회복력, 무엇으로 잴까?",
   "approved": true,

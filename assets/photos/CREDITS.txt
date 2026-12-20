@@ -176,5 +176,12 @@ euent_a.jpg https://unsplash.com/photos/LlPsdNGerxQ (Unsplash License)
 euent_b.jpg https://unsplash.com/photos/0QUf_a6ggHE (Unsplash License)
 euent_c.jpg https://unsplash.com/photos/WuD-H9IQnfg (Unsplash License)
 euent_d.jpg https://unsplash.com/photos/21UdVhT6YwI (Unsplash License)
+js_cover_hill.jpg https://unsplash.com/photos/2lyMVN7HHP0 (Unsplash License)
+js_alley.jpg https://unsplash.com/photos/cJlfpAU8Zdg (Unsplash License)
+js_ulsan_ind.jpg https://unsplash.com/photos/XWdVGw_x0K4 (Unsplash License)
+js_whale_bone.jpg https://unsplash.com/photos/fZYUmPBKyns (Unsplash License)
+js_yard.jpg https://unsplash.com/photos/2zHn3f-A1eU (Unsplash License)
+js_ambulance.jpg https://unsplash.com/photos/49c3OY5hHc0 (Unsplash License)
+js_end_coast.jpg https://unsplash.com/photos/rbmFBG9duEw (Unsplash License)
 blog_saf_thumb.jpg https://unsplash.com/photos/r1sVib5QYU4 (Unsplash License) [네이버 블로그 01 SAF 썸네일, Unleashed Agency]
 blog_ees_thumb.jpg https://unsplash.com/photos/e1RI3wRelqM (Unsplash License) [네이버 블로그 02 EES·ETIAS 썸네일, Daniel Schludi]

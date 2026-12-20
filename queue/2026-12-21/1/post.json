@@ -122,13 +122,13 @@
   "publish_at": "2026-12-21T07:30:00+09:00",
   "cta": "A",
   "caption_type": "long",
-  "hashtag_type": "broad",
+  "hashtag_type": "niche",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#지속가능성",
-    "#친환경",
-    "#여행정보"
+    "#친환경인증",
+    "#에코투어",
+    "#녹색여행",
+    "#지속가능한여행",
+    "#ESG교육"
   ],
   "title_text": "GSTC 기준, 무엇을 볼까?",
   "approved": true,

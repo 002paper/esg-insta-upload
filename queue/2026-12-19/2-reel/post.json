@@ -3,11 +3,11 @@
   "source_url": "https://www.e-unwto.org/doi/book/10.18111/9789284419999",
   "title_text": "오버투어리즘, 정확히 뭘까?",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#지속가능성",
-    "#친환경",
-    "#여행정보"
+    "#여행트렌드",
+    "#착한여행",
+    "#녹색여행",
+    "#지속가능한여행",
+    "#ESG교육"
   ],
   "theme": "photo",
   "style": "number",
@@ -16,7 +16,7 @@
   "duration": 19.9,
   "voice": "ko-KR-SunHiNeural",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "id": "2026-12-19-2-reel",
   "publish_at": "2026-12-19T13:10:00+09:00",
   "cta": "A",
@@ -24,5 +24,9 @@
   "date": "2026-12-19",
   "day": 11,
   "band": "점심",
-  "review_status": "user_approved"
+  "review_status": "user_approved",
+  "hashtag_type": "niche",
+  "media_id": "18006499664812509",
+  "permalink": "https://www.instagram.com/reel/DhHcOxuNrHq/",
+  "published_at": "2026-12-19T04:12:31+0000"
 }

@@ -131,13 +131,13 @@
   "publish_at": "2026-12-20T17:30:00+09:00",
   "cta": "A",
   "caption_type": "long",
-  "hashtag_type": "broad",
+  "hashtag_type": "niche",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#지속가능성",
-    "#친환경",
-    "#여행정보"
+    "#ESG경영",
+    "#지속가능경영",
+    "#기후행동",
+    "#지속가능한여행",
+    "#ESG교육"
   ],
   "title_text": "ESG, 한 문장으로 말하면?",
   "approved": true,

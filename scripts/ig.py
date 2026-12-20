@@ -45,15 +45,26 @@ def find_recent(caption, minutes=20, strict=False):
 
 def publish(creation_id, caption):
     """media_publish 가 '차단' 등 오류를 내도 실제로는 올라간 경우가 있어 확인 후 판단."""
-    try:
-        pub = call('POST', f'{UID}/media_publish', creation_id=creation_id)
-    except ApiError:
+    for attempt in range(6):
+        try:
+            pub = call('POST', f'{UID}/media_publish', creation_id=creation_id)
+            break
+        except ApiError as e:
+            # 2207027 '아직 준비가 완료되지 않음' 은 잠시 뒤 다시 시도하면 됨
+            if '2207027' in str(e) and attempt < 5:
+                print('  미디어 준비 중 → 20초 뒤 다시 시도')
+                time.sleep(20)
+                continue
+            err = e
+            pub = None
+            break
+    if pub is None:
         time.sleep(10)
         got = find_recent(caption)
         if got:
             print('  오류 응답이었지만 실제로 게시됨 → 게시 완료로 기록')
             return got
-        raise
+        raise err
     info = call('GET', pub['id'], fields='permalink,timestamp')
     return pub['id'], info.get('permalink', ''), info.get('timestamp', '')
 

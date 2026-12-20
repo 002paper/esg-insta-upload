@@ -117,13 +117,13 @@
   "publish_at": "2026-12-21T19:00:00+09:00",
   "cta": "B",
   "caption_type": "long",
-  "hashtag_type": "broad",
+  "hashtag_type": "niche",
   "hashtags": [
-    "#ESG",
-    "#여행",
-    "#지속가능성",
-    "#친환경",
-    "#여행정보"
+    "#넷제로",
+    "#탄소중립실천",
+    "#기후행동",
+    "#지속가능한여행",
+    "#ESG교육"
   ],
   "title_text": "영국 항공유, 무엇이 바뀌나?",
   "approved": true,
