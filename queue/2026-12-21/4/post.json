@@ -1,0 +1,142 @@
+{
+  "topic": "장생포 고래문화특구 뒤편 마을과 ESG의 S",
+  "kind": "case",
+  "region": "domestic",
+  "source_url": "https://news.nate.com/view/20261219n07387",
+  "title": [
+    "고래 관광지 뒤",
+    "[[주민]]은 안녕할까요?"
+  ],
+  "subtitle": "울산 장생포, 관광개발과 이웃의 삶",
+  "source": "출처 · 연합뉴스TV 보도 (2026.12.19) · GSTC 목적지 기준 v2.0 (2019)",
+  "photos": {
+    "cover": "js_cover_hill",
+    "end": "js_end_coast"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "js_alley",
+      "q": "장생포 관광지 뒤편에는 무엇이 있나요?",
+      "head": "골목이 좁은 [[오래된 마을]]이 있어요",
+      "body": [
+        "연합뉴스TV는 소방차와 구급차가 마을 안으로 들어가기 어렵다고 보도했어요.",
+        "보도에 따르면 도시가스도 들어오지 않는 집에서 주민들이 살고 있어요."
+      ],
+      "num": "46가구"
+    },
+    {
+      "label": "왜?",
+      "photo": "js_ulsan_ind",
+      "q": "이 마을은 왜 그대로 남았나요?",
+      "head": "공단 피해 [[이주정책]]에서 마을이 빠졌어요",
+      "body": [
+        "보도에 따르면 정부는 울산·온산공단 피해 주민 이주정책에 매암동·여천동 등을 넣었어요.",
+        "장생포동은 행정구역을 이유로 대상에서 빠졌다고 연합뉴스TV는 전했어요."
+      ],
+      "num": "1985년"
+    },
+    {
+      "label": "바로 옆에는",
+      "photo": "js_whale_bone",
+      "q": "마을 가까이에서는 어떤 사업이 진행되나요?",
+      "head": "고래박물관 일대에서 [[관광개발]]이 진행 중이에요",
+      "body": [
+        "연합뉴스TV는 마을에서 1.5km 떨어진 곳에서 2027년까지 사업이 추진된다고 보도했어요.",
+        "남구청은 건물 보상과 재정 여건을 이유로 마을 정비에 난색을 보이고 있다고 전했어요."
+      ],
+      "num": "453억 원"
+    },
+    {
+      "label": "ESG의 S",
+      "photo": "js_yard",
+      "q": "국제 기준은 주민을 어떻게 보나요?",
+      "head": "국제 기준은 관광 계획에 [[주민 참여]]를 요구해요",
+      "body": [
+        "GSTC 목적지 기준 A5는 지속가능한 관광 계획과 관리에 주민 참여를 보장하고 장려하라고 정해요(번역).",
+        "B4는 기업·방문객·주민이 지역사회에 기여할 수 있는 체계를 갖추라고 정해요(번역)."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "js_ambulance",
+      "q": "여행자는 무엇을 생각해 볼 수 있을까요?",
+      "head": "관광지가 커질수록 [[옆 이웃]]도 함께 봐야 해요",
+      "body": [
+        "관광의 이익과 안전이 가까운 주민에게도 닿는지 함께 살펴야 해요.",
+        "다음에 장생포를 찾는다면 축제장 뒤편 마을도 한 번 떠올려 주세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "관광 성장과",
+      "[[주민 안전]]은 함께"
+    ],
+    "items": [
+      "보도: 마을 46가구, 소방차·구급차 진입 어려움",
+      "보도: 1985년 공단 이주정책에서 행정구역 이유로 제외",
+      "GSTC 기준: 관광 계획에 주민 참여 보장(A5)"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "마을에 46가구, 소방차·구급차 진입 어려움, 도시가스 없음",
+      "source_url": "https://news.nate.com/view/20261219n07387",
+      "quote_or_location": "연합뉴스TV 김단비 기자 리포트(2026.12.19 입력): 소방차는커녕 구급차도 들어갈 엄두를 못 냅니다 / 도시가스도 들어오지 않은 열악한 환경에도 46가구"
+    },
+    {
+      "claim": "1985년 울산·온산공단 피해 주민 이주정책, 매암동·여천동 포함, 장생포동은 행정구역 이유로 제외",
+      "source_url": "https://news.nate.com/view/20261219n07387",
+      "quote_or_location": "같은 리포트: 1985년 정부는 울산·온산공단 피해 주민 이주정책을 추진 / 장생포동은 행정구역을 이유로 제외"
+    },
+    {
+      "claim": "남구청, 건물 보상·재정여건 이유로 난색",
+      "source_url": "https://news.nate.com/view/20261219n07387",
+      "quote_or_location": "같은 리포트: 관할 지자체인 남구청은 건물 보상과 재정여건 등을 이유로 난색"
+    },
+    {
+      "claim": "마을에서 1.5km, 고래박물관 일원 2027년까지 453억 원 관광개발",
+      "source_url": "https://news.nate.com/view/20261219n07387",
+      "quote_or_location": "같은 리포트: 1.5km밖에 떨어지지 않은 고래박물관 일원에는 2027년까지 453억 원 규모의 관광개발사업"
+    },
+    {
+      "claim": "GSTC A5 주민 참여",
+      "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Destination-Criteria-v2.0-with-SDGs.pdf",
+      "quote_or_location": "A5 Resident engagement and feedback: The destination enables and promotes public participation in sustainable destination planning and management. (v2.0, 6 Dec 2019)"
+    },
+    {
+      "claim": "GSTC B4 지역사회 지원",
+      "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Destination-Criteria-v2.0-with-SDGs.pdf",
+      "quote_or_location": "B4 Support for community: The destination has a system to enable and encourage enterprises, visitors, and the public to contribute to community and sustainability initiatives in a responsible manner."
+    },
+    {
+      "claim": "GSTC 목적지 기준 v2.0 이 현행(2026.2 개정 착수, 새 판 미발표)",
+      "source_url": "https://www.gstc.org/tag/gstc-destination-standard/",
+      "quote_or_location": "revision of the GSTC Destination Standard version 2.0 has officially begun (2026.2.2)"
+    }
+  ],
+  "review": "검수(12-20): ① 문법 소리 내어 읽음, 6장 'ESG의 S예요' 단정 문장을 의견형으로 수정 ② 원문 일치: 보도 수치 4건은 모두 '연합뉴스TV 보도'로 명시, 리포트 문장과 대조함. GSTC A5·B4는 v2.0 원문과 대조(번역 표시) ③ 팩트체크: 46가구·1985년·1.5km·2027년·453억 원·남구청 난색 모두 리포트 전문과 일치. 지자체 원문 자료는 찾지 못함(보고함). 다른 보도와 수치 차이(울산매일 2021 47가구, 경상일보 2026.10 26통 14가구). 주민 얼굴·이름·TV 화면 미사용. 사진 7장 모두 새 사진(CREDITS 확인).",
+  "id": "2026-12-21-4",
+  "date": "2026-12-21",
+  "day": 13,
+  "slot": 4,
+  "band": "아침",
+  "publish_at": "2026-12-21T17:30:00+09:00",
+  "theme": "photo",
+  "style": "number",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#공정관광",
+    "#공정여행",
+    "#ESG경영",
+    "#지속가능한여행",
+    "#ESG교육"
+  ],
+  "title_text": "고래 관광지 뒤 주민은 안녕할까요?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
