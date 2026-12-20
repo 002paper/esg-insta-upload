@@ -1,5 +1,5 @@
 {
- "n_posts": 27,
+ "n_posts": 28,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -12,10 +12,10 @@
   {
    "value": "08:30",
    "label": "08:30",
-   "n": 3,
-   "avg_score": 95.0,
-   "avg_reach": 4.7,
-   "avg_profile_visits": 0.67
+   "n": 4,
+   "avg_score": 83.75,
+   "avg_reach": 4.5,
+   "avg_profile_visits": 0.5
   },
   {
    "value": "22:25",
@@ -34,6 +34,14 @@
    "avg_profile_visits": 0.0
   },
   {
+   "value": "19:00",
+   "label": "19:00",
+   "n": 4,
+   "avg_score": 35.42,
+   "avg_reach": 6.8,
+   "avg_profile_visits": 0.25
+  },
+  {
    "value": "22:30",
    "label": "22:30",
    "n": 4,
@@ -48,14 +56,6 @@
    "avg_score": 33.33,
    "avg_reach": 6.0,
    "avg_profile_visits": 0.0
-  },
-  {
-   "value": "19:00",
-   "label": "19:00",
-   "n": 4,
-   "avg_score": 29.17,
-   "avg_reach": 6.5,
-   "avg_profile_visits": 0.25
   },
   {
    "value": "07:30",
@@ -110,10 +110,10 @@
   {
    "value": "아침",
    "label": "아침",
-   "n": 6,
-   "avg_score": 54.64,
-   "avg_reach": 6.3,
-   "avg_profile_visits": 0.33
+   "n": 7,
+   "avg_score": 57.55,
+   "avg_reach": 6.1,
+   "avg_profile_visits": 0.29
   },
   {
    "value": "저녁",
@@ -136,9 +136,9 @@
   {
    "value": "photo",
    "label": "photo",
-   "n": 27,
-   "avg_score": 29.51,
-   "avg_reach": 28.9,
+   "n": 28,
+   "avg_score": 31.14,
+   "avg_reach": 28.0,
    "avg_profile_visits": 0.11
   }
  ],
@@ -146,9 +146,9 @@
   {
    "value": "number",
    "label": "숫자 카드형",
-   "n": 27,
-   "avg_score": 29.51,
-   "avg_reach": 28.9,
+   "n": 28,
+   "avg_score": 31.14,
+   "avg_reach": 28.0,
    "avg_profile_visits": 0.11
   }
  ],
@@ -156,9 +156,9 @@
   {
    "value": "photo+number",
    "label": "photo+number",
-   "n": 27,
-   "avg_score": 29.51,
-   "avg_reach": 28.9,
+   "n": 28,
+   "avg_score": 31.14,
+   "avg_reach": 28.0,
    "avg_profile_visits": 0.11
   }
  ],
@@ -167,17 +167,17 @@
    "value": "A",
    "label": "CTA A(강의 필요?)",
    "n": 15,
-   "avg_score": 34.54,
-   "avg_reach": 22.4,
+   "avg_score": 36.2,
+   "avg_reach": 22.5,
    "avg_profile_visits": 0.13
   },
   {
    "value": "B",
    "label": "CTA B(팀과 나눠요)",
-   "n": 9,
-   "avg_score": 27.83,
-   "avg_reach": 32.1,
-   "avg_profile_visits": 0.11
+   "n": 10,
+   "avg_score": 30.04,
+   "avg_reach": 29.3,
+   "avg_profile_visits": 0.1
   },
   {
    "value": null,
@@ -192,10 +192,10 @@
   {
    "value": "long",
    "label": "정보+질문 캡션",
-   "n": 12,
-   "avg_score": 42.56,
-   "avg_reach": 6.2,
-   "avg_profile_visits": 0.25
+   "n": 13,
+   "avg_score": 45.06,
+   "avg_reach": 6.1,
+   "avg_profile_visits": 0.23
   },
   {
    "value": "short",
@@ -226,10 +226,10 @@
   {
    "value": "broad",
    "label": "대형 해시태그",
-   "n": 12,
-   "avg_score": 36.11,
-   "avg_reach": 6.0,
-   "avg_profile_visits": 0.17
+   "n": 13,
+   "avg_score": 39.1,
+   "avg_reach": 5.9,
+   "avg_profile_visits": 0.15
   },
   {
    "value": null,
