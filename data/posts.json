@@ -1085,5 +1085,32 @@
       "#ESG교육"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-20-3",
+    "date": "2026-12-20",
+    "day": 12,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-20T21:30:00+09:00",
+    "published_at": "2026-12-20T12:32:59+0000",
+    "media_id": "18012271502990813",
+    "permalink": "https://www.instagram.com/p/DhK6Vdrj7i-/",
+    "kind": "term",
+    "title_text": "공정관광, 여행비는 어디로?",
+    "topic": "공정관광 정의",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#공정여행",
+      "#공정관광",
+      "#착한여행",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": 8
   }
 ]
