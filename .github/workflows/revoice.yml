@@ -1,0 +1,40 @@
+name: AI 영상 나레이션 다시 입히기
+
+# <폴더>/orig.wav(원본 소리) + voice.json(문장·시간) → 목소리만 빼고 또렷한 TTS로 다시 입힘 → revoiced.m4a
+# revoice_request.txt 에 폴더를 적어 푸시하면 실행.
+on:
+  push:
+    paths: ["revoice_request.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  revoice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 준비
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg >/dev/null
+          pip install -q edge-tts demucs torchaudio soundfile
+      - name: 다시 입히기
+        run: |
+          : > /tmp/done
+          while read -r F _; do
+            [[ "$F" =~ ^samples/[A-Za-z0-9_./-]+$ && "$F" != *..* ]] || continue
+            [ -f "$F/voice.json" ] && [ -f "$F/orig.wav" ] || continue
+            python3 gen/revoice.py "$F" && echo "$F/revoiced.m4a" >> /tmp/done && echo "$F/bed.wav" >> /tmp/done
+          done < revoice_request.txt
+      - name: 기록
+        run: |
+          git config user.name "esg-bot"
+          git config user.email "esg-bot@users.noreply.github.com"
+          xargs -a /tmp/done git add
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "나레이션 다시 입히기"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
