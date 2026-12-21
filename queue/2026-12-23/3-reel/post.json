@@ -16,5 +16,10 @@
   "duration": 14.4,
   "voice": "ko-KR-SunHiNeural",
   "approved": false,
-  "status": "draft"
+  "status": "scheduled",
+  "id": "2026-12-23-3-reel",
+  "publish_at": "2026-12-23T21:30:00+09:00",
+  "slot": 3,
+  "cta": "A",
+  "date": "2026-12-23"
 }
