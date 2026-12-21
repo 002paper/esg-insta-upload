@@ -1166,5 +1166,32 @@
       "#ESG교육"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-21-4",
+    "date": "2026-12-21",
+    "day": 13,
+    "slot": 4,
+    "band": "아침",
+    "publish_at": "2026-12-21T17:30:00+09:00",
+    "published_at": "2026-12-21T08:32:41+0000",
+    "media_id": "18004183740021499",
+    "permalink": "https://www.instagram.com/p/DhNDo8cFz4q/",
+    "kind": "case",
+    "title_text": "고래 관광지 뒤 주민은 안녕할까요?",
+    "topic": "장생포 고래문화특구 뒤편 마을과 ESG의 S",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#공정관광",
+      "#공정여행",
+      "#ESG경영",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": 8
   }
 ]
