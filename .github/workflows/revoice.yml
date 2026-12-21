@@ -27,8 +27,8 @@ jobs:
           : > /tmp/done
           while read -r F _; do
             [[ "$F" =~ ^samples/[A-Za-z0-9_./-]+$ && "$F" != *..* ]] || continue
-            [ -f "$F/voice.json" ] && [ -f "$F/orig.wav" ] || continue
-            python3 gen/revoice.py "$F" && echo "$F/revoiced.m4a" >> /tmp/done && echo "$F/bed.wav" >> /tmp/done
+            [ -f "$F/voice.json" ] || continue
+            python3 gen/revoice.py "$F" && ls -d "$F"/revoiced.m4a "$F"/bed.wav "$F"/tts 2>/dev/null >> /tmp/done
           done < revoice_request.txt
       - name: 기록
         run: |

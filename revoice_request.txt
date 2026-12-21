@@ -1,1 +1,1 @@
-samples/fun-ees
+samples/fun-access

@@ -5,6 +5,12 @@ import edge_tts
 F = sys.argv[1]
 cfg = json.load(open(f'{F}/voice.json', encoding='utf-8'))
 os.makedirs('/tmp/rv', exist_ok=True)
+if not os.path.exists(f'{F}/orig.wav'):
+    # 원본 소리가 없으면 문장별 mp3만 만든다(길이는 영상 쪽에서 맞춤)
+    os.makedirs(f'{F}/tts', exist_ok=True)
+    for i, L in enumerate(cfg['lines']):
+        asyncio.run(edge_tts.Communicate(L['text'], cfg['voice'], rate=cfg.get('rate', '+0%'), pitch=cfg.get('pitch', '+0Hz')).save(f'{F}/tts/line_{i:02d}.mp3'))
+    sys.exit(0)
 subprocess.run(['python3', '-m', 'demucs', '--two-stems=vocals', '-o', '/tmp/rv/sep', f'{F}/orig.wav'], check=True)
 bed = glob.glob('/tmp/rv/sep/*/orig/no_vocals.wav')[0]
 def dur(p):
