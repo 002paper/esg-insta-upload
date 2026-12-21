@@ -1,3 +1,2 @@
-samples/anim-footprint/voice-A
-samples/anim-footprint/voice-B
-samples/anim-footprint/voice-C
+samples/balkong-intro/voice-A
+samples/balkong-intro/voice-B
