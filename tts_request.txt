@@ -1,2 +1,2 @@
-samples/balkong-intro/voice-A
-samples/balkong-intro/voice-B
+samples/balkong-intro/voice-A2
+samples/balkong-intro/voice-A3
