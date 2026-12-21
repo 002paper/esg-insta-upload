@@ -1139,5 +1139,32 @@
       "#ESG교육"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-21-2-reel",
+    "date": "2026-12-21",
+    "day": 13,
+    "slot": 2,
+    "band": "점심",
+    "publish_at": "2026-12-21T13:10:00+09:00",
+    "published_at": "2026-12-21T04:12:20+0000",
+    "media_id": "18106782053636096",
+    "permalink": "https://www.instagram.com/reel/DhMlzOcNYPB/",
+    "kind": "reel",
+    "title_text": "탄소중립·넷제로, 같은 말일까?",
+    "topic": "탄소중립과 넷제로",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#탄소중립실천",
+      "#넷제로",
+      "#기후행동",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": null
   }
 ]
