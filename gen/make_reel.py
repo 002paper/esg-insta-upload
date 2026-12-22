@@ -141,6 +141,9 @@ def main():
     src, out = args[0], args[1]
     os.makedirs(out, exist_ok=True)
     slides = sorted(glob.glob(os.path.join(src, 'slide_*.jpg')))
+    rs = sorted(glob.glob(os.path.join(src, 'reel_*.jpg')))  # 12-22: 글자 줄인 릴스용 장이 있으면 그것을 씀
+    if rs and len(rs) == len(slides) and '--full-text' not in sys.argv:
+        slides = rs
     post = json.load(open(os.path.join(src, 'post.json'), encoding='utf-8'))
     rj = os.path.join(src, 'reel.json')
     rjd = json.load(open(rj, encoding='utf-8')) if os.path.exists(rj) else {}
