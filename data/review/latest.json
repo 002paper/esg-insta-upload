@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "n": 31,
+ "date": "2026-12-22",
+ "n": 36,
  "followers": [
   {
    "date": "2026-12-09",
@@ -49,41 +49,49 @@
   {
    "date": "2026-12-20",
    "followers": 28
+  },
+  {
+   "date": "2026-12-21",
+   "followers": 28
+  },
+  {
+   "date": "2026-12-22",
+   "followers": 29
   }
  ],
  "groups": {
   "format": {
    "캐러셀": {
-    "n": 21,
-    "avg_reach": 6.7,
-    "avg_likes": 2,
+    "n": 24,
+    "avg_reach": 6.8,
+    "avg_likes": 2.0,
     "avg_saved": 0,
     "avg_shares": 0.1,
-    "avg_profile_visits": 0.1,
+    "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 50.8
+    "avg_score": 51.6
    },
    "릴스": {
-    "n": 10,
-    "avg_reach": 80.1,
-    "avg_likes": 1.7,
-    "avg_saved": 0.1,
-    "avg_shares": 0.1,
+    "n": 12,
+    "avg_reach": 83.2,
+    "avg_likes": 2.1,
+    "avg_saved": 0.2,
+    "avg_shares": 0.5,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 5.3
+    "avg_score": 7.4
    }
   },
   "band": {
    "저녁": {
-    "n": 14,
-    "avg_reach": 14.7,
+    "n": 15,
+    "avg_reach": 14.3,
     "avg_likes": 1.8,
     "avg_saved": 0,
-    "avg_shares": 0,
+    "avg_shares": 0.1,
     "avg_profile_visits": 0.1,
     "avg_follows": 0,
-    "avg_score": 31.5
+    "avg_score": 35.2
    },
    "-": {
     "n": 9,
@@ -96,14 +104,24 @@
     "avg_score": 5.8
    },
    "아침": {
-    "n": 8,
-    "avg_reach": 6.2,
-    "avg_likes": 2.2,
+    "n": 10,
+    "avg_reach": 6.5,
+    "avg_likes": 2.1,
     "avg_saved": 0,
     "avg_shares": 0.2,
-    "avg_profile_visits": 0.2,
+    "avg_profile_visits": 0.3,
     "avg_follows": 0,
-    "avg_score": 78.5
+    "avg_score": 71.2
+   },
+   "점심": {
+    "n": 2,
+    "avg_reach": 98.5,
+    "avg_likes": 4,
+    "avg_saved": 1,
+    "avg_shares": 2.5,
+    "avg_profile_visits": null,
+    "avg_follows": null,
+    "avg_score": 17.8
    }
   },
   "caption_type": {
@@ -118,24 +136,24 @@
     "avg_score": 39.5
    },
    "-": {
-    "n": 10,
-    "avg_reach": 80.1,
-    "avg_likes": 1.7,
-    "avg_saved": 0.1,
-    "avg_shares": 0.1,
+    "n": 12,
+    "avg_reach": 83.2,
+    "avg_likes": 2.1,
+    "avg_saved": 0.2,
+    "avg_shares": 0.5,
     "avg_profile_visits": null,
     "avg_follows": null,
-    "avg_score": 5.3
+    "avg_score": 7.4
    },
    "long": {
-    "n": 15,
-    "avg_reach": 6.4,
+    "n": 18,
+    "avg_reach": 6.6,
     "avg_likes": 1.6,
     "avg_saved": 0,
-    "avg_shares": 0.1,
+    "avg_shares": 0.2,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 55.4
+    "avg_score": 55.7
    }
   },
   "hashtag_type": {
@@ -160,14 +178,14 @@
     "avg_score": 5.3
    },
    "niche": {
-    "n": 6,
-    "avg_reach": 7.8,
-    "avg_likes": 2.8,
-    "avg_saved": 0,
-    "avg_shares": 0,
+    "n": 11,
+    "avg_reach": 24.3,
+    "avg_likes": 2.7,
+    "avg_saved": 0.2,
+    "avg_shares": 0.5,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 52.4
+    "avg_score": 47.4
    }
   }
  },
@@ -438,9 +456,9 @@
   }
  ],
  "last7": {
-  "n": 10,
-  "avg_reach": 31.2,
-  "avg_score": 36.4
+  "n": 12,
+  "avg_reach": 41.3,
+  "avg_score": 44.2
  },
  "rows": [
   {
@@ -1062,6 +1080,106 @@
    "profile_visits": 0,
    "follows": 0,
    "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-19-1",
+   "title": "책임관광, 누가 책임질까?",
+   "format": "캐러셀",
+   "time": "07:30",
+   "band": "아침",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/DhG1a1_nlV5/",
+   "score": 71.4,
+   "reach": 7,
+   "views": 15,
+   "likes": 2,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 1,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-19-2-reel",
+   "title": "오버투어리즘, 정확히 뭘까?",
+   "format": "릴스",
+   "time": "13:10",
+   "band": "점심",
+   "caption_type": null,
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/reel/DhHcOxuNrHq/",
+   "score": 1.1,
+   "reach": 87,
+   "views": 99,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": null,
+   "follows": null,
+   "avg_watch_sec": 2.7
+  },
+  {
+   "id": "2026-12-19-3",
+   "title": "바르셀로나 숙박, 세금 또 오를까?",
+   "format": "캐러셀",
+   "time": "21:30",
+   "band": "저녁",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/DhIVjFTDDWg/",
+   "score": 87.5,
+   "reach": 8,
+   "views": 22,
+   "likes": 2,
+   "comments": 1,
+   "saved": 0,
+   "shares": 1,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-20-1",
+   "title": "무장애관광, 법은 뭐라고 할까?",
+   "format": "캐러셀",
+   "time": "08:30",
+   "band": "아침",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/DhJhDD3CXix/",
+   "score": 12.5,
+   "reach": 8,
+   "views": 19,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-20-2-reel",
+   "title": "호텔 칫솔·샴푸, 왜 안 줄까?",
+   "format": "릴스",
+   "time": "12:10",
+   "band": "점심",
+   "caption_type": null,
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/reel/DhJ6MmQBYsi/",
+   "score": 34.5,
+   "reach": 110,
+   "views": 147,
+   "likes": 7,
+   "comments": 6,
+   "saved": 2,
+   "shares": 5,
+   "profile_visits": null,
+   "follows": null,
+   "avg_watch_sec": 15.8
   }
  ]
 }
