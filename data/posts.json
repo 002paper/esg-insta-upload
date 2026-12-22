@@ -1249,6 +1249,33 @@
     "count": 8
   },
   {
+    "id": "2026-12-22-2-reel",
+    "date": "2026-12-22",
+    "day": 14,
+    "slot": 2,
+    "band": "점심",
+    "publish_at": "2026-12-22T12:10:00+09:00",
+    "published_at": "2026-12-22T03:13:21+0000",
+    "media_id": "18089635157358896",
+    "permalink": "https://www.instagram.com/reel/DhPD2DFB9wp/",
+    "kind": "reel",
+    "title_text": "싱가포르 출발 항공권, 녹색연료 부담금?",
+    "topic": "싱가포르 SAF 부담금",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#넷제로",
+      "#탄소중립실천",
+      "#여행트렌드",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": null
+  },
+  {
     "id": "2026-12-21-5-reel",
     "date": "2026-12-21",
     "day": null,
