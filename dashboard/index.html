@@ -656,7 +656,7 @@ function renderPick(){const A=$('#pickArea');A.replaceChildren();const c=S.cands
     try{localStorage.setItem(SK(m.id),JSON.stringify(S.pick));}catch(e){}};
   c.items.forEach(it=>{const d=el('label','cand');d.dataset.no=it.no;const cb=document.createElement('input');cb.type='checkbox';d.append(cb);const tx=el('div');const h=el('h3');h.append(el('span','no','#'+it.no+' '),document.createTextNode(it.title||''));tx.append(h);
     const meta=el('div','cmeta');meta.append(document.createTextNode((it.source||'').replace(/^출처\s*·\s*/,'')));const u=safeUrl(it.url);if(u){const a=el('a','lnk','원문');a.href=u;a.target='_blank';a.rel='noopener';a.onclick=e=>e.stopPropagation();meta.append(a);}meta.append(el('span','sl'));tx.append(meta);
-    if(it.summary)tx.append(el('p','csum',it.summary));d.append(tx);
+    if(it.summary)tx.append(el('p','csum',it.summary));if(it.why)tx.append(el('p','csum','선정 이유 · '+(it.pillar?it.pillar+' · ':'')+it.why));d.append(tx);
     cb.onchange=()=>{const no=+it.no;const i=S.pick.indexOf(no);if(cb.checked&&i<0){if(!m.weekly&&S.pick.length>=m.need){cb.checked=false;toast(`${m.need}개까지 고를 수 있어요.`);return;}S.pick.push(no);}else if(!cb.checked&&i>=0)S.pick.splice(i,1);upd();};lst.append(d);});
   upd();
   go.onclick=async()=>{if(S.pick.length<m.need){toast(`${m.need-S.pick.length}개 더 골라 주세요.`);return;}

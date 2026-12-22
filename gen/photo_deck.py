@@ -164,7 +164,9 @@ def plain(d, x, y, items, font, maxw, color, gap=1.55, wrapf=None):
 
 
 class PhotoDeck:
-    def __init__(self, post, F, wrap, handle, brand):
+    def __init__(self, post, F, wrap, handle, brand, minimal=False):
+        # minimal: 릴스용 장(12-22 분석: 화면 글자 줄이기). 장마다 제목 한 줄만, 설명은 나레이션으로.
+        self.minimal = minimal
         self.p, self.F, self.wrap = post, F, wrap
         self.handle, self.brand = handle, brand
         self.style = post.get('style', 'list')
@@ -173,6 +175,8 @@ class PhotoDeck:
     def chrome(self, d, n, total):
         F = self.F
         d.text((M, 64), self.brand, font=F('k', 28), fill=WHITE)
+        if self.minimal:
+            return
         fo = F('b', 26); w = d.textlength(self.handle, font=fo)
         d.text((W - M - w, 66), self.handle, font=fo, fill=SOFTW)
         # 진행 막대
@@ -206,19 +210,22 @@ class PhotoDeck:
         lines = []
         for s in p['title']:
             lines += rich_lines(d, s, fo, W - 2 * M)
-        sub = p.get('subtitle', '')
+        sub = '' if self.minimal else p.get('subtitle', '')
         subf = F('b', 36)
         sub_lines = self.wrap(d, sub, subf, W - 2 * M - 30)
-        chip_h = 26 + 24
+        chip_h = 0 if self.minimal else 26 + 24
         block_h = len(lines) * int(fo.size * 1.22) + 30 + len(sub_lines) * int(subf.size * 1.5) + 34 + chip_h
         y = H - 160 - block_h
         for s in lines:
             y = rich(d, M, y, s, fo, 10 ** 6, gap=1.22)
         y += 30
-        d.rectangle((M, y + 4, M + 8, y + len(sub_lines) * int(subf.size * 1.5) - 6), fill=LIME)
+        if sub_lines:
+            d.rectangle((M, y + 4, M + 8, y + len(sub_lines) * int(subf.size * 1.5) - 6), fill=LIME)
         for ln in sub_lines:
             d.text((M + 30, y), ln, font=subf, fill=SOFTW); y += int(subf.size * 1.5)
         y += 34
+        if self.minimal:
+            return im
         # 작은 태그 칩 (제목 아래)
         x = M
         for t in [p.get('tag', 'ESG × TOURISM')] + ([p['source'].replace('출처 · ', '')] if p.get('source') else []):
@@ -241,7 +248,8 @@ class PhotoDeck:
 
         def draw(dr, y):
             y0 = y
-            y = self.label(dr, M, y, f"{i + 1:02d}  {st.get('label', '')}") + 40
+            if not self.minimal:
+                y = self.label(dr, M, y, f"{i + 1:02d}  {st.get('label', '')}") + 40
             if self.style == 'number' and st.get('num'):
                 fo = F('k', NUM_SIZE)  # 모든 장 같은 크기
                 while dr.textlength(st['num'], font=fo) > maxw and fo.size > 90:
@@ -255,6 +263,8 @@ class PhotoDeck:
                 y = plain(dr, M + 70, y + 2, body_items, F('b', 38), maxw - 70, SOFTW, wrapf=self.wrap)
             else:
                 y = rich(dr, M, y, st['head'], F('k', 64), maxw, gap=1.28) + 30
+                if self.minimal:
+                    return y - y0
                 y = plain(dr, M, y, ((['“' + st['body'][0] + '”'] + st['body'][1:]) if st.get('quote') else st['body']), F('b', 38), maxw, SOFTW, wrapf=self.wrap)
             return y - y0
 
@@ -272,7 +282,7 @@ class PhotoDeck:
         for s in tk.get('title', []):
             y = rich(d, M, y, s, F('k', 70), W - 2 * M, gap=1.25)
         y += 50
-        for k, s in enumerate(tk.get('items', [])[:3]):
+        for k, s in enumerate([] if self.minimal else tk.get('items', [])[:3]):
             d.text((M, y), f'{k + 1}', font=F('k', 54), fill=LIME)
             yy = plain(d, M + 70, y + 8, [s], F('b', 38), W - 2 * M - 70, WHITE, wrapf=self.wrap)
             y = max(yy, y + 80) + 20
@@ -287,6 +297,9 @@ class PhotoDeck:
         for s in cta['title']:
             d.text((M, y), s, font=F('k', 80), fill=WHITE); y += 104
         y += 20
+        if self.minimal:
+            d.text((M, y + 20), cta['action'], font=F('k', 44), fill=LIME)
+            return im
         y = plain(d, M, y, cta['body'], F('b', 36), W - 2 * M, SOFTW, wrapf=self.wrap) + 40
         # 프로필 카드
         d.rounded_rectangle((M, y, W - M, y + 300), radius=28, fill=(250, 250, 248))

@@ -1,11 +1,7 @@
 {
- "date": "2026-12-22",
- "n": 36,
+ "date": "2026-12-23",
+ "n": 38,
  "followers": [
-  {
-   "date": "2026-12-09",
-   "followers": 1
-  },
   {
    "date": "2026-12-10",
    "followers": 2
@@ -57,19 +53,23 @@
   {
    "date": "2026-12-22",
    "followers": 29
+  },
+  {
+   "date": "2026-12-23",
+   "followers": 29
   }
  ],
  "groups": {
   "format": {
    "캐러셀": {
-    "n": 24,
-    "avg_reach": 6.8,
+    "n": 26,
+    "avg_reach": 6.9,
     "avg_likes": 2.0,
     "avg_saved": 0,
-    "avg_shares": 0.1,
+    "avg_shares": 0.2,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 51.6
+    "avg_score": 56.9
    },
    "릴스": {
     "n": 12,
@@ -84,18 +84,18 @@
   },
   "band": {
    "저녁": {
-    "n": 15,
-    "avg_reach": 14.3,
-    "avg_likes": 1.8,
+    "n": 17,
+    "avg_reach": 13.4,
+    "avg_likes": 1.9,
     "avg_saved": 0,
-    "avg_shares": 0.1,
+    "avg_shares": 0.2,
     "avg_profile_visits": 0.1,
     "avg_follows": 0,
-    "avg_score": 35.2
+    "avg_score": 45.8
    },
    "-": {
     "n": 9,
-    "avg_reach": 76.2,
+    "avg_reach": 76.3,
     "avg_likes": 1.8,
     "avg_saved": 0.1,
     "avg_shares": 0.1,
@@ -105,13 +105,13 @@
    },
    "아침": {
     "n": 10,
-    "avg_reach": 6.5,
+    "avg_reach": 6.6,
     "avg_likes": 2.1,
     "avg_saved": 0,
     "avg_shares": 0.2,
     "avg_profile_visits": 0.3,
     "avg_follows": 0,
-    "avg_score": 71.2
+    "avg_score": 70.3
    },
    "점심": {
     "n": 2,
@@ -146,14 +146,14 @@
     "avg_score": 7.4
    },
    "long": {
-    "n": 18,
-    "avg_reach": 6.6,
-    "avg_likes": 1.6,
+    "n": 20,
+    "avg_reach": 6.7,
+    "avg_likes": 1.8,
     "avg_saved": 0,
     "avg_shares": 0.2,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 55.7
+    "avg_score": 62.2
    }
   },
   "hashtag_type": {
@@ -169,7 +169,7 @@
    },
    "-": {
     "n": 10,
-    "avg_reach": 80.1,
+    "avg_reach": 80.2,
     "avg_likes": 1.7,
     "avg_saved": 0.1,
     "avg_shares": 0.1,
@@ -178,14 +178,14 @@
     "avg_score": 5.3
    },
    "niche": {
-    "n": 11,
-    "avg_reach": 24.3,
-    "avg_likes": 2.7,
+    "n": 13,
+    "avg_reach": 21.7,
+    "avg_likes": 2.8,
     "avg_saved": 0.2,
-    "avg_shares": 0.5,
+    "avg_shares": 0.6,
     "avg_profile_visits": 0.2,
     "avg_follows": 0,
-    "avg_score": 47.4
+    "avg_score": 58.7
    }
   }
  },
@@ -204,6 +204,26 @@
    "views": 10,
    "likes": 3,
    "comments": 1,
+   "saved": 0,
+   "shares": 1,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-20-4",
+   "title": "ESG, 한 문장으로 말하면?",
+   "format": "캐러셀",
+   "time": "17:30",
+   "band": "저녁",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/DhKe2odDmTr/",
+   "score": 150.0,
+   "reach": 4,
+   "views": 15,
+   "likes": 3,
+   "comments": 0,
    "saved": 0,
    "shares": 1,
    "profile_visits": 0,
@@ -263,26 +283,6 @@
    "reach": 4,
    "views": 11,
    "likes": 2,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "profile_visits": 1,
-   "follows": 0,
-   "avg_watch_sec": null
-  },
-  {
-   "id": "2026-12-10-3",
-   "title": "숙박비의 16%가 세금인 도시",
-   "format": "캐러셀",
-   "time": "19:00",
-   "band": "저녁",
-   "caption_type": "long",
-   "hashtag_type": "broad",
-   "permalink": "https://www.instagram.com/p/Dgw5J-IFzGU/",
-   "score": 100.0,
-   "reach": 6,
-   "views": 16,
-   "likes": 3,
    "comments": 0,
    "saved": 0,
    "shares": 0,
@@ -444,8 +444,8 @@
    "hashtag_type": null,
    "permalink": "https://www.instagram.com/reel/DhCTzTdio_7/",
    "score": 0.0,
-   "reach": 107,
-   "views": 121,
+   "reach": 108,
+   "views": 122,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -456,9 +456,9 @@
   }
  ],
  "last7": {
-  "n": 12,
-  "avg_reach": 41.3,
-  "avg_score": 44.2
+  "n": 14,
+  "avg_reach": 36.6,
+  "avg_score": 55.1
  },
  "rows": [
   {
@@ -951,8 +951,8 @@
    "hashtag_type": null,
    "permalink": "https://www.instagram.com/reel/DhCTzTdio_7/",
    "score": 0.0,
-   "reach": 107,
-   "views": 121,
+   "reach": 108,
+   "views": 122,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -1090,9 +1090,9 @@
    "caption_type": "long",
    "hashtag_type": "niche",
    "permalink": "https://www.instagram.com/p/DhG1a1_nlV5/",
-   "score": 71.4,
-   "reach": 7,
-   "views": 15,
+   "score": 62.5,
+   "reach": 8,
+   "views": 16,
    "likes": 2,
    "comments": 0,
    "saved": 0,
@@ -1132,7 +1132,7 @@
    "permalink": "https://www.instagram.com/p/DhIVjFTDDWg/",
    "score": 87.5,
    "reach": 8,
-   "views": 22,
+   "views": 23,
    "likes": 2,
    "comments": 1,
    "saved": 0,
@@ -1180,6 +1180,46 @@
    "profile_visits": null,
    "follows": null,
    "avg_watch_sec": 15.8
+  },
+  {
+   "id": "2026-12-20-4",
+   "title": "ESG, 한 문장으로 말하면?",
+   "format": "캐러셀",
+   "time": "17:30",
+   "band": "저녁",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/DhKe2odDmTr/",
+   "score": 150.0,
+   "reach": 4,
+   "views": 15,
+   "likes": 3,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
+  },
+  {
+   "id": "2026-12-20-3",
+   "title": "공정관광, 여행비는 어디로?",
+   "format": "캐러셀",
+   "time": "21:30",
+   "band": "저녁",
+   "caption_type": "long",
+   "hashtag_type": "niche",
+   "permalink": "https://www.instagram.com/p/DhK6Vdrj7i-/",
+   "score": 100.0,
+   "reach": 10,
+   "views": 24,
+   "likes": 3,
+   "comments": 2,
+   "saved": 0,
+   "shares": 1,
+   "profile_visits": 0,
+   "follows": 0,
+   "avg_watch_sec": null
   }
  ]
 }
