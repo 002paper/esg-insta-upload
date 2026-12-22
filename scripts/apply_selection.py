@@ -36,7 +36,7 @@ def is_save_type(item):
 
 
 def arrange_daily(nums, by_no, sizes):
-    """12-20 사용자 규칙: 하루 3개 = 캐러셀 1(슬롯 1, 정리형) + 릴스 2(슬롯 2·3).
+    """12-22 사용자 규칙: 하루 2개 = 캐러셀 1(슬롯 1, 정리형) + 릴스 1(슬롯 2). (12-20엔 3개였음, 하루 개수는 schedule 이 정함)
     날마다 정리형 1개를 슬롯 1에, 나머지를 뒤에 둔다. 다른 순서는 그대로(골고루 섞기 유지)."""
     save = [n for n in nums if is_save_type(by_no[n])]
     reel = [n for n in nums if not is_save_type(by_no[n])]
