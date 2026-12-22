@@ -1,0 +1,648 @@
+{
+ "id": "W2026-12-24",
+ "mode": "weekly",
+ "date": "2026-12-24",
+ "need": 21,
+ "schedule": [
+  {
+   "date": "2026-12-24",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "21:30"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "07:30"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "13:10"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "19:00"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "19:00"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "07:30"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "13:10"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "21:30"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "21:30"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "07:30"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:10"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:00"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "12:10"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:00"
+  }
+ ],
+ "status": "open",
+ "reel_every": 3,
+ "note": "주제 선택일 뿐 게시 승인이 아님. 고르면 제작 후 미리보기로 사용자 확인을 받은 것만 게시. 하루 3개 = 캐러셀(정리형) 1 + 릴스 2. 12-22 반응분석 반영: 릴스는 국내 여행자 생활형, 해외 제도·용어는 캐러셀, 용어는 비교형.",
+ "items": [
+  {
+   "no": 1,
+   "title": "KTX 표, 이제 몇 달 전부터 살 수 있을까요?",
+   "summary": "철도 승차권 예매가 출발 1개월 전에서 2개월 전으로 늘어 연말·명절 기차여행 계획이 쉬워짐",
+   "source": "국토교통부(정책브리핑 2026.11.2)",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148973714",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 2,
+   "title": "KTX·SRT 통합 뒤 기차 손님은 얼마나 늘었을까요?",
+   "summary": "고속철도 통합 두 달 하루 평균 이용객 12.6% 증가, 환승객 54.4% 증가",
+   "source": "국토교통부(정책브리핑 2026.11.5)",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975123",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 3,
+   "title": "ESG와 CSR, 둘 다 착한 경영인데 뭐가 다를까요?",
+   "summary": "EU의 CSR 정의와 2004년 'Who Cares Wins'의 ESG 용어 비교",
+   "source": "EU 집행위원회 COM(2011)681 · UN Global Compact(2004)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52011DC0681",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false
+  },
+  {
+   "no": 4,
+   "title": "섬 가는 배표, 청년은 얼마나 싸게 탈까요?",
+   "summary": "해수부 연안여객선 할인권 '바다로': 만 35세 이하 주중 최대 50% 할인, 2027.5.31까지",
+   "source": "해양수산부(2026.6.2)",
+   "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148965703",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 5,
+   "title": "가족이 함께 배로 제주 가면 얼마나 아낄까요?",
+   "summary": "'바다로' 가족권: 만 25세 이하 본인 포함 최대 5명, 특별교통대책기간 제외",
+   "source": "해양수산부 발표(헤럴드경제 2026.5.30)",
+   "url": "https://www.heraldk.com/article/2026053018000668949",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 6,
+   "title": "탄소 감축과 탄소 상쇄, 여행자는 무엇부터 할까요?",
+   "summary": "IPCC 용어집의 감축(mitigation)·상쇄(offset) 정의 비교",
+   "source": "IPCC SR1.5 용어집(2018)",
+   "url": "https://www.ipcc.ch/sr15/chapter/glossary/",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false
+  },
+  {
+   "no": 7,
+   "title": "서울 여행 하루 교통비, 5천 원이면 될까요?",
+   "summary": "기후동행카드 단기권 1일 5,000원~7일 2만 원, 외국인·단기 방문객용",
+   "source": "서울시 미디어허브(2026.1.20)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016842",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 8,
+   "title": "캐리어 끌고 공항 가지 않아도 될까요?",
+   "summary": "서울 지하철 9개 역에서 짐을 맡기면 인천공항까지 배송(또타러기지)",
+   "source": "서울시 미디어허브(2026.1.20)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016842",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 9,
+   "title": "오버투어리즘과 언더투어리즘, 둘 다 문제일까요?",
+   "summary": "UN Tourism 보고서의 과잉관광 정의와 관광 분산",
+   "source": "UN Tourism 'Overtourism?'(2018)",
+   "url": "https://www.e-unwto.org/doi/book/10.18111/9789284419999",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false
+  },
+  {
+   "no": 10,
+   "title": "해외 카드로 서울 지하철을 바로 탈 수 있을까요?",
+   "summary": "해외 신용카드 오픈루프 승차: 시내버스 2026, 지하철 2027, 수도권 2030 확대 계획",
+   "source": "서울시 미디어허브(2026.1.20)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016842",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 11,
+   "title": "한라산 겨울 산행, 몇 시까지 올라가야 할까요?",
+   "summary": "동절기(10.1~3.31) 성판악·관음사 입산 마감 오전 11시 30분 등 코스별 시간",
+   "source": "제주특별자치도 한라산국립공원관리소 발표(위키트리 2026.9.28)",
+   "url": "https://www.wikitree.co.kr/articles/1162513",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 12,
+   "title": "관광 수용력, 한 곳에 몇 명까지가 적당할까요?",
+   "summary": "UN Tourism 관광수용력(carrying capacity) 정의",
+   "source": "UN Tourism 'Overtourism?'(2018)",
+   "url": "https://www.e-unwto.org/doi/book/10.18111/9789284419999",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false
+  },
+  {
+   "no": 13,
+   "title": "한라산 몰래 산행, 걸리면 얼마를 낼까요?",
+   "summary": "비탐방로 무단출입 적발 2023년 30건→2025년 53건, 과태료 20만 원",
+   "source": "제주도의회 세계유산본부 업무보고(아시아경제 2026.7.16)",
+   "url": "https://view.asiae.co.kr/article/2026071608331280493",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 14,
+   "title": "눈 오는 날 국립공원, 어디까지 갈 수 있을까요?",
+   "summary": "겨울철 자연재난 대책기간(11.15~3.15) 위험지점 69곳 집중관리, 대설주의보 때 저지대만 개방",
+   "source": "국립공원공단 보도자료(2026.11.15)",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 15,
+   "title": "무장애관광과 열린관광지, 같은 말일까요?",
+   "summary": "관광진흥법의 취약계층 관광 지원 조항과 한국관광공사 열린관광지 기준 비교",
+   "source": "국가법령정보센터 관광진흥법 · 한국관광공사",
+   "url": "https://www.law.go.kr/법령/관광진흥법",
+   "kind": "term",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false
+  },
+  {
+   "no": 16,
+   "title": "산에서 라면 끓이면 과태료가 얼마일까요?",
+   "summary": "자연공원 지정 장소 밖 야영·취사·흡연 최대 200만 원 과태료(자연공원법)",
+   "source": "산림청 안내(정책브리핑 2025.11.14)",
+   "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148954680",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 17,
+   "title": "산에 쓰레기 두고 오면 과태료는 얼마일까요?",
+   "summary": "산림보호법: 쓰레기 투기 100만 원 이하 과태료, 클린산행 캠페인",
+   "source": "산림청 보도자료(2026.11.11)",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788790",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 18,
+   "title": "GSTC 인증과 인정, 한 글자 차이로 뭐가 다를까요?",
+   "summary": "GSTC의 인증(certification)·인정(accreditation) 구분",
+   "source": "GSTC 공식 누리집",
+   "url": "https://www.gstc.org/certification/",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false
+  },
+  {
+   "no": 19,
+   "title": "숙소 요금표가 안 붙어 있으면 어떻게 될까요?",
+   "summary": "외국인관광 도시민박업·한옥체험업도 요금 미게시·미준수 1회 적발 시 영업정지",
+   "source": "문화체육관광부 보도자료(2026.7.28)",
+   "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22610",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 20,
+   "title": "여행지에서 내 용기에 포장하면 얼마를 받을까요?",
+   "summary": "카본페이(탄소중립포인트): 개인 용기 식품 포장 1회 500원, 장바구니 50원",
+   "source": "기후에너지환경부·한국환경산업기술원(정책브리핑 2026.4.28)",
+   "url": "https://m.korea.kr/news/reporterView.do?newsId=148962659",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 21,
+   "title": "환경성적표지와 저탄소 인증, 무엇이 다를까요?",
+   "summary": "환경기술산업법의 환경성적표지(탄소발자국·저탄소제품) 구분",
+   "source": "국가법령정보센터 환경기술 및 환경산업 지원법",
+   "url": "https://www.law.go.kr/법령/환경기술및환경산업지원법",
+   "kind": "term",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false
+  },
+  {
+   "no": 22,
+   "title": "빈 페트병 하나는 몇 포인트가 될까요?",
+   "summary": "무인 회수기 네프론: 페트병·캔 개당 10포인트, 2,000포인트부터 현금 전환",
+   "source": "서울시 미디어허브(2026.3.23)",
+   "url": "https://mediahub.seoul.go.kr/archives/2017510",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 23,
+   "title": "탄소중립포인트 혜택, 몇 가구나 받고 있을까요?",
+   "summary": "탄소중립포인트 혜택받는 가구 8.9%에 그쳐(보도), 원문 통계 확인 필요",
+   "source": "보도(2025.9.4) → 기후에너지환경부 원문 확인 필요",
+   "url": "https://v.daum.net/v/20250904150031494",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 24,
+   "title": "생물다양성과 생태계서비스, 여행에선 어떻게 다를까요?",
+   "summary": "IPBES 용어집 정의 비교",
+   "source": "IPBES 용어집",
+   "url": "https://www.ipbes.net/glossary",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false
+  },
+  {
+   "no": 25,
+   "title": "휴게소 커피 한 잔, 앞으로 얼마가 될까요?",
+   "summary": "고속도로 휴게소 개편: 임대료 33%→8~9%, 아메리카노 2,000원 이하 목표, 24시간 편의점",
+   "source": "국토교통부(정책브리핑 2026.7.9)",
+   "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148967880",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 26,
+   "title": "전기차로 명절 여행, 충전 대기는 몇 분일까요?",
+   "summary": "휴게소 충전기 주말 1기당 하루 13.2회, 2기 충전소 평균 대기 약 22분 vs 8기 약 6분",
+   "source": "워터 '고속도로 충전 인덱스' 2026년 3분기(지디넷 2026.12.3)",
+   "url": "https://zdnet.co.kr/view/?no=20261203164303",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 27,
+   "title": "에코라벨과 그린워싱 표시, 어떻게 구별할까요?",
+   "summary": "EU 녹색주장 규정의 지속가능성 라벨 정의",
+   "source": "EU 지침 2024/825(소비자 녹색전환 권한 강화)",
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+   "kind": "term",
+   "format": "carousel",
+   "region": "해외",
+   "reel_fit": false
+  },
+  {
+   "no": 28,
+   "title": "작은 도시로 여행 가면 경비 절반을 돌려받을까요?",
+   "summary": "인구감소지역 반값여행: 지출액 50%를 지역화폐로 환급하는 시범사업",
+   "source": "문화체육관광부(정책브리핑 2026.3.24)",
+   "url": "https://m.korea.kr/news/reporterView.do?newsId=148961225",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 29,
+   "title": "반려견과 여행하면 돈을 얼마나 더 쓸까요?",
+   "summary": "한국관광공사 조사: 반려동물 동반 관광객 지출 일반 관광객의 약 3.3배",
+   "source": "한국관광공사 '2024 반려동물 동반 여행 현황 및 인식조사'(서울신문 2026.10.1)",
+   "url": "https://m.go.seoul.co.kr/news/2026/10/01/20261001500096",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 30,
+   "title": "2027년 해외여행 전, 새로 붙는 비용 5가지는 무엇일까요?",
+   "summary": "몰타·교토·도쿄·브뤼헤·영국 ETA 등 숙박세·입국허가 비용 체크리스트(항목별 원문 확인)",
+   "source": "각국 정부·지자체 원문",
+   "url": "https://www.rustourismnews.com/2026/10/27/malta-raises-tourist-taxes-for-hotels-rentals-and-cruise-passengers/",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "해외",
+   "reel_fit": false
+  },
+  {
+   "no": 31,
+   "title": "섬 여행 가면 여행비를 지원받을 수 있을까요?",
+   "summary": "2026 섬 방문의 해 섬 여행비 지원(인천시)",
+   "source": "인천광역시",
+   "url": "https://www.incheon.go.kr/IC010601/3087518",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 32,
+   "title": "섬 주민 아닌 여행자도 배삯 반값이 될까요?",
+   "summary": "완도군 섬 여객선 반값 운임 지원 사업 재개",
+   "source": "완도군 발표(서울신문 2026.9.3)",
+   "url": "https://m.go.seoul.co.kr/news/publicnews/2026/09/03/20260903500140",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 33,
+   "title": "겨울 국립공원 가기 전, 확인할 5가지는 무엇일까요?",
+   "summary": "입산 마감·대설 통제·취사 금지·쓰레기 되가져가기·비탐방로 금지",
+   "source": "국립공원공단·산림청·한라산국립공원관리소",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false
+  },
+  {
+   "no": 34,
+   "title": "지하철에서 외국어 통역은 몇 개 언어까지 될까요?",
+   "summary": "주요 지하철역 11곳 AI 동시통역, 13개 언어 지원",
+   "source": "서울시 미디어허브(2026.1.20)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016842",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 35,
+   "title": "붐비는 성수역, 출구 하나로 해결될까요?",
+   "summary": "성수역 3번 출구 혼잡 분산 위해 3-1번 출구 2026년 말 개통 추진",
+   "source": "서울시 미디어허브(2026.1.20)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016842",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 36,
+   "title": "여행하면서 쌓는 친환경 포인트 5가지는 무엇일까요?",
+   "summary": "카본페이 개인 용기·장바구니, 페트병 회수 등 항목별 금액",
+   "source": "기후에너지환경부·한국환경산업기술원",
+   "url": "https://m.korea.kr/news/reporterView.do?newsId=148962659",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false
+  },
+  {
+   "no": 37,
+   "title": "국립공원 대피소, 어떤 앱으로 예약할까요?",
+   "summary": "국립공원 대피소·야영장 예약 채널 확대(카카오 등)",
+   "source": "국립공원공단 발표(데일리안)",
+   "url": "https://www.dailian.co.kr/news/view/1656210/",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 38,
+   "title": "해외 카드로 서울 지하철 표를 살 수 있을까요?",
+   "summary": "2026.3.17부터 비자·마스터 등 해외 발급 카드·간편결제로 승차권 구매",
+   "source": "서울시 교통정보(2026)",
+   "url": "https://news.seoul.go.kr/traffic/archives/516544",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 39,
+   "title": "친환경 숙소인지 알아보는 5가지 기준은 무엇일까요?",
+   "summary": "GSTC 산업 기준(숙박) 항목 중 여행자가 확인할 수 있는 것",
+   "source": "GSTC 산업 기준",
+   "url": "https://www.gstc.org/gstc-criteria/gstc-industry-criteria/",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false
+  },
+  {
+   "no": 40,
+   "title": "제주 렌터카 할인, 왜 60%까지만 될까요?",
+   "summary": "제주 렌터카 대여료 할인율 60% 이내 제한(보도), 원문 고시 확인 필요",
+   "source": "보도(2026.5.27) → 제주도 원문 확인 필요",
+   "url": "https://v.daum.net/v/20260527133019660",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 41,
+   "title": "겨울 산행 전, 대설 특보 땐 무엇이 닫힐까요?",
+   "summary": "대설 특보 시 탐방로 통제, 고립 우려 18곳·결빙 위험 51곳",
+   "source": "국립공원공단 보도자료(2026.11.15)",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+   "kind": "news",
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true
+  },
+  {
+   "no": 42,
+   "title": "반려견과 여행 가기 전, 챙길 5가지는 무엇일까요?",
+   "summary": "동물등록·목줄·인식표·배설물 수거·노령동물 산책 조절",
+   "source": "농림축산식품부 보도자료(2026.10.13)",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156784945",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false
+  },
+  {
+   "no": 43,
+   "title": "몰타 호텔에서 하룻밤 자면 세금이 얼마 붙을까요?",
+   "summary": "몰타 관광세 2027.1.1부터 1박 €1.5→€8(성인, 1회 최대 €64), 단기임대 €10",
+   "source": "몰타 2027 예산(2026.10.26 발표)",
+   "url": "https://www.rustourismnews.com/2026/10/27/malta-raises-tourist-taxes-for-hotels-rentals-and-cruise-passengers/",
+   "kind": "news",
+   "format": "reel",
+   "region": "해외",
+   "reel_fit": true
+  },
+  {
+   "no": 44,
+   "title": "교토 비싼 호텔은 숙박세가 몇 배 올랐을까요?",
+   "summary": "교토 숙박세 2026.3 개정: 1박 10만 엔 이상 ¥1,000→¥10,000",
+   "source": "교토시(nippon.com 2025.3.3)",
+   "url": "https://www.nippon.com/en/articles/-/18923",
+   "kind": "news",
+   "format": "reel",
+   "region": "해외",
+   "reel_fit": true
+  },
+  {
+   "no": 45,
+   "title": "기차 타고 짐 없이 여행하는 5가지 방법은 무엇일까요?",
+   "summary": "KTX 2개월 전 예매, 짐 배송, 단기 교통권, 해외카드 승차 등",
+   "source": "국토교통부·서울시",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148973714",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false
+  },
+  {
+   "no": 46,
+   "title": "도쿄 호텔 숙박세, 정액에서 몇 퍼센트로 바뀔까요?",
+   "summary": "도쿄도 숙박세 정률 3% 도입 추진(2027)",
+   "source": "도쿄도(서울경제 영문 2026.7.2)",
+   "url": "https://en.sedaily.com/international/2026/07/02/japan-travel-gets-pricier-tokyo-adopts-3-percent-lodging",
+   "kind": "news",
+   "format": "reel",
+   "region": "해외",
+   "reel_fit": true
+  },
+  {
+   "no": 47,
+   "title": "홋카이도 니세코 숙박세는 하룻밤 얼마일까요?",
+   "summary": "일본 숙박세 도입 지자체 13곳(2025.4), 최고 니세코 ¥2,000",
+   "source": "nippon.com(2025.3.3)",
+   "url": "https://www.nippon.com/en/articles/-/18923",
+   "kind": "news",
+   "format": "reel",
+   "region": "해외",
+   "reel_fit": true
+  },
+  {
+   "no": 48,
+   "title": "브뤼헤 하룻밤 관광세는 얼마까지 오를까요?",
+   "summary": "브뤼헤 도시세 1박 €3.75→2029년 €6.72",
+   "source": "VRT(2026.11.24) → 브뤼헤시 원문 확인 필요",
+   "url": "https://www.vrt.be/vrtnws/en/2026/11/24/tourists-hit-by-hike-in-bruges-city-tax/",
+   "kind": "news",
+   "format": "reel",
+   "region": "해외",
+   "reel_fit": true
+  },
+  {
+   "no": 49,
+   "title": "노르웨이 로포텐 여행, 숙박비에 세금이 붙을까요?",
+   "summary": "노르웨이 최대 3% 관광세, 지자체 신청제(로포텐·트롬쇠 참여 의사), 캠핑카·텐트 제외",
+   "source": "Afar → 노르웨이 정부 원문 확인 필요",
+   "url": "https://www.afar.com/magazine/norway-approves-new-tourist-tax-for-select-cities-regions",
+   "kind": "news",
+   "format": "reel",
+   "region": "해외",
+   "reel_fit": true
+  },
+  {
+   "no": 50,
+   "title": "영국 여행 전자허가(ETA) 요금은 또 오를까요?",
+   "summary": "영국 ETA 수수료 인상(2026.4.8 £20), 추가 25% 인상 계획",
+   "source": "visasnews → 영국 정부 원문 확인 필요",
+   "url": "https://visasnews.com/en/uk-eta-fee-to-increase-to-20-on-april-8-2026/",
+   "kind": "news",
+   "format": "reel",
+   "region": "해외",
+   "reel_fit": true
+  }
+ ],
+ "selected": []
+}
