@@ -1382,5 +1382,32 @@
       "#ESG교육"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-23-3",
+    "date": "2026-12-23",
+    "day": 15,
+    "slot": 3,
+    "band": "저녁",
+    "publish_at": "2026-12-23T21:30:00+09:00",
+    "published_at": "2026-12-23T12:32:46+0000",
+    "media_id": "18123945874781289",
+    "permalink": "https://www.instagram.com/p/DhSoswlDTS1/",
+    "kind": "news",
+    "title_text": "유럽 여행, 입국이 달라져요",
+    "topic": "유럽 입국 EES·ETIAS",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#ETIAS",
+      "#유럽여행준비",
+      "#ESG관광",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": 8
   }
 ]
