@@ -10,6 +10,8 @@ content.json (제가 기사로 작성):
 approved 는 사용자가 이 주제를 직접 골랐을 때만 --approved 로 켠다.
 """
 import argparse, json, os, subprocess, sys
+from datetime import datetime, timezone, timedelta
+KST = timezone(timedelta(hours=9))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CTA_LINE = {
@@ -36,6 +38,10 @@ def niche_tags(cands):
             break
         if t not in topic:
             topic.append(t)
+    trial = HASHTAGS.get('trial')
+    if trial and trial['from'] <= datetime.now(KST).strftime('%Y-%m-%d') <= trial['until']:
+        # 12-23 사용자 선택: 2주간 주제 태그 3번째 자리를 작은 분야 태그(#ESG관광)로 시험
+        topic = [t for t in topic if t != trial['tag']][:2] + [trial['tag']]
     return topic[:3] + FIXED_TAGS
 
 
