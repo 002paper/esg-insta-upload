@@ -1355,5 +1355,32 @@
       "#탄소발자국"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-23-2-reel",
+    "date": "2026-12-23",
+    "day": 15,
+    "slot": 2,
+    "band": "점심",
+    "publish_at": "2026-12-23T13:10:00+09:00",
+    "published_at": "2026-12-23T04:12:17+0000",
+    "media_id": "18520447522098722",
+    "permalink": "https://www.instagram.com/reel/DhRvZfopIvN/",
+    "kind": "reel",
+    "title_text": "탄소발자국, 여행에선 얼마?",
+    "topic": "탄소발자국 정의와 여행 이동 배출",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#탄소발자국",
+      "#탄소중립실천",
+      "#ESG관광",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": null
   }
 ]

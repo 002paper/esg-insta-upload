@@ -16,7 +16,7 @@
   "duration": 18.5,
   "voice": "ko-KR-SunHiNeural",
   "approved": true,
-  "status": "scheduled",
+  "status": "published",
   "id": "2026-12-23-2-reel",
   "publish_at": "2026-12-23T13:10:00+09:00",
   "cta": "A",
@@ -25,5 +25,8 @@
   "day": 15,
   "band": "점심",
   "review_status": "user_approved",
-  "hashtag_type": "niche"
+  "hashtag_type": "niche",
+  "media_id": "18520447522098722",
+  "permalink": "https://www.instagram.com/reel/DhRvZfopIvN/",
+  "published_at": "2026-12-23T04:12:17+0000"
 }
