@@ -8,8 +8,22 @@
   "voice": "ko-KR-SunHiNeural +15% +6Hz",
   "approved": true,
   "approved_by": "사용자 12-23 11:16 KST '발콩이 소개 영상 먼저 지금 올려봐'",
-  "status": "scheduled",
+  "status": "published",
   "publish_at": "2026-12-23T11:21:00+09:00",
-  "hashtags": ["#지속가능한여행", "#ESG교육", "#친환경여행", "#생태관광", "#탄소발자국"],
-  "review": {"grammar": "ok", "source_match": "n/a(수치 없음)", "facts": "n/a", "checked_at": "2026-12-23"}
+  "hashtags": [
+    "#지속가능한여행",
+    "#ESG교육",
+    "#친환경여행",
+    "#생태관광",
+    "#탄소발자국"
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "n/a(수치 없음)",
+    "facts": "n/a",
+    "checked_at": "2026-12-23"
+  },
+  "media_id": "18084365114390089",
+  "permalink": "https://www.instagram.com/reel/DhRiyCXvjRy/",
+  "published_at": "2026-12-23T02:22:08+0000"
 }

@@ -1328,5 +1328,32 @@
       "#ESG교육"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-23-balkong-intro",
+    "date": "2026-12-23",
+    "day": null,
+    "slot": null,
+    "band": null,
+    "publish_at": "2026-12-23T11:21:00+09:00",
+    "published_at": "2026-12-23T02:22:08+0000",
+    "media_id": "18084365114390089",
+    "permalink": "https://www.instagram.com/reel/DhRiyCXvjRy/",
+    "kind": "reel",
+    "title_text": "발콩이 소개 (2D 애니메이션)",
+    "topic": "발콩이 캐릭터 소개",
+    "theme": null,
+    "style": "anim2d",
+    "cta": null,
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#지속가능한여행",
+      "#ESG교육",
+      "#친환경여행",
+      "#생태관광",
+      "#탄소발자국"
+    ],
+    "count": null
   }
 ]
