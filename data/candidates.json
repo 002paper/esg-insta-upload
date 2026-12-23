@@ -1,620 +1,432 @@
 {
- "id": "W2026-12-17",
+ "id": "W2026-12-24",
  "mode": "weekly",
- "date": "2026-12-17",
- "need": 21,
+ "date": "2026-12-24",
+ "need": 14,
  "schedule": [
   {
-   "date": "2026-12-17",
-   "time": "07:30"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "13:10"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "19:00"
-  },
-  {
-   "date": "2026-12-18",
+   "date": "2026-12-24",
    "time": "08:30"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-24",
    "time": "12:10"
   },
   {
-   "date": "2026-12-18",
-   "time": "19:00"
-  },
-  {
-   "date": "2026-12-19",
+   "date": "2026-12-25",
    "time": "07:30"
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-25",
    "time": "13:10"
   },
   {
-   "date": "2026-12-19",
-   "time": "21:30"
-  },
-  {
-   "date": "2026-12-20",
+   "date": "2026-12-26",
    "time": "08:30"
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-26",
    "time": "12:10"
   },
   {
-   "date": "2026-12-20",
-   "time": "21:30"
-  },
-  {
-   "date": "2026-12-21",
+   "date": "2026-12-27",
    "time": "07:30"
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-27",
    "time": "13:10"
   },
   {
-   "date": "2026-12-21",
-   "time": "19:00"
-  },
-  {
-   "date": "2026-12-22",
+   "date": "2026-12-28",
    "time": "08:30"
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-28",
    "time": "12:10"
   },
   {
-   "date": "2026-12-22",
-   "time": "19:00"
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-29",
    "time": "07:30"
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-29",
    "time": "13:10"
   },
   {
-   "date": "2026-12-23",
-   "time": "21:30"
+   "date": "2026-12-30",
+   "time": "08:30"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "12:10"
   }
  ],
- "status": "selected",
+ "status": "open",
  "items": [
   {
    "no": 1,
-   "title": "겨울 국립공원, 입산 시간이 2시간 앞당겨진다?",
-   "summary": "겨울철 탐방로 통제 시간이 바뀌어 산행 일정에 바로 영향",
-   "source": "로드프레스(국립공원공단 발표)",
-   "url": "http://www.roadpress.net/news/articleView.html?idxno=33888",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": true
+   "title": "여행이 세계 온실가스의 몇 %를 낼까요?",
+   "summary": "관광 탄소발자국 연구(2009~2013년 세계 배출의 약 8%)와 배출이 큰 3가지(교통·쇼핑·음식)",
+   "source": "Lenzen 외, Nature Climate Change(2018)",
+   "url": "https://www.nature.com/articles/s41558-018-0141-x",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "전문성: 강의에서 가장 먼저 묻는 '관광이 기후에 얼마나 영향을 주나'에 학술 근거로 답함 / 공감: 숫자 하나로 놀라움"
   },
   {
    "no": 2,
-   "title": "탐방객이 2년 새 약 3배 는 겨울산은 어디?",
-   "summary": "국립공원공단이 꼽은 겨울산 3곳과 붐빔 분산",
-   "source": "데일리안(국립공원공단)",
-   "url": "https://www.dailian.co.kr/news/view/1723033/",
+   "title": "산에서 라면 끓이면 과태료가 얼마일까요?",
+   "summary": "자연공원 지정 장소 밖 야영·취사·흡연 최대 200만 원 과태료(자연공원법)",
+   "source": "산림청 안내(정책브리핑 2025.11.14)",
+   "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148954680",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": true
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "공감: 누구나 한 번쯤 본 장면 / 혜택: 최대 200만 원 과태료를 피함"
   },
   {
    "no": 3,
-   "title": "국립공원 고립·결빙 위험지역 69곳, 어디를 조심할까?",
-   "summary": "겨울 국립공원 안전관리와 통제 탐방로",
-   "source": "아주경제(국립공원공단)",
-   "url": "https://www.ajunews.com/view/20261115091553496",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": true
+   "title": "관광업계 기후 약속, 5가지 행동은 무엇일까요?",
+   "summary": "글래스고 관광 기후행동 선언: 측정·탈탄소·재생·협력·재원, 2030 절반 감축, 서명 후 12개월 안 계획",
+   "source": "UN Tourism 글래스고 선언",
+   "url": "https://www.untourism.int/the-glasgow-declaration-on-climate-action-in-tourism",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "전문성: 관광기업·지자체 담당자가 실제로 쓰는 국제 틀 / 저장: 실무 체크리스트"
   },
   {
    "no": 4,
-   "title": "외국인 관광객 1천만 명을 지방으로 보낸다?",
-   "summary": "국가관광전략회의의 지방 분산 계획과 지역 관광의 부담·기회",
-   "source": "헤럴드경제(국가관광전략회의)",
-   "url": "https://www.heraldk.com/article/2026120623190277578",
+   "title": "산에 쓰레기 두고 오면 과태료는 얼마일까요?",
+   "summary": "산림보호법: 쓰레기 투기 100만 원 이하 과태료, 클린산행 캠페인",
+   "source": "산림청 보도자료(2026.11.11)",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788790",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": true
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "최신: 산림청 클린산행 캠페인(11월) / 공감: 등산객 생활 주제"
   },
   {
    "no": 5,
-   "title": "방한객 여행지 톱5가 모두 서울?",
-   "summary": "외국인 카드 소비가 서울에 쏠린 구조와 지역 분산 과제",
-   "source": "코리안센터뉴스",
-   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1443158",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": true
+   "title": "ESG와 CSR, 둘 다 착한 경영인데 뭐가 다를까요?",
+   "summary": "EU의 CSR 정의와 2004년 'Who Cares Wins'의 ESG 용어 비교",
+   "source": "EU 집행위원회 COM(2011)681 · UN Global Compact(2004)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52011DC0681",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "검색: #ESG(200만)·#ESG경영(4.2만) 검색층이 가장 헷갈리는 질문 / 전문성: 강의 첫 시간 단골 주제"
   },
   {
    "no": 6,
-   "title": "관광기관들이 함께 '친환경 경영'을 약속했다",
-   "summary": "전국관광기관협의회 친환경 경영 공동결의",
-   "source": "이데일리",
-   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01377606629276552",
+   "title": "숙소 요금표가 안 붙어 있으면 어떻게 될까요?",
+   "summary": "외국인관광 도시민박업·한옥체험업도 요금 미게시·미준수 1회 적발 시 영업정지",
+   "source": "문화체육관광부 보도자료(2026.7.28)",
+   "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22610",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": false
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "혜택: 바가지요금 대처법 / 전문성: ESG의 S(소비자 보호)를 생활로 설명"
   },
   {
    "no": 7,
-   "title": "서울관광플라자의 ESG 겨울, 여행자는 무엇을 할 수 있을까?",
-   "summary": "서울관광플라자의 겨울 ESG 실천 프로그램",
-   "source": "천지일보",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3356386",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": false
+   "title": "스코프 1·2·3, 여행사 배출은 어디에 들어갈까요?",
+   "summary": "온실가스 프로토콜의 배출 범위 구분과 출장·여행상품(스코프 3) 예시, 국내 공시 로드맵 연결",
+   "source": "GHG Protocol 기업 기준 · 금융위원회 공시 로드맵",
+   "url": "https://ghgprotocol.org/corporate-standard",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "최신: 국내 지속가능성 공시 로드맵(2028년 의무화 발표) / 전문성: 기업 ESG 담당자가 꼭 알아야 할 개념"
   },
   {
    "no": 8,
-   "title": "한국관광공사, 지역관광추진조직(DMO) 성과 공유",
-   "summary": "지역이 스스로 관광을 꾸리는 DMO의 성과와 내년 방향",
-   "source": "로이슈",
-   "url": "https://www.lawissue.co.kr/view.php?ud=202612101356145688204ead0791_12",
+   "title": "여행지에서 내 용기에 포장하면 얼마를 받을까요?",
+   "summary": "카본페이(탄소중립포인트): 개인 용기 식품 포장 1회 500원, 장바구니 50원",
+   "source": "기후에너지환경부·한국환경산업기술원(정책브리핑 2026.4.28)",
+   "url": "https://m.korea.kr/news/reporterView.do?newsId=148962659",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": false
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "혜택: 실제로 돈(포인트)이 돌아옴 / 공감: 호텔 칫솔처럼 일회용품 생활 주제"
   },
   {
    "no": 9,
-   "title": "철새 보러 서천에 가볼까? 겨울 탐조 여행",
-   "summary": "2026 서천철새여행과 생태관광",
-   "source": "더시그널뉴스",
-   "url": "https://www.signalnews.co.kr/2548183",
-   "kind": "news",
+   "title": "K-ESG 61개 항목, 관광기업은 어디부터 볼까요?",
+   "summary": "정부 K-ESG 가이드라인(정보공시 5·환경 17·사회 22·지배구조 17) 중 작은 관광기업이 먼저 챙길 항목",
+   "source": "산업통상자원부 등 관계부처 합동 K-ESG 가이드라인(2021.12.1)",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/164932/view",
+   "kind": "checklist",
+   "format": "carousel",
    "region": "국내",
-   "reel_fit": false
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "혜택: 작은 관광기업이 바로 쓸 정부 가이드 / 전문성: 컨설팅·강의 연결"
   },
   {
    "no": 10,
-   "title": "강릉 경포호 가시연습지, 겨울 생태관광",
-   "summary": "생태관광협회 12월 정기생태관광 프로그램",
-   "source": "생태관광협회",
-   "url": "https://www.ecotourism.or.kr/post/2026-%EC%A0%95%EA%B8%B0%EC%83%9D%ED%83%9C%EA%B4%80%EA%B4%91-12%EC%9B%94-%EA%B0%95%EB%A6%89-%EA%B0%80%EC%8B%9C%EC%97%B0%EC%8A%B5%EC%A7%80-%EA%B2%BD%ED%8F%AC%ED%98%B8",
+   "title": "빈 페트병 하나는 몇 포인트가 될까요?",
+   "summary": "무인 회수기 네프론: 페트병·캔 개당 10포인트, 2,000포인트부터 현금 전환",
+   "source": "서울시 미디어허브(2026.3.23)",
+   "url": "https://mediahub.seoul.go.kr/archives/2017510",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": false
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "혜택: 바로 해 볼 수 있는 보상 / 공감: 일상 실천"
   },
   {
    "no": 11,
-   "title": "축제 일회용품 64만 개를 바꾸면 탄소가 얼마나 줄까?",
-   "summary": "무주 축제의 다회용품 전환과 탄소 감축 효과",
-   "source": "아시아경제(국정감사)",
-   "url": "https://view.asiae.co.kr/en/article/2026100708321777808",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": true
+   "title": "좋은 ESG 관광 사례인지 가르는 5가지 질문은 무엇일까요?",
+   "summary": "GSTC 목적지 기준(관리·사회경제·문화·환경)으로 지자체 사례를 읽는 법",
+   "source": "GSTC 목적지 기준",
+   "url": "https://www.gstc.org/gstc-criteria/gstc-destination-criteria/",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "사례 분석",
+   "why": "전문성: 사례를 평가하는 기준을 보여 줘 '전문가' 인식 / 저장: 지자체·기관 담당자용"
   },
   {
    "no": 12,
-   "title": "다회용기로 바꾼 축제, 온실가스 22.4톤 감축",
-   "summary": "나주 영산강 축제의 다회용기 사례",
-   "source": "헤럴드경제",
-   "url": "https://mbiz.heraldcorp.com/article/10908878",
+   "title": "작은 도시로 여행 가면 경비 절반을 돌려받을까요?",
+   "summary": "인구감소지역 반값여행: 지출액 50%를 지역화폐로 환급하는 시범사업",
+   "source": "문화체육관광부(정책브리핑 2026.3.24)",
+   "url": "https://m.korea.kr/news/reporterView.do?newsId=148961225",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": true
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "혜택: 여행비 50% 환급 / 전문성: 지역 상생(S) 정책 설명"
   },
   {
    "no": 13,
-   "title": "남이섬 카페 8곳이 일회용컵을 줄인 방법",
-   "summary": "관광지 카페의 다회용컵과 지역 순환경제",
-   "source": "머니투데이방송",
-   "url": "https://news.mtn.co.kr/news-detail/2026093015212910801",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": false
+   "title": "탄소 감축과 탄소 상쇄, 여행자는 무엇부터 할까요?",
+   "summary": "IPCC 용어집의 감축(mitigation)·상쇄(offset) 정의 비교",
+   "source": "IPCC SR1.5 용어집(2018)",
+   "url": "https://www.ipcc.ch/sr15/chapter/glossary/",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "공감: 항공권 '탄소 상쇄' 버튼을 본 사람 많음 / 전문성: IPCC 정의로 정확히 구분"
   },
   {
    "no": 14,
-   "title": "울산 태화강, 생태관광지역 5회 연속 지정",
-   "summary": "도심 하천이 생태관광지가 된 과정",
-   "source": "헤럴드경제",
-   "url": "https://mbiz.heraldcorp.com/article/10862565",
+   "title": "한라산 겨울 산행, 몇 시까지 올라가야 할까요?",
+   "summary": "동절기(10.1~3.31) 성판악·관음사 입산 마감 오전 11시 30분 등 코스별 시간",
+   "source": "제주특별자치도 한라산국립공원관리소 발표(위키트리 2026.9.28)",
+   "url": "https://www.wikitree.co.kr/articles/1162513",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": false
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "시의성: 동절기 입산 시간 적용 중 / 혜택: 헛걸음 방지"
   },
   {
    "no": 15,
-   "title": "4,500km 한반도 걷기길이 다 이어졌다?",
-   "summary": "코리아둘레길 완전 개통과 걷는 여행",
-   "source": "위키트리(문체부 발표)",
-   "url": "https://www.wikitree.co.kr/articles/986951",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": true
+   "title": "오버투어리즘과 언더투어리즘, 둘 다 문제일까요?",
+   "summary": "UN Tourism 보고서의 과잉관광 정의와 관광 분산",
+   "source": "UN Tourism 'Overtourism?'(2018)",
+   "url": "https://www.e-unwto.org/doi/book/10.18111/9789284419999",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "공감: 붐비는 여행지 경험 / 전문성: 반대 개념까지 짚는 깊이"
   },
   {
    "no": 16,
-   "title": "기후부, 자연보전 정책 개편… 탄소흡수원까지",
-   "summary": "자연보전 정책 변화가 생태관광에 주는 의미",
-   "source": "더팩트",
-   "url": "https://news.tf.co.kr/read/economy/2284831.htm",
+   "title": "섬 가는 배표, 청년은 얼마나 싸게 탈까요?",
+   "summary": "해수부 연안여객선 할인권 '바다로': 만 35세 이하 주중 최대 50% 할인, 2027.5.31까지",
+   "source": "해양수산부(2026.6.2)",
+   "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148965703",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": false
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "혜택: 최대 50% 할인(2027.5까지) / 공감: 20~30대"
   },
   {
    "no": 17,
-   "title": "강원 겨울 관광 훈풍, 지속가능하려면?",
-   "summary": "스키·명산·바다 겨울 관광 수요와 환경 부담",
-   "source": "네이트뉴스",
-   "url": "https://news.nate.com/view/20261212n07513",
-   "kind": "news",
-   "region": "국내",
-   "reel_fit": false
+   "title": "GSTC 인증과 인정, 한 글자 차이로 뭐가 다를까요?",
+   "summary": "GSTC의 인증(certification)·인정(accreditation) 구분",
+   "source": "GSTC 공식 누리집",
+   "url": "https://www.gstc.org/certification/",
+   "kind": "term",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "전문성: 업계 사람도 자주 틀리는 구분 / 그린워싱 구별에 바로 쓰임"
   },
   {
    "no": 18,
-   "title": "호텔 칫솔·샴푸, 이제 왜 안 주나요?",
-   "summary": "숙박업 일회용품 무상제공 금지 제도와 호텔 대응",
-   "source": "찾기쉬운 생활법령정보",
-   "url": "https://m.easylaw.go.kr/MOB/NtcInfoRetrieve.laf?ntcSeq=1528",
+   "title": "전기차로 명절 여행, 충전 대기는 몇 분일까요?",
+   "summary": "휴게소 충전기 주말 1기당 하루 13.2회, 2기 충전소 평균 대기 약 22분 vs 8기 약 6분",
+   "source": "워터 '고속도로 충전 인덱스' 2026년 3분기(지디넷 2026.12.3)",
+   "url": "https://zdnet.co.kr/view/?no=20261203164303",
    "kind": "news",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": true
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "시의성: 설 연휴 앞둠 / 공감: 전기차 운전자 고민"
   },
   {
    "no": 19,
-   "title": "2027년 항공사 이익이 줄어든다? IATA 전망",
-   "summary": "연료·SAF 비용이 항공권 가격에 주는 영향",
-   "source": "IATA 보도자료(2026.12.8)",
-   "url": "https://www.iata.org/en/pressroom/2026-releases/12-08-airline-margins-will-be-squeezed-in-2027/",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
+   "title": "무장애관광과 열린관광지, 같은 말일까요?",
+   "summary": "관광진흥법의 취약계층 관광 지원 조항과 한국관광공사 열린관광지 기준 비교",
+   "source": "국가법령정보센터 관광진흥법 · 한국관광공사",
+   "url": "https://www.law.go.kr/법령/관광진흥법",
+   "kind": "term",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "공감: 가족·부모님 여행과 이어짐 / 전문성: 법·제도 용어 정리"
   },
   {
    "no": 20,
-   "title": "영국 SAF 의무화, 단거리 항공권이 비싸질까?",
-   "summary": "녹색 연료 의무와 항공권 가격 논쟁",
-   "source": "Live and Let's Fly / T&E",
-   "url": "https://www.transportenvironment.org/te-united-kingdom/articles/airlines-are-scaremongering-on-impact-of-decarbonisation-policies-on-ticket-prices",
+   "title": "서울 여행 하루 교통비, 5천 원이면 될까요?",
+   "summary": "기후동행카드 단기권 1일 5,000원~7일 2만 원, 외국인·단기 방문객용",
+   "source": "서울시 미디어허브(2026.1.20)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016842",
    "kind": "news",
-   "region": "해외",
-   "reel_fit": true
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "혜택: 대중교통 여행 비용 / 공감: 외국인 친구·가족 안내에 씀"
   },
   {
    "no": 21,
-   "title": "싱가포르 출발 항공권에 녹색연료 부담금이 붙는다?",
-   "summary": "싱가포르 SAF 부담금과 여행자 비용",
-   "source": "The Price of Greener Skies",
-   "url": "https://www.nomadlawyer.org/asia-sustainable-aviation-fuel-mandates-singapore-japan-malaysia-2026",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
+   "title": "환경성적표지와 저탄소 인증, 무엇이 다를까요?",
+   "summary": "환경기술산업법의 환경성적표지(탄소발자국·저탄소제품) 구분",
+   "source": "국가법령정보센터 환경기술 및 환경산업 지원법",
+   "url": "https://www.law.go.kr/법령/환경기술및환경산업지원법",
+   "kind": "term",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false,
+   "pillar": "전문 지식",
+   "why": "혜택: 친환경 제품·숙소 고를 때 바로 씀 / 전문성: 법정 인증 구분"
   },
   {
    "no": 22,
-   "title": "2027 유럽 여행, 무엇이 달라질까?",
-   "summary": "새 관광세와 ETIAS 등 유럽 입국·여행비 변화",
-   "source": "Money Tourism",
-   "url": "https://money-tourism.gr/en/europe-travel-in-2027-new-tourist-taxes-green-light-for-free-cabin-baggage-and-the-launch-of-etias/",
+   "title": "캐리어 끌고 공항 가지 않아도 될까요?",
+   "summary": "서울 지하철 9개 역에서 짐을 맡기면 인천공항까지 배송(또타러기지)",
+   "source": "서울시 미디어허브(2026.1.20)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016842",
    "kind": "news",
-   "region": "해외",
-   "reel_fit": true
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "혜택: 짐 없이 마지막 날 여행 / 공감: 여행 끝날 때 누구나 겪는 불편"
   },
   {
    "no": 23,
-   "title": "유럽 입국 전 받아야 하는 ETIAS, 언제부터일까?",
-   "summary": "EU 여행허가제도 시행 일정과 수수료",
-   "source": "EU 집행위원회",
-   "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
+   "title": "친환경 숙소인지 알아보는 5가지 기준은 무엇일까요?",
+   "summary": "GSTC 산업 기준(숙박) 항목 중 여행자가 확인할 수 있는 것",
+   "source": "GSTC 산업 기준",
+   "url": "https://www.gstc.org/gstc-criteria/gstc-industry-criteria/",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "공통",
+   "reel_fit": false,
+   "pillar": "여행자 실천",
+   "why": "혜택: 숙소 고를 때 바로 쓰는 기준 / 공감: 호텔 칫솔 릴스(시청 82%)와 같은 생활 주제"
   },
   {
    "no": 24,
-   "title": "스페인, 2027년 오버투어리즘 규제 더 조인다",
-   "summary": "스페인 관광 규제 강화와 다른 나라의 관광세 인상",
-   "source": "Travel And Tour World",
-   "url": "https://www.travelandtourworld.com/news/article/spain-tightens-overtourism-restrictions-2027-as-other-destinations-raise-tourist-taxes/",
+   "title": "KTX 표, 이제 몇 달 전부터 살 수 있을까요?",
+   "summary": "철도 승차권 예매가 출발 1개월 전에서 2개월 전으로 늘어 연말·명절 기차여행 계획이 쉬워짐",
+   "source": "국토교통부(정책브리핑 2026.11.2)",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148973714",
    "kind": "news",
-   "region": "해외",
-   "reel_fit": false
+   "format": "reel",
+   "region": "국내",
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "최신: 예매 2개월 전으로 확대 / 혜택: 명절 표 구하기"
   },
   {
    "no": 25,
-   "title": "스페인, 2027년 7월부터 선박 스크러버 배출수 금지",
-   "summary": "크루즈 바다 오염을 줄이는 항만 규제",
-   "source": "gCaptain",
-   "url": "https://gcaptain.com/spain-to-ban-ship-scrubber-wastewater-discharges-starting-july-2027/",
-   "kind": "news",
+   "title": "2027년 해외여행 전, 새로 붙는 비용 5가지는 무엇일까요?",
+   "summary": "몰타·교토·도쿄·브뤼헤·영국 ETA 등 숙박세·입국허가 비용 체크리스트(항목별 원문 확인)",
+   "source": "각국 정부·지자체 원문",
+   "url": "https://www.rustourismnews.com/2026/10/27/malta-raises-tourist-taxes-for-hotels-rentals-and-cruise-passengers/",
+   "kind": "checklist",
+   "format": "carousel",
    "region": "해외",
-   "reel_fit": false
+   "reel_fit": false,
+   "pillar": "여행자 실천",
+   "why": "최신: 2027년 시행 관광세·입국허가 / 혜택: 여행 예산에 바로 반영"
   },
   {
    "no": 26,
-   "title": "암스테르담, 크루즈선에 육상전원 의무화",
-   "summary": "항구에서 엔진을 끄게 하는 규제와 대기질",
-   "source": "Nomad Lawyer",
-   "url": "https://www.nomadlawyer.org/amsterdam-mandates-shore-power-cruise-ships-january-2027",
+   "title": "교토 비싼 호텔은 숙박세가 몇 배 올랐을까요?",
+   "summary": "교토 숙박세 2026.3 개정: 1박 10만 엔 이상 ¥1,000→¥10,000",
+   "source": "교토시(nippon.com 2025.3.3)",
+   "url": "https://www.nippon.com/en/articles/-/18923",
    "kind": "news",
+   "format": "reel",
    "region": "해외",
-   "reel_fit": false
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "공감: 일본 여행 1위 수요 / 혜택: 예산 계획"
   },
   {
    "no": 27,
-   "title": "피오르에 배출가스 없는 배만 들어간다?",
-   "summary": "노르웨이 게이랑에르 피오르 무배출 규칙",
-   "source": "Geiranger Fjord",
-   "url": "https://geiranger-fjord.com/blog/geirangerfjord-zero-emission-rules-2026/",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
+   "title": "겨울 국립공원 가기 전, 확인할 5가지는 무엇일까요?",
+   "summary": "입산 마감·대설 통제·취사 금지·쓰레기 되가져가기·비탐방로 금지",
+   "source": "국립공원공단·산림청·한라산국립공원관리소",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+   "kind": "checklist",
+   "format": "carousel",
+   "region": "국내",
+   "reel_fit": false,
+   "pillar": "여행자 실천",
+   "why": "시의성: 겨울 산행철 / 혜택: 과태료·안전 정보"
   },
   {
    "no": 28,
-   "title": "일본 오버투어리즘, 2027년엔 어떻게 될까?",
-   "summary": "트래블보이스 2027 오버투어리즘 보고서",
-   "source": "Travel Voice",
-   "url": "https://www.travelvoice.jp/english/20261214-160968",
+   "title": "반려견과 여행하면 돈을 얼마나 더 쓸까요?",
+   "summary": "한국관광공사 조사: 반려동물 동반 관광객 지출 일반 관광객의 약 3.3배",
+   "source": "한국관광공사 '2024 반려동물 동반 여행 현황 및 인식조사'(서울신문 2026.10.1)",
+   "url": "https://m.go.seoul.co.kr/news/2026/10/01/20261001500096",
    "kind": "news",
-   "region": "해외",
-   "reel_fit": false
-  },
-  {
-   "no": 29,
-   "title": "일본 출국세 3배, 여행비가 얼마나 오를까?",
-   "summary": "2026년 7월 출국세 인상과 여행자 부담",
-   "source": "YOKOSO MAP",
-   "url": "https://kanko-map.com/en/japan-2026-travel-changes/",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
-  },
-  {
-   "no": 30,
-   "title": "후지산·교토, 여행자에게 요금을 더 받는 이유",
-   "summary": "일본 관광지 입장료·요금 변화",
-   "source": "Japansoso",
-   "url": "https://japansoso.com/en/article/japan-overtourism-rules-2026",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
-  },
-  {
-   "no": 31,
-   "title": "태국도 관광객 입국료를 받는다?",
-   "summary": "동남아 관광 부담금 비교와 여행자 비용",
-   "source": "The Nation Thailand",
-   "url": "https://www.nationthailand.com/news/tourism/40065186",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
-  },
-  {
-   "no": 32,
-   "title": "EU와 UN 관광기구, 지속가능관광 협력 강화",
-   "summary": "국제기구 협력이 여행 정책에 주는 의미",
-   "source": "Travel Tomorrow",
-   "url": "https://traveltomorrow.com/eu-and-un-tourism-strengthen-cooperation-on-sustainable-tourism/",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": false
-  },
-  {
-   "no": 33,
-   "title": "유럽 지속가능관광 상, 이탈리아·스페인이 앞섰다",
-   "summary": "유럽 지속가능관광 시상 결과와 사례",
-   "source": "Travel Tomorrow",
-   "url": "https://traveltomorrow.com/italy-and-spain-lead-the-way-at-europes-sustainable-tourism-awards/",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": false
-  },
-  {
-   "no": 34,
-   "title": "인도양 '바닐라 제도'가 블루 투어리즘을 키운다",
-   "summary": "섬나라의 바다 지키는 관광 협력",
-   "source": "eTurboNews",
-   "url": "https://eturbonews.com/vanilla-islands-indian-ocean-blue-tourism",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": false
-  },
-  {
-   "no": 35,
-   "title": "페루, 세계 관광 회복력 지수 1위",
-   "summary": "재난·위기에 강한 여행지가 되는 조건",
-   "source": "Travel And Tour World",
-   "url": "https://travelandtourworld.com/news/article/peru-tops-2026-global-destination-resilience-index-ahead-of-european-peers",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": false
-  },
-  {
-   "no": 36,
-   "title": "비행기 대신 야간열차? 함부르크-뮌헨 새 노선",
-   "summary": "2027년 3월 새 야간열차와 저탄소 이동",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/10/14/a-new-night-train-will-launch-between-hamburg-and-munich-in-march-2027",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
-  },
-  {
-   "no": 37,
-   "title": "여행자 30%가 인증 친환경 숙소에 묵었다?",
-   "summary": "친환경 인증 숙소 예약 비율과 여행자 선택",
-   "source": "The Ethos",
-   "url": "https://the-ethos.co/30-percent-of-travelers-booked-certified-sustainable-stays-in-2025/",
-   "kind": "news",
-   "region": "해외",
-   "reel_fit": true
-  },
-  {
-   "no": 38,
-   "title": "ESG, 한 문장으로 말하면?",
-   "summary": "ESG라는 말이 처음 나온 UN 보고서의 정의",
-   "source": "UN Global Compact 'Who Cares Wins'(2004)",
-   "url": "https://www.unglobalcompact.org/",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": true
-  },
-  {
-   "no": 39,
-   "title": "지속가능관광, 한 문장으로 말하면?",
-   "summary": "UN Tourism의 지속가능관광 정의",
-   "source": "UN Tourism",
-   "url": "https://www.unwto.org/sustainable-development",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": true
-  },
-  {
-   "no": 40,
-   "title": "생태관광과 지속가능관광, 뭐가 다를까?",
-   "summary": "TIES·IUCN의 생태관광 정의와 차이",
-   "source": "The International Ecotourism Society(TIES)",
-   "url": "https://ecotourism.org/what-is-ecotourism/",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": true
-  },
-  {
-   "no": 41,
-   "title": "우리 법은 생태관광을 어떻게 정의할까?",
-   "summary": "자연환경보전법의 생태관광 정의와 생태관광지역",
-   "source": "국가법령정보센터 자연환경보전법",
-   "url": "https://www.law.go.kr/법령/자연환경보전법",
-   "kind": "term",
+   "format": "reel",
    "region": "국내",
-   "reel_fit": false
-  },
-  {
-   "no": 42,
-   "title": "책임관광, 누가 무엇에 책임질까?",
-   "summary": "2002 케이프타운 선언의 책임관광 정의",
-   "source": "Responsible Tourism Partnership(Cape Town Declaration 2002)",
-   "url": "https://responsibletourismpartnership.org/cape-town-declaration-on-responsible-tourism/",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": false
-  },
-  {
-   "no": 43,
-   "title": "공정관광, 여행비는 누구에게 갈까?",
-   "summary": "공정관광의 원칙과 지역 주민 몫",
-   "source": "Fair Trade Tourism",
-   "url": "https://www.fairtrade.travel/",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": false
-  },
-  {
-   "no": 44,
-   "title": "무장애관광, 누구를 위한 여행일까?",
-   "summary": "관광진흥법의 관광취약계층·무장애 관광 근거",
-   "source": "국가법령정보센터 관광진흥법",
-   "url": "https://www.law.go.kr/법령/관광진흥법",
-   "kind": "term",
-   "region": "국내",
-   "reel_fit": false
-  },
-  {
-   "no": 45,
-   "title": "오버투어리즘, 정확히 무슨 뜻일까?",
-   "summary": "UN Tourism의 오버투어리즘 정의(2018)",
-   "source": "UN Tourism 'Overtourism?' 보고서(2018)",
-   "url": "https://www.e-unwto.org/doi/book/10.18111/9789284419999",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": true
-  },
-  {
-   "no": 46,
-   "title": "탄소중립과 넷제로, 같은 말일까?",
-   "summary": "탄소중립기본법 정의와 IPCC 넷제로 개념",
-   "source": "국가법령정보센터 탄소중립기본법 / IPCC",
-   "url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": true
-  },
-  {
-   "no": 47,
-   "title": "GSTC 기준, 친환경 여행지를 가리는 잣대?",
-   "summary": "GSTC 여행지·숙박 기준의 4가지 축",
-   "source": "GSTC",
-   "url": "https://www.gstcouncil.org/gstc-criteria/",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": false
-  },
-  {
-   "no": 48,
-   "title": "재생관광, 지속가능관광 다음 단계일까?",
-   "summary": "재생관광 개념과 기관들의 설명",
-   "source": "UN Tourism / 관련 기관 자료",
-   "url": "https://www.unwto.org/",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": false
-  },
-  {
-   "no": 49,
-   "title": "탄소발자국, 여행에서는 어떻게 셀까?",
-   "summary": "탄소발자국 정의(ISO 14067)와 여행 배출",
-   "source": "ISO 14067",
-   "url": "https://www.iso.org/standard/71206.html",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": true
-  },
-  {
-   "no": 50,
-   "title": "생물다양성, 여행과 무슨 상관일까?",
-   "summary": "생물다양성협약 제2조 정의와 관광",
-   "source": "생물다양성협약(CBD)",
-   "url": "https://www.cbd.int/convention/articles/?a=cbd-02",
-   "kind": "term",
-   "region": "공통",
-   "reel_fit": false
+   "reel_fit": true,
+   "pillar": "여행자 실천",
+   "why": "공감: 반려인 여행 증가 / 전문성: 한국관광공사 조사로 본 지역경제"
   }
  ],
- "selected": [
-  38,
-  36,
-  39,
-  1,
-  40,
-  23,
-  41,
-  29,
-  42,
-  45,
-  24,
-  44,
-  18,
-  43,
-  47,
-  46,
-  20,
-  48,
-  21,
-  35,
-  50,
-  49,
-  22
- ]
+ "selected": []
 }
