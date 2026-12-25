@@ -1,5 +1,5 @@
 {
- "n_posts": 47,
+ "n_posts": 48,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -13,8 +13,8 @@
    "value": "08:30",
    "label": "08:30",
    "n": 6,
-   "avg_score": 75.4,
-   "avg_reach": 7.0,
+   "avg_score": 75.28,
+   "avg_reach": 7.2,
    "avg_profile_visits": 0.33
   },
   {
@@ -69,16 +69,16 @@
    "value": "19:00",
    "label": "19:00",
    "n": 7,
-   "avg_score": 30.95,
-   "avg_reach": 10.6,
+   "avg_score": 30.79,
+   "avg_reach": 10.7,
    "avg_profile_visits": 0.14
   },
   {
    "value": "07:30",
    "label": "07:30",
    "n": 5,
-   "avg_score": 30.11,
-   "avg_reach": 12.0,
+   "avg_score": 29.89,
+   "avg_reach": 12.2,
    "avg_profile_visits": 0.2
   },
   {
@@ -93,16 +93,16 @@
    "value": "11:21",
    "label": "11:21",
    "n": 1,
-   "avg_score": 8.62,
-   "avg_reach": 116.0,
+   "avg_score": 8.55,
+   "avg_reach": 117.0,
    "avg_profile_visits": 0.0
   },
   {
    "value": "13:10",
    "label": "13:10",
-   "n": 5,
-   "avg_score": 1.52,
-   "avg_reach": 105.2,
+   "n": 6,
+   "avg_score": 2.01,
+   "avg_reach": 95.2,
    "avg_profile_visits": 0.0
   },
   {
@@ -119,24 +119,24 @@
    "value": "아침",
    "label": "아침",
    "n": 14,
-   "avg_score": 49.31,
-   "avg_reach": 9.6,
+   "avg_score": 49.18,
+   "avg_reach": 9.8,
    "avg_profile_visits": 0.21
   },
   {
    "value": "저녁",
    "label": "저녁",
    "n": 19,
-   "avg_score": 36.15,
-   "avg_reach": 14.9,
+   "avg_score": 36.1,
+   "avg_reach": 15.0,
    "avg_profile_visits": 0.05
   },
   {
    "value": "점심",
    "label": "점심",
-   "n": 4,
-   "avg_score": 10.01,
-   "avg_reach": 103.5,
+   "n": 5,
+   "avg_score": 8.9,
+   "avg_reach": 91.8,
    "avg_profile_visits": 0.0
   },
   {
@@ -144,7 +144,7 @@
    "label": null,
    "n": 10,
    "avg_score": 6.13,
-   "avg_reach": 81.0,
+   "avg_reach": 81.1,
    "avg_profile_visits": 0.0
   }
  ],
@@ -152,17 +152,17 @@
   {
    "value": "photo",
    "label": "photo",
-   "n": 46,
-   "avg_score": 31.96,
-   "avg_reach": 33.2,
+   "n": 47,
+   "avg_score": 31.31,
+   "avg_reach": 33.5,
    "avg_profile_visits": 0.09
   },
   {
    "value": null,
    "label": null,
    "n": 1,
-   "avg_score": 8.62,
-   "avg_reach": 116.0,
+   "avg_score": 8.55,
+   "avg_reach": 117.0,
    "avg_profile_visits": 0.0
   }
  ],
@@ -170,17 +170,17 @@
   {
    "value": "number",
    "label": "숫자 카드형",
-   "n": 46,
-   "avg_score": 31.96,
-   "avg_reach": 33.2,
+   "n": 47,
+   "avg_score": 31.31,
+   "avg_reach": 33.5,
    "avg_profile_visits": 0.09
   },
   {
    "value": "anim2d",
    "label": "anim2d",
    "n": 1,
-   "avg_score": 8.62,
-   "avg_reach": 116.0,
+   "avg_score": 8.55,
+   "avg_reach": 117.0,
    "avg_profile_visits": 0.0
   }
  ],
@@ -188,17 +188,17 @@
   {
    "value": "photo+number",
    "label": "photo+number",
-   "n": 46,
-   "avg_score": 31.96,
-   "avg_reach": 33.2,
+   "n": 47,
+   "avg_score": 31.31,
+   "avg_reach": 33.5,
    "avg_profile_visits": 0.09
   },
   {
    "value": "None+anim2d",
    "label": "None+anim2d",
    "n": 1,
-   "avg_score": 8.62,
-   "avg_reach": 116.0,
+   "avg_score": 8.55,
+   "avg_reach": 117.0,
    "avg_profile_visits": 0.0
   }
  ],
@@ -207,24 +207,24 @@
    "value": "B",
    "label": "CTA B(팀과 나눠요)",
    "n": 16,
-   "avg_score": 38.55,
-   "avg_reach": 23.7,
+   "avg_score": 38.48,
+   "avg_reach": 23.8,
    "avg_profile_visits": 0.12
   },
   {
    "value": "A",
    "label": "CTA A(강의 필요?)",
-   "n": 27,
-   "avg_score": 30.55,
-   "avg_reach": 36.8,
+   "n": 28,
+   "avg_score": 29.56,
+   "avg_reach": 37.2,
    "avg_profile_visits": 0.07
   },
   {
    "value": null,
    "label": null,
    "n": 4,
-   "avg_score": 9.23,
-   "avg_reach": 67.5,
+   "avg_score": 9.22,
+   "avg_reach": 67.8,
    "avg_profile_visits": 0.0
   }
  ],
@@ -233,8 +233,8 @@
    "value": "long",
    "label": "정보+질문 캡션",
    "n": 26,
-   "avg_score": 43.82,
-   "avg_reach": 10.0,
+   "avg_score": 43.71,
+   "avg_reach": 10.1,
    "avg_profile_visits": 0.15
   },
   {
@@ -248,9 +248,9 @@
   {
    "value": null,
    "label": null,
-   "n": 15,
-   "avg_score": 6.82,
-   "avg_reach": 89.3,
+   "n": 16,
+   "avg_score": 6.66,
+   "avg_reach": 86.6,
    "avg_profile_visits": 0.0
   }
  ],
@@ -266,17 +266,17 @@
   {
    "value": "niche",
    "label": "니치 해시태그",
-   "n": 21,
-   "avg_score": 35.1,
-   "avg_reach": 28.6,
-   "avg_profile_visits": 0.1
+   "n": 22,
+   "avg_score": 33.58,
+   "avg_reach": 29.5,
+   "avg_profile_visits": 0.09
   },
   {
    "value": null,
    "label": null,
    "n": 11,
-   "avg_score": 5.66,
-   "avg_reach": 84.1,
+   "avg_score": 5.65,
+   "avg_reach": 84.2,
    "avg_profile_visits": 0.0
   }
  ],
