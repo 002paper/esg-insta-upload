@@ -18,5 +18,10 @@
   "shots": 9,
   "voice": "ko-KR-SunHiNeural",
   "approved": false,
-  "status": "draft"
+  "status": "scheduled",
+  "id": "2026-12-27-2-reel",
+  "publish_at": "2026-12-27T12:10:00+09:00",
+  "slot": 2,
+  "cta": "A",
+  "date": "2026-12-27"
 }
