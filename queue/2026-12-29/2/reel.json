@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "photo": "ktx_train_front",
+   "text": "KTX 표, [[언제부터]]?",
+   "say": "KTX 표, 몇 달 전부터 살 수 있을까요?"
+  },
+  {
+   "photo": "ktx_calendar_pins",
+   "text": "출발 [[2개월 전]]",
+   "say": "이제 출발 두 달 전부터 예매할 수 있어요."
+  },
+  {
+   "photo": "ktx_station_hall",
+   "text": "1개월 → [[2개월]]",
+   "say": "전에는 한 달 전부터였죠."
+  },
+  {
+   "photo": "ktx_phone_booking",
+   "text": "[[10월 1일]]부터",
+   "say": "지난 10월 1일부터 바뀌었어요."
+  },
+  {
+   "photo": "ktx_window_fields",
+   "text": "연휴 여행은 [[미리]]",
+   "say": "연휴 기차여행은 두 달 앞서 달력에 적어 두세요."
+  },
+  {
+   "photo": "ktx_platform_people",
+   "text": "어디로 갈까요?",
+   "say": "여러분은 다음 기차여행으로 어디에 가고 싶으세요?"
+  }
+ ]
+}
