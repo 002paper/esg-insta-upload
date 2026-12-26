@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>esgtour.official 인스타 스튜디오</title>
-<meta name="dash-build" content="20261217034958">
+<meta name="dash-build" content="20261226045620">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css">
 <style>
 
@@ -467,7 +467,7 @@ const TH={olive:'올리브 종이',navy:'딥네이비·민트',terracotta:'테�
 
 async function loadAll(){
   $('#lastSync').textContent='불러오는 중…';
-  const [pj,pc,dc,cj]=await Promise.all([get('data/posts.json').catch(()=>[]),get('data/posts.csv','text').catch(()=>''),get('data/account_daily.csv','text').catch(()=>''),get('data/candidates.json').catch(()=>null)]);
+  S.candErr=null;const [pj,pc,dc,cj]=await Promise.all([get('data/posts.json').catch(()=>[]),get('data/posts.csv','text').catch(()=>''),get('data/account_daily.csv','text').catch(()=>''),get('data/candidates.json').catch(e=>{S.candErr=String(e&&e.message||e);return null;})]);
   const rows=pc?csv(pc):[];const by={};rows.forEach(r=>{by[r.media_id]=r;by[r.post_id]=r;});
   S.posts=(Array.isArray(pj)?pj:[]).filter(p=>(p.media_id||p.permalink)&&p.status!=='deleted'&&p.published_at).map(p=>{
     const c=by[p.media_id]||by[p.id]||{};const kind=p.kind==='reel'||c.format==='릴스'?'reel':'carousel';
@@ -542,7 +542,7 @@ function selPost(id){S.sel=id;$$('#postTbl tr.row').forEach(r=>r.classList.toggl
 
 /* ---------- monitor ---------- */
 function monitor(box,o){box.replaceChildren();
-  if(!o){box.append(el('div','screen')).append(el('div','ph0','게시물을 고르세요'));return;}
+  if(!o){const s0=el('div','screen');s0.append(el('div','ph0','게시물을 고르세요'));box.append(s0);return;}
   const sc=el('div','screen');box.append(sc);
   const slides=o.slides||[];let i=0;
   if(o.video){const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';v.src=PAGES+o.video;if(o.poster)v.poster=PAGES+o.poster;
@@ -643,7 +643,7 @@ $('#tokSave').onclick=()=>{const v=$('#tokInput').value.trim();if(!v)return;try{
 $('#tokClear').onclick=()=>{try{localStorage.removeItem(TK);}catch(e){}tokState();};tokState();
 function pickMeta(c){const need=+c.need||3;const sched=Array.isArray(c.schedule)&&c.schedule.length?c.schedule:(c.slots||[]).map(t=>({date:c.date,time:t}));return {need,sched,id:c.id||c.date,weekly:c.mode==='weekly'||need>3};}
 function renderPick(){const A=$('#pickArea');A.replaceChildren();const c=S.cands;
-  if(!c||!c.items||!c.items.length){A.append(el('div','panel donebox')).append(el('div','empty','아직 후보가 올라오지 않았어요. 주간 후보는 화요일 저녁에 올라옵니다.'));$('#pCount').hidden=true;return;}
+  if(!c||!c.items||!c.items.length){const bx=el('div','panel donebox');if(S.candErr){bx.append(el('h2',null,'후보를 불러오지 못했어요'),el('p','chelp',`인터넷 연결을 확인하고 [후보 새로고침]을 눌러 주세요. (오류: ${S.candErr})`));}else bx.append(el('div','empty','아직 후보가 올라오지 않았어요. 주간 후보는 화요일 저녁에 올라옵니다.'));A.append(bx);$('#pCount').hidden=true;return;}
   const m=pickMeta(c);const done=c.status==='selected';$('#pCount').hidden=done;$('#pCount').textContent=c.items.length;
   $('#pickSub').textContent=m.weekly?`이번 주 후보 ${c.items.length}개 중 ${m.need}개 이상 골라 주세요. 더 고르면 하루 4편 이상으로 일정을 늘립니다.`:`후보 ${c.items.length}개 중 ${m.need}개를 골라 주세요.`;
   if(done){const b=el('div','panel donebox');const n=Array.isArray(c.selected)?c.selected.length:m.need;b.append(el('h2',null,`${m.weekly?'이번 주':'오늘'} 주제 ${n}개 선택 완료`),el('p','chelp',`${c.build&&c.build!=='done'?'캐러셀·릴스를 만드는 중이에요.':'게시 예약까지 끝났어요.'} 예약 상황은 게시 예약 메뉴에서 볼 수 있어요. 다음 후보가 올라오면 여기에 다시 나타납니다.`));
@@ -669,7 +669,7 @@ function renderPick(){const A=$('#pickArea');A.replaceChildren();const c=S.cands
     catch(e){go.disabled=false;go.textContent='선택 확정하고 게시 예약';toast(String(e.message||e));}};}
 
 /* ---------- wiring ---------- */
-function renderAll(){renderHome();renderQueue();renderHomeQueue();renderInsights();renderAnalysis();renderPick();tick();}
+function renderAll(){[renderPick,renderHome,renderQueue,renderHomeQueue,renderInsights,renderAnalysis,tick].forEach(f=>{try{f();}catch(e){console.error(f.name,e);}});}
 $('#period').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.period=+b.dataset.d;$$('#period button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderHome();};
 $('#barSort').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.sort=b.dataset.s;$$('#barSort button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderHome();};
 $$('[data-sync]').forEach(b=>b.onclick=()=>{loadAll().then(()=>toast('최신 데이터로 새로고침했어요.'));});
