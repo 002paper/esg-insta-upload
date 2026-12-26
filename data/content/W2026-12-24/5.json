@@ -1,0 +1,137 @@
+{
+ "topic": "ESG와 CSR 비교(EU 2011 정의·UN 글로벌콤팩트 2004)",
+ "kind": "term",
+ "theme": "photo",
+ "style": "number",
+ "tag": "ESG × TOURISM",
+ "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52011DC0681",
+ "title": [
+  "ESG와 CSR,",
+  "무엇이 [[다를까요]]?"
+ ],
+ "subtitle": "둘 다 착한 경영처럼 들리지만 보는 자리가 달라요",
+ "source": "출처 · EU 집행위원회 COM(2011)681 · UN 글로벌콤팩트 외 보고서 (2009)",
+ "photos": {
+  "cover": "csr_hotel_lobby",
+  "end": "csr_lobby_lounge"
+ },
+ "story": [
+  {
+   "label": "CSR이란?",
+   "photo": "csr_volunteer_cleanup",
+   "num": "2011년",
+   "quote": true,
+   "q": "CSR은 무엇을 뜻할까요?",
+   "head": "EU가 CSR의 뜻을 [[새로 정했어요]]",
+   "body": [
+    "EU 집행위원회는 CSR을 '기업이 사회에 미치는 영향에 대한 책임'이라고 정의했어요(번역).",
+    "사회·환경·윤리·인권·소비자 문제를 경영 전략에 담으라고 했어요."
+   ]
+  },
+  {
+   "label": "ESG란?",
+   "photo": "csr_stock_screen",
+   "num": "2004년",
+   "q": "ESG는 어디서 시작됐을까요?",
+   "head": "ESG는 [[투자]]에서 시작된 말이에요",
+   "body": [
+    "UN 글로벌콤팩트가 2004년 금융기관과 Who Cares Wins 이니셔티브를 시작했어요.",
+    "환경·사회·지배구조 문제를 투자 판단에 담자는 제안이었어요."
+   ]
+  },
+  {
+   "label": "차이는?",
+   "photo": "csr_team_meeting",
+   "q": "두 말은 무엇이 다를까요?",
+   "head": "묻는 사람이 [[서로 달라요]]",
+   "body": [
+    "CSR은 기업이 스스로 사회에 주는 영향을 책임지는 일이에요.",
+    "ESG는 투자자가 기업의 환경·사회·지배구조를 살펴보는 눈이에요."
+   ]
+  },
+  {
+   "label": "공통점은?",
+   "photo": "csr_hotel_staff",
+   "q": "두 말은 겹치는 부분이 있을까요?",
+   "head": "다루는 주제는 [[많이 겹쳐요]]",
+   "body": [
+    "환경, 노동, 인권 같은 주제는 CSR과 ESG 모두에 들어가요.",
+    "그래서 두 말은 반대말이 아니라 바라보는 자리가 다른 말이에요."
+   ]
+  },
+  {
+   "label": "관광에서는?",
+   "photo": "csr_solar_hotel",
+   "q": "호텔에 대입하면 어떻게 볼 수 있을까요?",
+   "head": "호텔에 대입하면 [[이렇게]] 볼 수 있어요",
+   "body": [
+    "호텔이 지역 주민과 환경에 주는 영향을 줄이는 노력은 CSR의 질문이에요.",
+    "그 노력을 숫자로 공개해 투자자와 고객이 비교하게 하는 것은 ESG의 영역이에요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "ESG와 CSR",
+   "[[한눈에 비교]]"
+  ],
+  "items": [
+   "CSR: 기업이 사회에 주는 영향에 대한 책임 (EU, 2011)",
+   "ESG: 투자자가 보는 환경·사회·지배구조 (UN GC, 2004)",
+   "공통: 환경·노동·인권 같은 주제는 함께 다뤄요"
+  ]
+ },
+ "caption_short": "ESG와 CSR, 둘 다 착한 경영인데 무엇이 다를까요? 🏨\nCSR은 기업이 사회에 주는 영향에 대한 책임, ESG는 투자자가 보는 환경·사회·지배구조예요.",
+ "caption_long": "ESG 경영 정리 | ESG와 CSR, 둘 다 착한 경영인데 무엇이 다를까요? 🏨\n\n두 말은 자주 섞여 쓰이지만 출발점이 달라요. 원문 정의를 나란히 놓고 보면 차이가 분명해져요.\n\n• CSR: EU 집행위원회는 2011년 CSR을 '기업이 사회에 미치는 영향에 대한 책임'이라고 정의했어요(번역).\n• ESG: 2004년 UN 글로벌콤팩트가 금융기관과 시작한 Who Cares Wins 이니셔티브에서 나온 말로, 환경·사회·지배구조를 투자 판단에 담자는 제안이었어요.\n• 차이: CSR은 기업 스스로의 책임, ESG는 투자자가 기업을 보는 눈이에요.\n• 공통: 환경, 노동, 인권 같은 주제는 둘 다 다뤄요.\n\n호텔로 보면, 지역과 환경에 주는 영향을 줄이는 노력은 CSR이고, 그 노력을 숫자로 공개해 비교받는 것은 ESG의 영역이에요.\n\n출처: EU 집행위원회 COM(2011)681 'A renewed EU strategy 2011-14 for CSR', UN 글로벌콤팩트 외 Future Proof? 보고서(2009)\n\n여러분 회사에서는 CSR과 ESG 중 어떤 말을 더 자주 쓰나요?",
+ "hashtags_broad": [
+  "#ESG",
+  "#CSR",
+  "#지속가능성",
+  "#경영",
+  "#여행"
+ ],
+ "hashtags_niche": [
+  "#ESG경영",
+  "#지속가능경영",
+  "#친환경인증"
+ ],
+ "facts": [
+  {
+   "claim": "EU CSR 정의: the responsibility of enterprises for their impacts on society",
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52011DC0681",
+   "quote_or_location": "COM(2011)681 3.1 'the responsibility of enterprises for their impacts on society' (번역: 기업이 사회에 미치는 영향에 대한 책임)"
+  },
+  {
+   "claim": "사회·환경·윤리·인권·소비자 문제를 경영·핵심 전략에 통합",
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52011DC0681",
+   "quote_or_location": "3.1 'integrate social, environmental, ethical, human rights and consumer concerns into their business operations and core strategy'"
+  },
+  {
+   "claim": "2004년 UN 글로벌콤팩트가 Who Cares Wins 시작, 금융기관 참여",
+   "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+   "quote_or_location": "p.7 initiated by the Global Compact Office in 2004 (W2026-12-17/38 검증 기록)"
+  },
+  {
+   "claim": "ESG = 환경·사회·지배구조 이슈를 투자시장에 반영",
+   "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+   "quote_or_location": "표지 'Embedding environmental, social and governance issues in investment markets'"
+  },
+  {
+   "claim": "ESG S에 노동·인권, E에 기후 등 환경 → CSR 정의의 환경·인권과 겹침",
+   "source_url": "https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf",
+   "quote_or_location": "Labour and human rights issues; Climate change (두 원문 대조)"
+  },
+  {
+   "claim": "'묻는 사람이 다르다', 호텔 예시는 두 정의를 비교한 우리 해석",
+   "source_url": "",
+   "quote_or_location": "해석"
+  }
+ ],
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "2026-12-26T18:40+09:00",
+  "by": "게시 전 검수(12-11 사용자 규칙)"
+ }
+}
