@@ -1,3 +1,7 @@
+blog_saf_thumb.jpg https://unsplash.com/photos/r1sVib5QYU4 (Unsplash License) [네이버 블로그 01 SAF 썸네일, Unleashed Agency]
+blog_ees_thumb.jpg https://unsplash.com/photos/e1RI3wRelqM (Unsplash License) [네이버 블로그 02 EES·ETIAS 썸네일, Daniel Schludi]
+blog_np_thumb.jpg https://unsplash.com/photos/kEdb44JSwK8 (Unsplash License) [네이버 블로그 03 국립공원 겨울 썸네일, Nicolas J Leclercq]
+blog_2027_thumb.jpg https://unsplash.com/photos/lGUOaTdXdzI (Unsplash License) [네이버 블로그 04 2027 제도 썸네일, Daniele Franchi]
 kyoto_bus.jpg https://unsplash.com/photos/PBv4sFLH2CQ (Unsplash License)
 kyoto_bus_inside.jpg https://unsplash.com/photos/paSI8-ZaZdA (Unsplash License)
 kyoto_station.jpg https://unsplash.com/photos/rCeJ7mosUNc (Unsplash License)
@@ -226,7 +230,18 @@ ktx_phone_booking.jpg https://unsplash.com/photos/6OF-Ly-5oJY (Unsplash License)
 ktx_window_fields.jpg https://unsplash.com/photos/M28dR8eOrOc (Unsplash License)
 ktx_platform_sign.jpg https://unsplash.com/photos/2nvGsGPw1Ms (Unsplash License)
 ktx_platform_people.jpg https://unsplash.com/photos/nFu7Y50qx1w (Unsplash License)
-blog_saf_thumb.jpg https://unsplash.com/photos/r1sVib5QYU4 (Unsplash License) [네이버 블로그 01 SAF 썸네일, Unleashed Agency]
-blog_ees_thumb.jpg https://unsplash.com/photos/e1RI3wRelqM (Unsplash License) [네이버 블로그 02 EES·ETIAS 썸네일, Daniel Schludi]
-blog_np_thumb.jpg https://unsplash.com/photos/kEdb44JSwK8 (Unsplash License) [네이버 블로그 03 국립공원 겨울 썸네일, Nicolas J Leclercq]
-blog_2027_thumb.jpg https://unsplash.com/photos/lGUOaTdXdzI (Unsplash License) [네이버 블로그 04 2027 제도 썸네일, Daniele Franchi]
+cut_laptop_train.jpg https://unsplash.com/photos/f0QiOMWdP-o (Unsplash License)
+cut_train_valley.jpg https://unsplash.com/photos/gJhev0YgUcE (Unsplash License)
+cut_forest_canopy.jpg https://unsplash.com/photos/7EqQ1s3wIAI (Unsplash License)
+cut_wind_hills.jpg https://unsplash.com/photos/eIBTh5DXW9w (Unsplash License)
+cut_laptop_plane.jpg https://unsplash.com/photos/8LKQfBumjMo (Unsplash License)
+cut_hotel_towels.jpg https://unsplash.com/photos/COp-kDF4RWs (Unsplash License)
+cut_tree_meadow.jpg https://unsplash.com/photos/tGTVxeOr_Rs (Unsplash License)
+cpay_tumbler_hand.jpg https://unsplash.com/photos/8DA-9dyepls (Unsplash License)
+cpay_cafe_counter.jpg https://unsplash.com/photos/qbC9hh0aRiY (Unsplash License)
+cpay_food_boxes.jpg https://unsplash.com/photos/NOAzwcMzZJA (Unsplash License)
+cpay_cup_trash.jpg https://unsplash.com/photos/5Wfttm2CjeI (Unsplash License)
+cpay_phone_tap.jpg https://unsplash.com/photos/q8U1YgBaRQk (Unsplash License)
+cpay_backpack_sun.jpg https://unsplash.com/photos/8sjBzL1IyMo (Unsplash License)
+cpay_tumbler_grass.jpg https://unsplash.com/photos/cw78QJcjG-4 (Unsplash License)
+cpay_bottle_lake.jpg https://unsplash.com/photos/0b_x7ptjrq8 (Unsplash License)
