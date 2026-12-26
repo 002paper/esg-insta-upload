@@ -1,0 +1,43 @@
+name: 댓글 읽기·답글
+
+# list  : 답글이 필요한 댓글을 모아 cert(공개 인증서)로 암호화해 로그에 남긴다. 공개 저장소라 내용은 그대로 찍지 않는다.
+# reply : replies(JSON 목록을 base64로)에 적힌 답글만 단다.
+on:
+  workflow_dispatch:
+    inputs:
+      cmd: { description: "list 또는 reply", required: true, default: list }
+      cert: { description: "list 전용: 암호화 인증서 PEM (base64)", required: false }
+      days: { description: "list 전용: 최근 며칠", required: false, default: "30" }
+      replies: { description: "reply 전용: 답글 JSON (base64)", required: false }
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comments
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      CERT: ${{ inputs.cert }}
+      DAYS: ${{ inputs.days }}
+      REPLIES: ${{ inputs.replies }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 댓글 읽기
+        if: inputs.cmd == 'list'
+        run: |
+          printf '%s' "$CERT" | base64 -d > "$RUNNER_TEMP/cert.pem"
+          openssl x509 -in "$RUNNER_TEMP/cert.pem" -noout
+          code=0
+          python3 scripts/comments.py list "$RUNNER_TEMP/out.json" --days "$DAYS" || code=$?
+          openssl cms -encrypt -binary -aes256 -outform PEM -in "$RUNNER_TEMP/out.json" "$RUNNER_TEMP/cert.pem"
+          exit $code
+      - name: 답글 달기
+        if: inputs.cmd == 'reply'
+        run: |
+          printf '%s' "$REPLIES" | base64 -d > "$RUNNER_TEMP/replies.json"
+          python3 scripts/comments.py reply "$RUNNER_TEMP/replies.json"

@@ -2,7 +2,7 @@
 """대시보드에서 고른 후보 3개를 예약 대기열에 넣는다.
   python3 scripts/apply_selection.py 2026-12-09 1,2,5        (일간)
   python3 scripts/apply_selection.py W2026-12-14 1,4,...(21개) (주간)
-선택 순서대로 슬롯 1, 2, 3 에 배정. 12-14부터는 완성본을 사용자에게 보여주고 확인받은 뒤 scripts/approve.py 로 approved=true."""
+선택 순서대로 슬롯 1, 2, 3 에 배정(12-20부터 주간은 날마다 정리형 1개를 슬롯 1 캐러셀로, 나머지는 슬롯 2·3 릴스로). 12-14부터는 완성본을 사용자에게 보여주고 확인받은 뒤 scripts/approve.py 로 approved=true."""
 import json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,6 +27,30 @@ def log_preferences(cid, cand, nums):
         w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
 
 
+SAVE_KINDS = {'term', 'checklist', 'glossary'}
+
+
+def is_save_type(item):
+    """12-20 사용자 규칙: 캐러셀은 저장할 만한 정리형(용어·체크리스트)만. 나머지는 릴스."""
+    return item.get('format') == 'carousel' or item.get('kind') in SAVE_KINDS
+
+
+def arrange_daily(nums, by_no, sizes):
+    """12-22 사용자 규칙: 하루 2개 = 캐러셀 1(슬롯 1, 정리형) + 릴스 1(슬롯 2). (12-20엔 3개였음, 하루 개수는 schedule 이 정함)
+    날마다 정리형 1개를 슬롯 1에, 나머지를 뒤에 둔다. 다른 순서는 그대로(골고루 섞기 유지)."""
+    save = [n for n in nums if is_save_type(by_no[n])]
+    reel = [n for n in nums if not is_save_type(by_no[n])]
+    out = []
+    for size in sizes:
+        day = []
+        if save:
+            day.append(save.pop(0))
+        while len(day) < size and (reel or save):
+            day.append(reel.pop(0) if reel else save.pop(0))
+        out += day
+    return out + reel + save
+
+
 def main(date, nums):
     cp = os.path.join(ROOT, 'data', 'candidates', f'{date}.json')
     cand = json.load(open(cp, encoding='utf-8'))
@@ -46,6 +70,11 @@ def main(date, nums):
         nums = cand['selected']
     if len(sys.argv) >= 3:
         log_preferences(date, cand, nums)
+        if cand.get('mode') == 'weekly' and cand.get('schedule'):
+            from collections import Counter
+            cnt = Counter(s['date'] for s in cand['schedule'])
+            sizes = [cnt[d] for d in sorted(cnt)]
+            nums = arrange_daily(nums, by_no, sizes)
     if not all(has(n) for n in nums) and not PARTIAL:
         cand['status'] = 'selected'; cand['selected'] = nums; cand['build'] = 'pending'
         json.dump(cand, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

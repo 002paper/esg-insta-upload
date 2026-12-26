@@ -1,5 +1,5 @@
 {
- "n_posts": 27,
+ "n_posts": 49,
  "weights": {
   "saved": 2,
   "shares": 3,
@@ -12,10 +12,10 @@
   {
    "value": "08:30",
    "label": "08:30",
-   "n": 3,
-   "avg_score": 95.0,
-   "avg_reach": 4.7,
-   "avg_profile_visits": 0.67
+   "n": 6,
+   "avg_score": 76.45,
+   "avg_reach": 7.3,
+   "avg_profile_visits": 0.33
   },
   {
    "value": "22:25",
@@ -50,35 +50,59 @@
    "avg_profile_visits": 0.0
   },
   {
+   "value": "17:30",
+   "label": "17:30",
+   "n": 4,
+   "avg_score": 32.94,
+   "avg_reach": 11.2,
+   "avg_profile_visits": 0.0
+  },
+  {
    "value": "19:00",
    "label": "19:00",
-   "n": 4,
-   "avg_score": 29.17,
-   "avg_reach": 6.5,
-   "avg_profile_visits": 0.25
+   "n": 7,
+   "avg_score": 30.79,
+   "avg_reach": 10.7,
+   "avg_profile_visits": 0.14
   },
   {
    "value": "07:30",
    "label": "07:30",
-   "n": 2,
-   "avg_score": 21.43,
-   "avg_reach": 10.5,
+   "n": 5,
+   "avg_score": 29.89,
+   "avg_reach": 12.2,
+   "avg_profile_visits": 0.2
+  },
+  {
+   "value": "21:30",
+   "label": "21:30",
+   "n": 5,
+   "avg_score": 29.85,
+   "avg_reach": 16.2,
    "avg_profile_visits": 0.0
   },
   {
    "value": "12:10",
    "label": "12:10",
-   "n": 2,
-   "avg_score": 7.05,
-   "avg_reach": 73.0,
+   "n": 5,
+   "avg_score": 10.74,
+   "avg_reach": 103.8,
    "avg_profile_visits": 0.0
   },
   {
-   "value": "21:30",
-   "label": "21:30",
-   "n": 2,
-   "avg_score": 6.54,
-   "avg_reach": 18.0,
+   "value": "11:21",
+   "label": "11:21",
+   "n": 1,
+   "avg_score": 8.47,
+   "avg_reach": 118.0,
+   "avg_profile_visits": 0.0
+  },
+  {
+   "value": "13:10",
+   "label": "13:10",
+   "n": 6,
+   "avg_score": 2.35,
+   "avg_reach": 95.3,
    "avg_profile_visits": 0.0
   },
   {
@@ -88,47 +112,39 @@
    "avg_score": 0.87,
    "avg_reach": 115.0,
    "avg_profile_visits": 0.0
-  },
-  {
-   "value": "13:10",
-   "label": "13:10",
-   "n": 3,
-   "avg_score": 0.87,
-   "avg_reach": 111.7,
-   "avg_profile_visits": 0.0
-  },
-  {
-   "value": "17:30",
-   "label": "17:30",
-   "n": 1,
-   "avg_score": 0.0,
-   "avg_reach": 6.0,
-   "avg_profile_visits": 0.0
   }
  ],
  "band": [
   {
    "value": "아침",
    "label": "아침",
-   "n": 6,
-   "avg_score": 54.64,
-   "avg_reach": 6.3,
-   "avg_profile_visits": 0.33
+   "n": 14,
+   "avg_score": 49.69,
+   "avg_reach": 9.9,
+   "avg_profile_visits": 0.21
   },
   {
    "value": "저녁",
    "label": "저녁",
-   "n": 13,
-   "avg_score": 32.37,
-   "avg_reach": 15.1,
-   "avg_profile_visits": 0.08
+   "n": 20,
+   "avg_score": 35.01,
+   "avg_reach": 14.9,
+   "avg_profile_visits": 0.05
+  },
+  {
+   "value": "점심",
+   "label": "점심",
+   "n": 5,
+   "avg_score": 9.31,
+   "avg_reach": 92.2,
+   "avg_profile_visits": 0.0
   },
   {
    "value": null,
    "label": null,
-   "n": 8,
-   "avg_score": 6.02,
-   "avg_reach": 68.1,
+   "n": 10,
+   "avg_score": 6.12,
+   "avg_reach": 81.2,
    "avg_profile_visits": 0.0
   }
  ],
@@ -136,55 +152,79 @@
   {
    "value": "photo",
    "label": "photo",
-   "n": 27,
-   "avg_score": 29.51,
-   "avg_reach": 28.9,
-   "avg_profile_visits": 0.11
+   "n": 48,
+   "avg_score": 31.14,
+   "avg_reach": 33.2,
+   "avg_profile_visits": 0.08
+  },
+  {
+   "value": null,
+   "label": null,
+   "n": 1,
+   "avg_score": 8.47,
+   "avg_reach": 118.0,
+   "avg_profile_visits": 0.0
   }
  ],
  "style": [
   {
    "value": "number",
    "label": "숫자 카드형",
-   "n": 27,
-   "avg_score": 29.51,
-   "avg_reach": 28.9,
-   "avg_profile_visits": 0.11
+   "n": 48,
+   "avg_score": 31.14,
+   "avg_reach": 33.2,
+   "avg_profile_visits": 0.08
+  },
+  {
+   "value": "anim2d",
+   "label": "anim2d",
+   "n": 1,
+   "avg_score": 8.47,
+   "avg_reach": 118.0,
+   "avg_profile_visits": 0.0
   }
  ],
  "combo": [
   {
    "value": "photo+number",
    "label": "photo+number",
-   "n": 27,
-   "avg_score": 29.51,
-   "avg_reach": 28.9,
-   "avg_profile_visits": 0.11
+   "n": 48,
+   "avg_score": 31.14,
+   "avg_reach": 33.2,
+   "avg_profile_visits": 0.08
+  },
+  {
+   "value": "None+anim2d",
+   "label": "None+anim2d",
+   "n": 1,
+   "avg_score": 8.47,
+   "avg_reach": 118.0,
+   "avg_profile_visits": 0.0
   }
  ],
  "cta": [
   {
-   "value": "A",
-   "label": "CTA A(강의 필요?)",
-   "n": 15,
-   "avg_score": 34.54,
-   "avg_reach": 22.4,
-   "avg_profile_visits": 0.13
-  },
-  {
    "value": "B",
    "label": "CTA B(팀과 나눠요)",
-   "n": 9,
-   "avg_score": 27.83,
-   "avg_reach": 32.1,
-   "avg_profile_visits": 0.11
+   "n": 16,
+   "avg_score": 38.48,
+   "avg_reach": 23.8,
+   "avg_profile_visits": 0.12
+  },
+  {
+   "value": "A",
+   "label": "CTA A(강의 필요?)",
+   "n": 29,
+   "avg_score": 29.34,
+   "avg_reach": 36.5,
+   "avg_profile_visits": 0.07
   },
   {
    "value": null,
    "label": null,
-   "n": 3,
-   "avg_score": 9.44,
-   "avg_reach": 51.3,
+   "n": 4,
+   "avg_score": 9.2,
+   "avg_reach": 68.0,
    "avg_profile_visits": 0.0
   }
  ],
@@ -192,10 +232,10 @@
   {
    "value": "long",
    "label": "정보+질문 캡션",
-   "n": 12,
-   "avg_score": 42.56,
-   "avg_reach": 6.2,
-   "avg_profile_visits": 0.25
+   "n": 27,
+   "avg_score": 42.88,
+   "avg_reach": 10.3,
+   "avg_profile_visits": 0.15
   },
   {
    "value": "short",
@@ -208,49 +248,50 @@
   {
    "value": null,
    "label": null,
-   "n": 9,
-   "avg_score": 5.45,
-   "avg_reach": 73.3,
+   "n": 16,
+   "avg_score": 6.79,
+   "avg_reach": 86.8,
    "avg_profile_visits": 0.0
   }
  ],
  "hashtag_type": [
   {
-   "value": "niche",
-   "label": "니치 해시태그",
-   "n": 6,
-   "avg_score": 52.41,
-   "avg_reach": 7.8,
-   "avg_profile_visits": 0.17
-  },
-  {
    "value": "broad",
    "label": "대형 해시태그",
-   "n": 12,
-   "avg_score": 36.11,
-   "avg_reach": 6.0,
-   "avg_profile_visits": 0.17
+   "n": 15,
+   "avg_score": 45.29,
+   "avg_reach": 7.8,
+   "avg_profile_visits": 0.13
+  },
+  {
+   "value": "niche",
+   "label": "니치 해시태그",
+   "n": 23,
+   "avg_score": 33.13,
+   "avg_reach": 29.0,
+   "avg_profile_visits": 0.09
   },
   {
    "value": null,
    "label": null,
-   "n": 9,
-   "avg_score": 5.45,
-   "avg_reach": 73.3,
+   "n": 11,
+   "avg_score": 5.64,
+   "avg_reach": 84.3,
    "avg_profile_visits": 0.0
   }
  ],
  "recommend": {
   "times": {
    "아침": "08:30",
+   "점심": "12:10",
    "저녁": "22:30"
   },
   "design_types": [
    "photo+number"
   ],
-  "cta": "A",
+  "cta": "B",
   "caption_type": "long",
-  "hashtag_type": "niche"
+  "hashtag_type": "broad"
  },
  "top_posts": [
   {
@@ -268,6 +309,13 @@
    "permalink": "https://www.instagram.com/p/Dg06qHWDIA1/"
   },
   {
+   "id": "2026-12-18-1",
+   "title": "둘 다 친환경 여행, 뭐가 다를까?",
+   "score": 125.0,
+   "reach": 8,
+   "permalink": "https://www.instagram.com/p/DhEXdiAjWX0/"
+  },
+  {
    "id": "2026-12-10-3",
    "title": "숙박비의 16%가 세금인 도시",
    "score": 100.0,
@@ -275,18 +323,11 @@
    "permalink": "https://www.instagram.com/p/Dgw5J-IFzGU/"
   },
   {
-   "id": "2026-12-09-8",
-   "title": "제주 렌터카, 전기차로 바뀌는 이유",
-   "score": 60.0,
-   "reach": 5,
-   "permalink": "https://www.instagram.com/p/DgutOsAF2oX/"
-  },
-  {
-   "id": "2026-12-09-7",
-   "title": "회사 출장 비행기표에 탄소값이 붙는다?",
-   "score": 50.0,
-   "reach": 6,
-   "permalink": "https://www.instagram.com/p/DgutJpblz9W/"
+   "id": "2026-12-20-4",
+   "title": "ESG, 한 문장으로 말하면?",
+   "score": 80.0,
+   "reach": 10,
+   "permalink": "https://www.instagram.com/p/DhKe2odDmTr/"
   }
  ]
 }

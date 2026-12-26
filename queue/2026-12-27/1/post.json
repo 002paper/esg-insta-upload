@@ -1,0 +1,140 @@
+{
+  "topic": "관광 탄소발자국(세계 배출의 약 8%)",
+  "kind": "checklist",
+  "theme": "photo",
+  "style": "number",
+  "tag": "ESG × TOURISM",
+  "source_url": "https://www.nature.com/articles/s41558-018-0141-x",
+  "title": [
+    "세계 온실가스 중",
+    "여행은 [[몇 %]]일까요?"
+  ],
+  "subtitle": "160개국 관광 탄소를 계산한 2018년 연구",
+  "source": "출처 · Lenzen 외, Nature Climate Change 8권 (2018)",
+  "photos": {
+    "cover": "tour_wing_clouds",
+    "end": "tour_city_crowd2"
+  },
+  "story": [
+    {
+      "label": "무슨 일?",
+      "photo": "tour_crowd_street",
+      "num": "약 8%",
+      "q": "여행은 세계 온실가스를 얼마나 낼까요?",
+      "head": "연구진이 계산한 [[여행의 몫]]이에요",
+      "body": [
+        "2018년 Nature Climate Change에 실린 연구가 160개국의 관광 탄소를 계산했어요.",
+        "2013년 관광 탄소발자국은 45억 톤(CO2 환산)으로, 세계 배출의 약 8%였어요."
+      ]
+    },
+    {
+      "label": "어디서?",
+      "photo": "tour_plane_takeoff",
+      "num": "3가지",
+      "q": "여행의 어떤 부분에서 탄소가 많이 나올까요?",
+      "head": "배출이 큰 분야는 [[교통·쇼핑·음식]]이에요",
+      "body": [
+        "연구진은 비행기 같은 교통만 센 것이 아니에요.",
+        "여행자가 사는 물건과 먹는 음식도 큰 몫을 차지한다고 밝혔어요."
+      ]
+    },
+    {
+      "label": "얼마나 늘었나?",
+      "photo": "tour_souvenir_magnets",
+      "num": "39억→45억 톤",
+      "q": "관광 탄소는 얼마나 늘었을까요?",
+      "head": "관광 탄소가 4년 사이 [[늘었어요]]",
+      "body": [
+        "관광 탄소발자국은 2009년 39억 톤에서 2013년 45억 톤이 됐어요.",
+        "연구진은 앞으로 관광이 차지하는 몫이 더 커질 것으로 봤어요."
+      ]
+    },
+    {
+      "label": "누가?",
+      "photo": "tour_street_food",
+      "q": "배출은 주로 어디에서 생길까요?",
+      "head": "배출 대부분은 [[소득이 높은 나라]]에서 나왔어요",
+      "body": [
+        "연구진은 관광 탄소의 대부분이 고소득 국가 여행자와 그 나라 안에서 생긴다고 밝혔어요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "tour_wing_sunset",
+      "q": "여행자는 무엇부터 할 수 있을까요?",
+      "head": "여행자가 줄일 수 있는 [[세 가지]]가 있어요",
+      "body": [
+        "가까운 곳은 기차나 버스로 가고, 기념품은 꼭 필요한 것만 고르세요.",
+        "음식은 그 지역에서 나는 제철 재료로 즐기면 좋아요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "여행 탄소 줄이는",
+      "[[3가지 체크]]"
+    ],
+    "items": [
+      "이동: 가까운 곳은 기차·버스 먼저",
+      "쇼핑: 기념품은 꼭 필요한 것만",
+      "음식: 지역 제철 음식 즐기기"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "160개국, 2009~2013년 관광 탄소 흐름 계산",
+      "source_url": "https://www.nature.com/articles/s41558-018-0141-x",
+      "quote_or_location": "Abstract: carbon flows between 160 countries ... 2009 and 2013"
+    },
+    {
+      "claim": "3.9 → 4.5 GtCO2e, 세계 배출의 약 8%",
+      "source_url": "https://www.nature.com/articles/s41558-018-0141-x",
+      "quote_or_location": "Abstract: increased from 3.9 to 4.5 GtCO2e, four times more than previously estimated, accounting for about 8% of global greenhouse gas emissions"
+    },
+    {
+      "claim": "교통·쇼핑·음식이 큰 몫",
+      "source_url": "https://www.nature.com/articles/s41558-018-0141-x",
+      "quote_or_location": "Abstract: Transport, shopping and food are significant contributors"
+    },
+    {
+      "claim": "대부분 고소득 국가 여행자·국가에서",
+      "source_url": "https://www.nature.com/articles/s41558-018-0141-x",
+      "quote_or_location": "Abstract: The majority of this footprint is exerted by and in high-income countries"
+    },
+    {
+      "claim": "관광의 몫 증가 전망",
+      "source_url": "https://www.nature.com/articles/s41558-018-0141-x",
+      "quote_or_location": "Abstract: tourism's share ... projected to grow (forecast)"
+    },
+    {
+      "claim": "학술지·권·연도",
+      "source_url": "https://www.nature.com/articles/s41558-018-0141-x",
+      "quote_or_location": "Nature Climate Change 8, 522–528 (2018), doi:10.1038/s41558-018-0141-x"
+    },
+    {
+      "claim": "5장 실천 3가지와 체크리스트는 연구가 짚은 세 분야(교통·쇼핑·음식)에 맞춘 우리 제안(연구 결과 아님)",
+      "source_url": "",
+      "quote_or_location": "제안"
+    }
+  ],
+  "id": "2026-12-27-1",
+  "date": "2026-12-27",
+  "day": null,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2026-12-27T08:30:00+09:00",
+  "cta": "B",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#탄소발자국",
+    "#기후행동",
+    "#ESG관광",
+    "#지속가능한여행",
+    "#ESG교육"
+  ],
+  "title_text": "세계 온실가스 중 여행은 몇 %일까요?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}

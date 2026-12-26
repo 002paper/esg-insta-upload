@@ -405,11 +405,16 @@ def main(path):
         slides = PhotoDeck(post, F, wrap, HANDLE, BRAND).build(CTA[post.get('cta', 'A')])
     else:
         slides = Deck(post).build()
+    reel = []
+    if post.get('theme') == 'photo':  # 릴스용: 글자 줄인 같은 장(make_reel 이 reel_*.jpg 를 먼저 씀)
+        reel = PhotoDeck(post, F, wrap, HANDLE, BRAND, minimal=True).build(CTA[post.get('cta', 'A')])
     for f in os.listdir(out):
-        if f.startswith('slide_') and f.endswith('.jpg'):
+        if (f.startswith('slide_') or f.startswith('reel_')) and f.endswith('.jpg'):
             os.remove(os.path.join(out, f))
     for i, im in enumerate(slides, 1):
         im.save(os.path.join(out, f'slide_{i:02d}.jpg'), 'JPEG', quality=90)
+    for i, im in enumerate(reel, 1):
+        im.save(os.path.join(out, f'reel_{i:02d}.jpg'), 'JPEG', quality=90)
     cols = 5
     rows = (len(slides) + cols - 1) // cols
     pv = Image.new('RGB', (cols * 216, rows * 270), (255, 255, 255))

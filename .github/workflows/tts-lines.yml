@@ -1,0 +1,48 @@
+name: 나레이션만 만들기 (문장별 mp3)
+
+# <폴더>/lines.json 의 문장을 edge-tts 로 문장별 mp3(<폴더>/tts/)로 만든다.
+# 2D 애니메이션 릴스 등 영상은 따로 만들 때 사용. tts_request.txt 에 폴더를 한 줄씩(여러 개 가능) 적어 푸시하면 실행.
+on:
+  push:
+    paths: ["tts_request.txt"]
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "lines.json 이 있는 폴더 (예: samples/anim-footprint)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 준비
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg >/dev/null
+          pip install -q edge-tts
+      - name: 나레이션 만들기
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          if [ -n "$FOLDER" ]; then echo "$FOLDER" > /tmp/req; else cp tts_request.txt /tmp/req; fi
+          : > /tmp/done
+          while read -r F _; do
+            [[ "$F" =~ ^(queue|samples)/[A-Za-z0-9_./-]+$ && "$F" != *..* ]] || continue
+            [ -f "$F/lines.json" ] || continue
+            python3 gen/tts_lines.py "$F" && echo "$F/tts" >> /tmp/done
+          done < /tmp/req
+      - name: 기록
+        run: |
+          git config user.name "esg-bot"
+          git config user.email "esg-bot@users.noreply.github.com"
+          xargs -a /tmp/done git add
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "나레이션 생성"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
