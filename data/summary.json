@@ -101,8 +101,8 @@
    "value": "13:10",
    "label": "13:10",
    "n": 6,
-   "avg_score": 2.35,
-   "avg_reach": 95.3,
+   "avg_score": 2.33,
+   "avg_reach": 95.8,
    "avg_profile_visits": 0.0
   },
   {
@@ -135,8 +135,8 @@
    "value": "점심",
    "label": "점심",
    "n": 5,
-   "avg_score": 10.71,
-   "avg_reach": 92.2,
+   "avg_score": 10.68,
+   "avg_reach": 92.8,
    "avg_profile_visits": 0.0
   },
   {
@@ -154,7 +154,7 @@
    "label": "photo",
    "n": 48,
    "avg_score": 31.38,
-   "avg_reach": 33.2,
+   "avg_reach": 33.3,
    "avg_profile_visits": 0.08
   },
   {
@@ -172,7 +172,7 @@
    "label": "숫자 카드형",
    "n": 48,
    "avg_score": 31.38,
-   "avg_reach": 33.2,
+   "avg_reach": 33.3,
    "avg_profile_visits": 0.08
   },
   {
@@ -190,7 +190,7 @@
    "label": "photo+number",
    "n": 48,
    "avg_score": 31.38,
-   "avg_reach": 33.2,
+   "avg_reach": 33.3,
    "avg_profile_visits": 0.08
   },
   {
@@ -215,8 +215,8 @@
    "value": "A",
    "label": "CTA A(강의 필요?)",
    "n": 29,
-   "avg_score": 29.83,
-   "avg_reach": 36.5,
+   "avg_score": 29.82,
+   "avg_reach": 36.6,
    "avg_profile_visits": 0.07
   },
   {
@@ -249,8 +249,8 @@
    "value": null,
    "label": null,
    "n": 16,
-   "avg_score": 7.23,
-   "avg_reach": 86.8,
+   "avg_score": 7.22,
+   "avg_reach": 86.9,
    "avg_profile_visits": 0.0
   }
  ],
@@ -268,7 +268,7 @@
    "label": "니치 해시태그",
    "n": 23,
    "avg_score": 33.62,
-   "avg_reach": 29.0,
+   "avg_reach": 29.2,
    "avg_profile_visits": 0.09
   },
   {
