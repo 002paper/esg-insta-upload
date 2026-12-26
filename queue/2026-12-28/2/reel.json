@@ -1,0 +1,39 @@
+{
+ "scenes": [
+  {
+   "photo": "half_friends_car",
+   "text": "여행비 [[절반]]?",
+   "say": "여행비 절반, 돌려받을 수 있을까요?"
+  },
+  {
+   "photo": "half_hanok_village",
+   "text": "쓴 돈의 [[50%]]",
+   "say": "인구감소지역에서 쓴 돈의 50%를 지역화폐로 돌려받아요."
+  },
+  {
+   "photo": "half_local_eatery",
+   "text": "2명 이상 [[최대 20만 원]]",
+   "say": "두 명 이상이면 최대 20만 원까지예요."
+  },
+  {
+   "photo": "half_green_road",
+   "text": "청년 [[70%]]",
+   "say": "청년은 70%, 최대 14만 원이고요."
+  },
+  {
+   "photo": "half_market_sign",
+   "text": "지금은 [[2곳]]만",
+   "say": "다만 12월 25일 기준 접수 중인 곳은 화천과 강진뿐이에요."
+  },
+  {
+   "photo": "half_receipt_hand",
+   "text": "[[사전 신청]]·영수증",
+   "say": "떠나기 전 사전 신청, 영수증은 꼭 챙기세요."
+  },
+  {
+   "photo": "half_village_autumn",
+   "text": "어디 가 볼까요?",
+   "say": "여러분은 어느 지역에 가 보고 싶으세요?"
+  }
+ ]
+}
