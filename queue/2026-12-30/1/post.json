@@ -1,0 +1,132 @@
+{
+  "topic": "탄소 감축(mitigation)과 상쇄(offset) 비교, IPCC 정의",
+  "kind": "term",
+  "theme": "photo",
+  "style": "number",
+  "tag": "ESG × TOURISM",
+  "source_url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-I.pdf",
+  "title": [
+    "탄소 감축과 상쇄,",
+    "무엇이 [[먼저일까요]]?"
+  ],
+  "subtitle": "IPCC 용어집으로 보는 두 말의 차이",
+  "source": "출처 · IPCC 제6차 평가보고서 제3실무그룹 부록 I 용어집 (2022)",
+  "photos": {
+    "cover": "cut_laptop_train",
+    "end": "cut_tree_meadow"
+  },
+  "story": [
+    {
+      "label": "감축이란?",
+      "photo": "cut_train_valley",
+      "num": "감축",
+      "quote": true,
+      "q": "탄소 감축은 무엇을 뜻할까요?",
+      "head": "내 배출을 [[직접 줄이는]] 일이에요",
+      "body": [
+        "IPCC는 감축을 '온실가스 배출을 줄이거나 흡수원을 늘리는 사람의 개입'이라고 정의해요(번역).",
+        "IPCC는 재생에너지와 대중교통 통근을 감축 수단의 예로 들어요."
+      ]
+    },
+    {
+      "label": "상쇄란?",
+      "photo": "cut_forest_canopy",
+      "num": "상쇄",
+      "q": "탄소 상쇄는 무엇을 뜻할까요?",
+      "head": "다른 곳의 감축을 [[사서 맞바꾸는]] 일이에요",
+      "body": [
+        "IPCC는 상쇄를 한 주체가 줄이거나 없앤 배출을 다른 주체가 사서 자기 배출과 맞바꾸는 것으로 설명해요(번역 요약).",
+        "항공권 예약 때 보는 탄소 상쇄 옵션도 이 개념을 쓴 거예요."
+      ]
+    },
+    {
+      "label": "조건은?",
+      "photo": "cut_wind_hills",
+      "num": "추가성",
+      "q": "상쇄라면 무엇이든 괜찮을까요?",
+      "head": "상쇄가 믿을 만하려면 갖춰야 할 [[조건]]이에요",
+      "body": [
+        "IPCC는 상쇄가 이중 계산을 피하고 추가성과 영속성을 갖춰야 한다고 설명해요.",
+        "추가성은 그 사업이 없었다면 줄지 않았을 배출이어야 한다는 뜻이에요."
+      ]
+    },
+    {
+      "label": "무엇이 먼저?",
+      "photo": "cut_laptop_plane",
+      "q": "여행자는 무엇부터 해야 할까요?",
+      "head": "여행자는 [[감축이 먼저]], 상쇄는 그다음이에요",
+      "body": [
+        "상쇄를 해도 내가 낸 배출 자체는 그대로 남아요.",
+        "그래서 먼저 줄이고, 줄이기 어려운 만큼만 상쇄를 고민하는 순서가 좋아요."
+      ]
+    },
+    {
+      "label": "우리에게는?",
+      "photo": "cut_hotel_towels",
+      "q": "여행에서 바로 할 수 있는 감축은 무엇일까요?",
+      "head": "여행에서 바로 하는 [[감축]]이 있어요",
+      "body": [
+        "가까운 곳은 기차나 버스로 가고, 숙소에서는 수건 교체를 줄여 보세요.",
+        "상쇄 옵션을 고를 때는 어떤 사업에 쓰이는지 꼭 확인하세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "감축과 상쇄",
+      "[[한눈에 비교]]"
+    ],
+    "items": [
+      "감축: 배출을 줄이거나 흡수를 늘리는 일 (IPCC)",
+      "상쇄: 남이 줄인 배출을 사서 맞바꾸는 일 (IPCC)",
+      "순서: 먼저 줄이고, 남는 것만 상쇄"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "감축 정의",
+      "source_url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-I.pdf",
+      "quote_or_location": "p.1808 Mitigation (of climate change): A human intervention to reduce emissions or enhance the sinks of greenhouse gases. (SR1.5 용어집도 같은 문장, Chrome으로 확인)"
+    },
+    {
+      "claim": "감축 수단 예: 재생에너지, 대중교통 통근",
+      "source_url": "https://www.ipcc.ch/sr15/chapter/glossary/",
+      "quote_or_location": "Mitigation measures: ... renewable energy (RE) technologies, waste minimization processes and public transport commuting practices"
+    },
+    {
+      "claim": "상쇄 정의(한 주체의 감축·회피·제거를 다른 주체가 구매해 자기 배출 상쇄), 이중계산·추가성·영속성 등 기준",
+      "source_url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-I.pdf",
+      "quote_or_location": "p.1810 Offset (in climate policy): The reduction, avoidance or removal of a unit of GHG emissions by one entity, purchased by another entity to counterbalance ... (integrity criteria: double counting, leakage, baselines, additionality, permanence)"
+    },
+    {
+      "claim": "추가성 뜻",
+      "source_url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-I.pdf",
+      "quote_or_location": "p.1794 Additionality: Mitigation is additional if the greenhouse gas emission reductions or removals would not have occurred ..."
+    },
+    {
+      "claim": "'감축 먼저' 순서와 여행 팁, 항공권 상쇄 옵션 연결은 우리 해석·제안",
+      "source_url": "",
+      "quote_or_location": "해석"
+    }
+  ],
+  "id": "2026-12-30-1",
+  "date": "2026-12-30",
+  "day": null,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2026-12-30T07:30:00+09:00",
+  "cta": "B",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#넷제로",
+    "#탄소중립실천",
+    "#ESG관광",
+    "#지속가능한여행",
+    "#ESG교육"
+  ],
+  "title_text": "탄소 감축과 상쇄, 무엇이 먼저일까요?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
