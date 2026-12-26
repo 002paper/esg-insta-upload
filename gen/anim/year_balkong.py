@@ -100,6 +100,54 @@ def firework(x,y,ph,col):
         g+=f'<circle cx="{x+r*math.cos(a):.1f}" cy="{y+r*math.sin(a):.1f}" r="{18*(1-ph)+5}" fill="{col}" opacity="{1-ph}"/>'
     return g
 
+
+from PIL import Image, ImageDraw, ImageFont
+_FC={}
+def _font(sz):
+    if sz not in _FC: _FC[sz]=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc',sz,index=1)
+    return _FC[sz]
+_IC={}
+def subimg(text,size):
+    key=(text,size)
+    if key in _IC: return _IC[key]
+    parts=[];cur='';
+    for ch in text:
+        if ch in '[]':
+            parts.append((cur,ch==']')); cur=''; continue
+        cur+=ch
+    parts.append((cur,False))
+    f=_font(size); sw=max(3,int(size*0.13))
+    widths=[f.getlength(p) for p,_ in parts]
+    W_=int(sum(widths))+sw*4; H_=int(size*1.5)+sw*2
+    im=Image.new('RGBA',(W_,H_),(0,0,0,0)); d=ImageDraw.Draw(im)
+    x=sw*2
+    for (p,h),w in zip(parts,widths):
+        if p: d.text((x,sw),p,font=f,fill=(200,240,60,255) if h else (255,255,255,255),stroke_width=sw,stroke_fill=(30,43,34,255))
+        x+=w
+    _IC[key]=im
+    return im
+def subline(y,text,size,op=1,sc=1):
+    return (y,text,size,op,sc)
+SUBS=[[ (0,"2026년, 내 [탄소발자국]은 얼마나?") ],
+      [ (0,"관광 = 전 세계 온실가스의 [약 8%]") ],
+      [ (0,"기차 타면 [하나]"),(1,"텀블러 챙기면 [둘]"),(2,"장바구니 쓰면 [셋]!") ],
+      [ (0,"2027년엔 [같이 줄여요!]") ],
+      [ (0,"팔로우하고 [댓글로 약속!]") ]]
+def overlay(sc,lt,L):
+    g=[subline(235,"발콩이의 연말 점검",58),subline(330,"[2026] 내 탄소발자국은?",76)]
+    items=SUBS[sc]
+    if sc==2:
+        idx=0
+        for k,(j,tx) in enumerate(items):
+            if lt>=0.25+j*(L-0.6)/3: idx=k
+        tx=items[idx][1]; t0=0.25+idx*(L-0.6)/3 if idx else 0
+    else:
+        tx=items[0][1]; t0=0
+    e=pop((lt-t0)/0.3)
+    g.append(subline(1050,tx,66,1,max(e,0.01)))
+    if sc==1: g.append(subline(1105,"Lenzen 외(2018), Nature Climate Change",30,0.9))
+    return g
+
 def frame(i):
     t=i/FPS; sc,lt=scene(t); L=ds[sc]
     s=f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}">'+bg(t)
@@ -109,7 +157,7 @@ def frame(i):
     kx,ky,ksc=540,1380,1.35
     if sc==0:
         e=pop((t-0.05)/0.45)
-        s+=f'<g transform="translate(540,640) scale({max(e,0.01)}) rotate({-4+3*math.sin(t*3)})"><rect x="-260" y="-230" width="520" height="440" rx="34" fill="#fff" stroke="{INK}" stroke-width="10"/><path d="M-260,-196 Q-260,-230 -226,-230 L226,-230 Q260,-230 260,-196 L260,-120 L-260,-120 Z" fill="#E86B5A" stroke="{INK}" stroke-width="10"/><circle cx="-150" cy="-230" r="16" fill="{INK}"/><circle cx="150" cy="-230" r="16" fill="{INK}"/>'+txt(0,110,"2026",190,"#1F2B22",900)+'</g>'
+        s+=f'<g transform="translate(540,660) scale({max(e*0.92,0.01)}) rotate({-4+3*math.sin(t*3)})"><rect x="-260" y="-230" width="520" height="440" rx="34" fill="#fff" stroke="{INK}" stroke-width="10"/><path d="M-260,-196 Q-260,-230 -226,-230 L226,-230 Q260,-230 260,-196 L260,-120 L-260,-120 Z" fill="#E86B5A" stroke="{INK}" stroke-width="10"/><circle cx="-150" cy="-230" r="16" fill="{INK}"/><circle cx="150" cy="-230" r="16" fill="{INK}"/>'+txt(0,110,"2026",190,"#1F2B22",900)+'</g>'
         for j,(x,y) in enumerate([(170,1100),(300,1180),(820,1120),(930,1210)]):
             ap=ease((t-0.4-j*0.15)/0.3)
             if ap>0: s+=print_(x,y,-20+j*12,'#9AA09C',1.2,ap*0.9)
@@ -149,11 +197,22 @@ def frame(i):
         ra=-70+30*math.sin(t*9); la=200+15*math.sin(t*9)
     if ksc>0.01:
         s+=f'<g transform="translate({kx},{ky-10*abs(math.sin(t*4))}) scale({ksc})">'+kkugi2(blink,m,la,ra,sq,0)+'</g>'
+    OVL[i]=overlay(sc,lt,L)
     return s+'</svg>'
 
+OVL={}
 only=sys.argv[3] if len(sys.argv)>3 else None
 fd=os.path.join(OUT,'frames');os.makedirs(fd,exist_ok=True)
 rng=range(N) if not only else [int(float(x)*FPS) for x in only.split(',')]
-for i in rng: cairosvg.svg2png(bytestring=frame(i).encode(),write_to=os.path.join(fd,f'{i:05d}.png'))
+import io
+for i in rng:
+    png=cairosvg.svg2png(bytestring=frame(i).encode())
+    im=Image.open(io.BytesIO(png)).convert('RGBA')
+    for (y,tx,sz,op,scl) in OVL[i]:
+        si=subimg(tx,sz)
+        if scl<0.99: si=si.resize((max(1,int(si.width*scl)),max(1,int(si.height*scl))))
+        if si.width>1040: si=si.resize((1040,int(si.height*1040/si.width)))
+        im.alpha_composite(si,(540-si.width//2,int(y-si.height*0.75)))
+    im.convert('RGB').save(os.path.join(fd,f'{i:05d}.png'))
 json.dump({"starts":starts,"durs":ds,"total":TOTAL},open(os.path.join(OUT,'timing.json'),'w'))
 print('frames',len(rng),'total',TOTAL,ds)
