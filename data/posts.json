@@ -1436,5 +1436,32 @@
       "#ESG교육"
     ],
     "count": null
+  },
+  {
+    "id": "2026-12-27-1",
+    "date": "2026-12-27",
+    "day": null,
+    "slot": 1,
+    "band": "아침",
+    "publish_at": "2026-12-27T17:30:00+09:00",
+    "published_at": "2026-12-27T08:33:23+0000",
+    "media_id": "18139766302664659",
+    "permalink": "https://www.instagram.com/p/DhcgfFlEvzJ/",
+    "kind": "checklist",
+    "title_text": "세계 온실가스 중 여행은 몇 %일까요?",
+    "topic": "관광 탄소발자국(세계 배출의 약 8%)",
+    "theme": "photo",
+    "style": "number",
+    "cta": "B",
+    "caption_type": "long",
+    "hashtag_type": "niche",
+    "hashtags": [
+      "#탄소발자국",
+      "#기후행동",
+      "#ESG관광",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": 8
   }
 ]
