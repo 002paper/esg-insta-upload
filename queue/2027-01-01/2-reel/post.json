@@ -17,11 +17,12 @@
   "duration": 17.8,
   "shots": 10,
   "voice": "ko-KR-SunHiNeural",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
   "id": "2027-01-01-2-reel",
   "publish_at": "2027-01-01T13:10:00+09:00",
   "slot": 2,
   "cta": "A",
-  "date": "2027-01-01"
+  "date": "2027-01-01",
+  "review_status": "user_approved"
 }
