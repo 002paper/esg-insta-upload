@@ -1,0 +1,150 @@
+{
+  "topic": "겨울 국립공원 가기 전 확인할 5가지(대책기간·입산시간·대설 통제·아이젠·출발 전 확인)",
+  "kind": "checklist",
+  "theme": "photo",
+  "style": "number",
+  "tag": "ESG × TOURISM",
+  "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+  "title": [
+    "겨울 국립공원,",
+    "무엇을 [[확인할까요]]?"
+  ],
+  "subtitle": "출발 전에 보는 겨울 산행 체크리스트 5",
+  "source": "출처 · 국립공원공단 보도자료 (2026.11.15) · 입산시간지정제 안내",
+  "photos": {
+    "cover": "wpk_group_forest",
+    "end": "wpk_snow_tracks"
+  },
+  "story": [
+    {
+      "label": "1. 대책기간",
+      "photo": "wpk_snow_road",
+      "num": "4개월",
+      "q": "겨울 국립공원은 언제부터 특별 관리할까요?",
+      "head": "겨울 자연재난 대책기간이 [[3월 15일]]까지 이어져요",
+      "body": [
+        "국립공원공단은 2026년 11월 15일부터 2027년 3월 15일까지 겨울철 자연재난 대책기간을 운영한다고 밝혔어요.",
+        "이 기간에는 눈과 한파에 따라 탐방로 통제가 잦아요."
+      ]
+    },
+    {
+      "label": "2. 입산 시간",
+      "photo": "wpk_sunset_hikers",
+      "num": "12:00",
+      "q": "겨울에는 몇 시까지 산에 들어갈 수 있을까요?",
+      "head": "겨울에는 [[입산 마감]]이 여름보다 빨라요",
+      "body": [
+        "예를 들어 속리산 법주사~천왕봉 구간은 동절기 05:00~12:00에만 입산할 수 있어요(하절기 04:00~14:00).",
+        "국립공원공단은 탐방로마다 입산·통제시간을 정해 운영해요."
+      ]
+    },
+    {
+      "label": "3. 대설 통제",
+      "photo": "wpk_closed_sign",
+      "num": "대설주의보",
+      "q": "눈이 많이 오면 탐방로는 어떻게 될까요?",
+      "head": "대설주의보 때는 [[저지대 일부]]만 열려요",
+      "body": [
+        "국립공원공단은 대설주의보 때 안전관리가 가능한 일부 저지대 탐방로만 개방한다고 밝혔어요.",
+        "통제된 탐방로는 특보가 풀린 뒤 안전점검을 거쳐 다시 열려요."
+      ]
+    },
+    {
+      "label": "4. 장비",
+      "photo": "wpk_crampons",
+      "num": "아이젠",
+      "q": "겨울 산행에는 무엇을 챙겨야 할까요?",
+      "head": "미끄럼 방지 장비와 [[방한용품]]을 챙겨요",
+      "body": [
+        "국립공원공단은 아이젠 같은 미끄럼 방지 장비와 방한용품을 준비하라고 당부했어요.",
+        "취사와 흡연은 정해진 곳 밖에서 하면 과태료 대상이에요."
+      ]
+    },
+    {
+      "label": "5. 출발 전 확인",
+      "photo": "wpk_hiker_poles",
+      "num": "통제 정보",
+      "q": "출발 전에 마지막으로 무엇을 볼까요?",
+      "head": "출발 전 [[날씨와 통제 여부]]를 확인해요",
+      "body": [
+        "국립공원공단은 통제 정보를 누리집과 사회관계망서비스(SNS)로 알린다고 밝혔어요.",
+        "가려는 탐방로가 열려 있는지 출발 전에 꼭 확인하세요."
+      ]
+    }
+  ],
+  "takeaway": {
+    "title": [
+      "겨울 국립공원",
+      "[[체크리스트]]"
+    ],
+    "items": [
+      "입산 마감 시간 확인 (겨울은 더 빨라요)",
+      "대설주의보 때 통제 탐방로 확인",
+      "아이젠·방한용품 챙기기"
+    ]
+  },
+  "facts": [
+    {
+      "claim": "겨울철 자연재난 대책기간 2026.11.15~2027.3.15(4개월)",
+      "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+      "quote_or_location": "올해(2026년) 11월 15일부터 내년(2027년) 3월 15일까지 4개월간 '겨울철 자연재난 대책기간'을 운영 (기후에너지환경부·국립공원공단 보도자료 2026.11.15)"
+    },
+    {
+      "claim": "대설주의보 때 일부 저지대만 개방, 해제 후 안전점검 뒤 개방",
+      "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+      "quote_or_location": "대설주의보 때는 안전관리가 가능한 일부 저지대 탐방로만 개방되며, 통제된 탐방로는 특보 해제 후 안전점검을 거쳐 개방된다."
+    },
+    {
+      "claim": "아이젠·방한용품 준비",
+      "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+      "quote_or_location": "미끄럼 방지 장비(아이젠)와 방한용품을 준비하는 등 안전수칙을 꼭 따라주시기 바란다"
+    },
+    {
+      "claim": "출발 전 기상·통제 확인, 누리집·SNS 안내",
+      "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+      "quote_or_location": "출발 전 기상정보와 탐방로 통제 여부를 확인 / 누리집과 사회관계망서비스(SNS), 재해문자전광판 등"
+    },
+    {
+      "claim": "입산시간지정제 정의",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "산행목적지, 거리와 산행시간 등을 고려하여 탐방로별로 입산ㆍ통제시간을 지정ㆍ운영하는 제도 (2026-12-27 Chrome 확인)"
+    },
+    {
+      "claim": "속리산 법주사~천왕봉 동절기(11~3월) 05:00~12:00, 하절기 04:00~14:00",
+      "source_url": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198",
+      "quote_or_location": "속리산국립공원 표: 법주사~천왕봉 05:00~12:00 04:00~14:00"
+    },
+    {
+      "claim": "정해진 곳 밖 취사·흡연 과태료(자연공원법, 최대 200만 원 이하)",
+      "source_url": "https://m.korea.kr/news/policyNewsView.do?newsId=148954680",
+      "quote_or_location": "자연공원에서 지정된 장소 밖에서의 야영·취사·오물투기·흡연 등 ... 「자연공원법」에 따라 최대 200만 원 이하의 과태료 (산림청 2025.11.14)"
+    }
+  ],
+  "review": {
+    "grammar": "ok",
+    "source_match": "ok",
+    "facts": "ok",
+    "checked_at": "2026-12-27T13:40+09:00",
+    "by": "게시 전 검수(12-11 사용자 규칙)"
+  },
+  "id": "2027-01-01-1",
+  "date": "2027-01-01",
+  "day": null,
+  "slot": 1,
+  "band": "아침",
+  "publish_at": "2027-01-01T07:30:00+09:00",
+  "cta": "A",
+  "caption_type": "long",
+  "hashtag_type": "niche",
+  "hashtags": [
+    "#생태관광",
+    "#친환경여행",
+    "#ESG관광",
+    "#지속가능한여행",
+    "#ESG교육"
+  ],
+  "title_text": "겨울 국립공원, 무엇을 확인할까요?",
+  "approved": false,
+  "status": "scheduled",
+  "count": 8
+}
