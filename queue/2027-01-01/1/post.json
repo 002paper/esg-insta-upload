@@ -144,7 +144,8 @@
     "#ESG교육"
   ],
   "title_text": "겨울 국립공원, 무엇을 확인할까요?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }

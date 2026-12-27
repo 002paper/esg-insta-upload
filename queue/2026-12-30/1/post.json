@@ -126,7 +126,8 @@
     "#ESG교육"
   ],
   "title_text": "탄소 감축과 상쇄, 무엇이 먼저일까요?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
