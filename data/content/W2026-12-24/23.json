@@ -1,0 +1,170 @@
+{
+ "topic": "친환경 숙소인지 알아보는 기준 — GSTC 호텔 기준 v4.0 중 여행자가 확인할 수 있는 항목",
+ "kind": "checklist",
+ "theme": "photo",
+ "style": "number",
+ "tag": "ESG × TOURISM",
+ "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+ "title": [
+  "'친환경 호텔',",
+  "어떻게 [[확인할까요]]?"
+ ],
+ "subtitle": "GSTC 호텔 기준 v4.0으로 보는 숙소 체크리스트 5",
+ "source": "출처 · GSTC 호텔 기준 v4.0 (2025.12.30)",
+ "photos": {
+  "cover": "eh_checkin",
+  "end": "eh_towels"
+ },
+ "story": [
+  {
+   "label": "1. 정확한 홍보",
+   "photo": "eh_room",
+   "num": "A5",
+   "q": "'친환경' 홍보는 믿어도 될까요?",
+   "head": "친환경 홍보는 [[확인할 수 있어야]] 해요",
+   "body": [
+    "GSTC 호텔 기준은 홍보물과 마케팅이 투명하고 검증 가능해야 한다고 정했어요.",
+    "오해를 부르는 친환경 주장은 기준에 어긋나요."
+   ]
+  },
+  {
+   "label": "2. 공개와 보고",
+   "photo": "eh_tablet",
+   "num": "A4",
+   "q": "호텔은 성과를 어디에 알릴까요?",
+   "head": "호텔은 지속가능성 성과를 [[손님에게도]] 알려요",
+   "body": [
+    "기준은 호텔이 정책·실천·성과를 손님을 포함한 이해관계자에게 알리라고 했어요.",
+    "성과 지표에는 연간 지속가능성 보고서 공개가 들어 있어요."
+   ]
+  },
+  {
+   "label": "3. 에너지와 물",
+   "photo": "eh_tap_glass",
+   "num": "D1·D2",
+   "q": "에너지와 물은 어떻게 관리할까요?",
+   "head": "호텔은 에너지와 물을 [[측정하고 줄여요]]",
+   "body": [
+    "기준은 호텔이 에너지·물 사용량을 측정·관리하고 줄이는 조치를 하라고 정했어요.",
+    "에너지는 재생에너지 사용을 늘리는 것도 포함해요."
+   ]
+  },
+  {
+   "label": "4. 폐기물",
+   "photo": "eh_dispensers",
+   "num": "D6",
+   "q": "객실 어메니티는 왜 바뀔까요?",
+   "head": "호텔은 [[일회용 플라스틱]]을 없애는 것을 목표로 해요",
+   "body": [
+    "기준은 폐기물 위계에 따라 쓰레기를 줄이고 음식물 쓰레기와 일회용 플라스틱을 없애자고 했어요.",
+    "재사용·재활용·회수도 최대한 늘려야 해요."
+   ]
+  },
+  {
+   "label": "5. 먹거리와 지역",
+   "photo": "eh_breakfast",
+   "num": "A14·B2",
+   "q": "조식에서도 기준을 볼 수 있을까요?",
+   "head": "호텔은 [[지역 식재료]]를 우선해요",
+   "body": [
+    "기준은 지역산·유기농·식물성·윤리적으로 생산된 먹거리를 우선하라고 했어요.",
+    "지역 주민에게 공정한 고용 기회를 주는 것도 기준에 들어 있어요."
+   ]
+  }
+ ],
+ "takeaway": {
+  "title": [
+   "예약 전",
+   "[[숙소 체크리스트]]"
+  ],
+  "items": [
+   "누리집에 지속가능성 보고서가 있는지",
+   "에너지·물 절약 실천을 알리는지",
+   "어메니티가 일회용인지 리필형인지(우리 팁)"
+  ]
+ },
+ "caption_short": "'친환경 호텔', 어떻게 확인할까요? 🏨\nGSTC 호텔 기준 v4.0은 친환경 홍보가 검증 가능해야 하고, 성과를 손님에게도 알리라고 정했어요.",
+ "caption_long": "친환경 숙소 고르는 법 | '친환경 호텔'이라는 말, 어떻게 확인할까요? 🏨\n\n국제 지속가능관광 기준을 만드는 GSTC는 2025년 숙박 기준을 'GSTC 호텔 기준'으로 따로 내놓았어요. 최신판 v4.0(2025.12.30)에서 여행자가 직접 확인할 수 있는 항목을 골랐어요.\n\n• 정확한 홍보: 친환경 주장은 투명하고 검증 가능해야 해요\n• 공개: 정책·실천·성과를 손님에게도 알리고, 연간 보고서를 공개해요\n• 에너지·물: 사용량을 측정하고 줄여요\n• 폐기물·먹거리: 일회용 플라스틱을 없애고 지역 식재료를 우선해요\n\n예약 전에 숙소 누리집에서 지속가능성 보고서나 실천 내용을 찾아보세요. 기준은 '무엇을 해야 하는지'를 정할 뿐, 인증 여부는 따로 확인해야 해요.\n\n출처: GSTC 호텔 기준 v4.0(2025.12.30)\n\n여러분은 숙소를 고를 때 무엇을 가장 먼저 보세요?",
+ "hashtags_broad": [
+  "#호텔",
+  "#숙소추천",
+  "#여행준비",
+  "#국내여행",
+  "#여행정보"
+ ],
+ "hashtags_niche": [
+  "#친환경여행",
+  "#일회용품줄이기",
+  "#친환경인증"
+ ],
+ "facts": [
+  {
+   "claim": "GSTC 호텔 기준 v4.0, 2025년 12월 30일",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "GSTC Hotel Standard v.4.0 with Performance Indicators and SDGs, December 30, 2025 (p.1)"
+  },
+  {
+   "claim": "2025년 GSTC 산업 기준이 호텔 기준·여행사 기준으로 나뉨",
+   "source_url": "https://www.gstc.org/gstc-criteria/gstc-hotel-standard/",
+   "quote_or_location": "The GSTC Industry Standard (GSTC-I…) 3rd version evolved into two distinct standards in 2025 the GSTC Hotel Standard and the GSTC Tour Operator Standard."
+  },
+  {
+   "claim": "A5 홍보는 투명·검증 가능, 오해 부르는 주장 금지",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "A5 Accurate Promotion: …promotional materials and marketing communications are transparent and verifiable … without any misleading claims."
+  },
+  {
+   "claim": "A4 정책·실천·성과를 손님 포함 이해관계자에게 알림, 연간 보고서 공개",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "A4 Reporting and Communication … 2. The hotel publishes an annual sustainability report outlining its sustainability policy, goals, actions, and performance."
+  },
+  {
+   "claim": "D1 에너지 측정·감축, 재생에너지 확대",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "D1 Energy Conservation: The hotel measures and monitors its energy use and implements measures to reduce consumption … while increasing the use of renewable energy."
+  },
+  {
+   "claim": "D2 물 사용 측정·감축",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "D2 Water Conservation: The hotel measures and monitors its water use and implements measures to reduce consumption across its operations"
+  },
+  {
+   "claim": "D6 폐기물 위계, 음식물 쓰레기·일회용 플라스틱 제거, 재사용·재활용·회수 최대화",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "D6 Solid Waste: … in line with the Waste Hierarchy, aiming to reduce generation, eliminate food waste and single-use plastics, and maximize reuse, recycling, or recovery."
+  },
+  {
+   "claim": "A14 지역산·유기농·식물성·윤리적 먹거리 우선",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "A14 Food and Beverages: … prioritizing locally sourced, organic, plant-based, and ethically produced alternatives"
+  },
+  {
+   "claim": "B2 지역 주민 공정한 고용 기회",
+   "source_url": "https://www.gstc.org/wp-content/uploads/GSTC-Hotel-Standard.pdf",
+   "quote_or_location": "B2 Local Employment: The hotel provides fair and equitable opportunities for local residents to obtain employment and advance within the organization"
+  },
+  {
+   "claim": "기준은 무엇을 해야 하는지 정할 뿐, 달성 여부는 따로",
+   "source_url": "https://www.gstc.org/gstc-criteria/gstc-hotel-standard/",
+   "quote_or_location": "The GSTC Standards indicate what should be done, not how to do it or whether the goal has been achieved."
+  }
+ ],
+ "note": "PDF는 컨테이너에서 gstc.org 차단 → Chrome에서 pdf.js로 본문 추출해 확인(12-27). '어메니티 리필형' 확인은 우리 팁(기준 원문 아님)이라 takeaway에 표시.",
+ "reel_plan": {
+  "plan": "숙소를 예약하려는 여행자가 '친환경 호텔' 홍보를 보고 진짜인지 궁금한 순간. 얻는 것: GSTC 호텔 기준 핵심 4가지와 '예약 전 누리집에서 보고서 찾기' 팁.",
+  "script": [
+   "친환경 호텔이라는 말, 믿어도 될까요?",
+   "GSTC 호텔 기준이 답을 줘요.",
+   "먼저 친환경 홍보는 확인할 수 있어야 해요.",
+   "에너지와 물은 측정해서 줄여야 하고요.",
+   "일회용 플라스틱은 없애는 게 목표예요.",
+   "식사는 지역 식재료를 먼저 써요.",
+   "예약 전 누리집에서 보고서를 찾아보세요. 여러분은 숙소 고를 때 무엇을 먼저 보세요?"
+  ],
+  "check": {
+   "first_3s": "'친환경 호텔' 홍보를 의심하는 생활 질문",
+   "no_sound": "장면마다 핵심어 한 줄(검증·측정·일회용·지역)",
+   "daily_life": "숙소 예약과 바로 이어짐(호텔 칫솔 릴스와 같은 생활 주제)"
+  }
+ }
+}
