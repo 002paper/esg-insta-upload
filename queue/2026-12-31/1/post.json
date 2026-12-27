@@ -140,7 +140,8 @@
     "#ESG교육"
   ],
   "title_text": "붐비는 여행지, 왜 문제일까요?",
-  "approved": false,
+  "approved": true,
   "status": "scheduled",
-  "count": 8
+  "count": 8,
+  "review_status": "user_approved"
 }
