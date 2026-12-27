@@ -164,5 +164,13 @@
    "quote_or_location": "Five years after its launch, the Glasgow Declaration Text is now undergoing public consultation."
   }
  ],
- "note": "선언문 PDF는 oneplanetnetwork.org 공식 링크(UN Tourism 페이지에 걸린 영어판). 5가지 길 설명 중 협력·재원은 요지 번역."
+ "note": "선언문 PDF는 oneplanetnetwork.org 공식 링크(UN Tourism 페이지에 걸린 영어판). 5가지 길 설명 중 협력·재원은 요지 번역.",
+ "review": {
+  "grammar": "ok",
+  "source_match": "ok",
+  "facts": "ok",
+  "checked_at": "2026-12-27T20:25+09:00",
+  "by": "게시 전 검수(12-11 사용자 규칙)",
+  "photos": "새 사진 7장, CREDITS 중복 없음"
+ }
 }
