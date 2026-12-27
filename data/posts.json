@@ -1409,5 +1409,32 @@
       "#ESG교육"
     ],
     "count": 8
+  },
+  {
+    "id": "2026-12-27-2-reel",
+    "date": "2026-12-27",
+    "day": null,
+    "slot": 2,
+    "band": null,
+    "publish_at": "2026-12-27T12:10:00+09:00",
+    "published_at": "2026-12-27T03:12:50+0000",
+    "media_id": "18141759964659242",
+    "permalink": "https://www.instagram.com/reel/Dhb7w4dgSeB/",
+    "kind": "reel",
+    "title_text": "산에서 라면 끓이면 과태료 얼마일까요?",
+    "topic": "산에서 취사·불·쓰레기 과태료(자연공원법·산림재난방지법·산림보호법)",
+    "theme": "photo",
+    "style": "number",
+    "cta": "A",
+    "caption_type": null,
+    "hashtag_type": null,
+    "hashtags": [
+      "#친환경여행",
+      "#제로웨이스트여행",
+      "#ESG관광",
+      "#지속가능한여행",
+      "#ESG교육"
+    ],
+    "count": null
   }
 ]
