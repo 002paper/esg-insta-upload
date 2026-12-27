@@ -1,0 +1,37 @@
+{
+ "scenes": [
+  {
+   "photo": "cost_airport_luggage",
+   "text": "일본 출국세 [[3배]]?",
+   "say": "일본 출국세, 3배 오른 거 아세요?"
+  },
+  {
+   "photo": "cost_jal_tokyo",
+   "text": "출국 1번 [[3,000엔]]",
+   "say": "이제 출국 한 번에 3,000엔이에요."
+  },
+  {
+   "photo": "cost_kyoto_pagoda",
+   "text": "교토 숙박세 [[최대 1만 엔]]",
+   "say": "교토는 숙박세가 1박 최대 1만 엔이고요."
+  },
+  {
+   "photo": "cost_valletta",
+   "text": "몰타 1박 [[8~10유로]]",
+   "say": "몰타는 2027년부터 1박 8~10유로를 받아요."
+  },
+  {
+   "photo": [
+    "cost_london_flags",
+    "cost_passkontrolle"
+   ],
+   "text": "ETA·ETIAS [[20]]",
+   "say": "영국은 ETA 20파운드, 유럽 ETIAS도 20유로예요."
+  },
+  {
+   "photo": "cost_calculator",
+   "text": "예산에 [[세금]]도?",
+   "say": "여러분은 여행 예산에 세금도 넣으시나요?"
+  }
+ ]
+}
