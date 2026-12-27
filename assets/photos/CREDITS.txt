@@ -1,3 +1,7 @@
+blog_saf_thumb.jpg https://unsplash.com/photos/r1sVib5QYU4 (Unsplash License) [네이버 블로그 01 SAF 썸네일, Unleashed Agency]
+blog_ees_thumb.jpg https://unsplash.com/photos/e1RI3wRelqM (Unsplash License) [네이버 블로그 02 EES·ETIAS 썸네일, Daniel Schludi]
+blog_np_thumb.jpg https://unsplash.com/photos/kEdb44JSwK8 (Unsplash License) [네이버 블로그 03 국립공원 겨울 썸네일, Nicolas J Leclercq]
+blog_2027_thumb.jpg https://unsplash.com/photos/lGUOaTdXdzI (Unsplash License) [네이버 블로그 04 2027 제도 썸네일, Daniele Franchi]
 kyoto_bus.jpg https://unsplash.com/photos/PBv4sFLH2CQ (Unsplash License)
 kyoto_bus_inside.jpg https://unsplash.com/photos/paSI8-ZaZdA (Unsplash License)
 kyoto_station.jpg https://unsplash.com/photos/rCeJ7mosUNc (Unsplash License)
