@@ -152,9 +152,11 @@
   },
   {
    "date": "2026-12-29",
-   "followers_count": 39,
+   "followers_count": 40,
    "follows_count": 139,
-   "media_count": 54
+   "media_count": 54,
+   "profile_views": 1,
+   "email_taps": 0
   }
  ],
  "username": "esgtour.official"
