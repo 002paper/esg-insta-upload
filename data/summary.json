@@ -86,7 +86,7 @@
    "label": "12:10",
    "n": 6,
    "avg_score": 10.44,
-   "avg_reach": 111.8,
+   "avg_reach": 112.0,
    "avg_profile_visits": 0.0
   },
   {
@@ -144,7 +144,7 @@
    "label": null,
    "n": 11,
    "avg_score": 5.74,
-   "avg_reach": 87.5,
+   "avg_reach": 87.6,
    "avg_profile_visits": 0.0
   }
  ],
@@ -154,7 +154,7 @@
    "label": "photo",
    "n": 50,
    "avg_score": 30.29,
-   "avg_reach": 35.3,
+   "avg_reach": 35.4,
    "avg_profile_visits": 0.08
   },
   {
@@ -172,7 +172,7 @@
    "label": "숫자 카드형",
    "n": 50,
    "avg_score": 30.29,
-   "avg_reach": 35.3,
+   "avg_reach": 35.4,
    "avg_profile_visits": 0.08
   },
   {
@@ -190,7 +190,7 @@
    "label": "photo+number",
    "n": 50,
    "avg_score": 30.29,
-   "avg_reach": 35.3,
+   "avg_reach": 35.4,
    "avg_profile_visits": 0.08
   },
   {
@@ -276,7 +276,7 @@
    "label": null,
    "n": 12,
    "avg_score": 5.34,
-   "avg_reach": 89.8,
+   "avg_reach": 89.9,
    "avg_profile_visits": 0.0
   }
  ],
