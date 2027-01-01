@@ -10277,19 +10277,19 @@
   ]
  },
  "18141759964659242": {
-  "reach": 152,
-  "views": 165,
-  "likes": 3,
+  "reach": 153,
+  "views": 166,
+  "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 3,
+  "total_interactions": 4,
   "profile_visits": null,
   "follows": null,
   "avg_watch_sec": 5.6,
-  "total_watch_sec": 863.8,
-  "age_hours": 127.1,
-  "updated_at": "2027-01-01T19:16+09:00",
+  "total_watch_sec": 869.5,
+  "age_hours": 135.4,
+  "updated_at": "2027-01-02T03:34+09:00",
   "history": [
    {
     "age_hours": 3.4,
@@ -10442,6 +10442,14 @@
     "shares": 0,
     "profile_visits": null,
     "follows": null
+   },
+   {
+    "age_hours": 135.4,
+    "reach": 153,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": null,
+    "follows": null
    }
   ]
  },
@@ -10455,8 +10463,8 @@
   "total_interactions": 2,
   "profile_visits": 0,
   "follows": 0,
-  "age_hours": 121.7,
-  "updated_at": "2027-01-01T19:16+09:00",
+  "age_hours": 130.0,
+  "updated_at": "2027-01-02T03:34+09:00",
   "history": [
    {
     "age_hours": 5.5,
@@ -10596,6 +10604,14 @@
    },
    {
     "age_hours": 121.7,
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "profile_visits": 0,
+    "follows": 0
+   },
+   {
+    "age_hours": 130.0,
     "reach": 12,
     "saved": 0,
     "shares": 0,
