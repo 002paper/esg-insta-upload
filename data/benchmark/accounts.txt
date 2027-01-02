@@ -24,3 +24,6 @@ jejuolletrail
 # 해외 지속가능관광
 gstcouncil
 kindtraveler
+# 12-21 사용자 참고: 재미있는 숏폼(상황극·스토리형)
+find_modu
+ahntax_insight
