@@ -17,6 +17,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CTA_LINE = {
     'A': '📩 기업·기관·지자체 ESG 강의와 워크숍 문의는 프로필의 [연락처] 버튼으로 바로 보내주세요.',
     'B': '📩 우리 팀에도 이런 이야기가 필요하다면, 프로필 [연락처] 버튼으로 ESG 강의를 요청해 주세요.',
+    # 실제 강의 후기 게시물 전용 (content 의 cta: "L")
+    'L': '📩 우리 기관·기업에서도 이런 ESG 강의를 듣고 싶다면, 프로필 → [연락처] 버튼으로 편하게 문의해 주세요.',
 }
 DEFAULT_TAGS = {
     'broad': ['#ESG', '#지속가능성', '#친환경', '#여행', '#환경'],
@@ -85,8 +87,9 @@ def main():
     # 12-18 사용자 결정: 큰 태그(#여행 #ESG 등)는 신규 계정 글이 묻혀 검색에 안 보임 → 항상 니치 태그
     cap_type, tag_type = 'long', 'niche'
     tags = niche_tags(c.get('hashtags_niche') or DEFAULT_TAGS['niche'])
+    cta = c.get('cta') if c.get('cta') in CTA_LINE else s['cta']  # 강의 후기(L)는 content 가 정함
     body = c['caption_short'] if cap_type == 'short' else c['caption_long']
-    caption = f"{body.strip()}\n\n{CTA_LINE[s['cta']]}\n\n{' '.join(tags)}"
+    caption = f"{body.strip()}\n\n{CTA_LINE[cta]}\n\n{' '.join(tags)}"
 
     folder = os.path.join(ROOT, 'queue', a.date, str(a.slot))
     os.makedirs(folder, exist_ok=True)
@@ -95,7 +98,7 @@ def main():
         'id': f'{a.date}-{a.slot}', 'date': a.date, 'day': day, 'slot': a.slot, 'band': s['band'],
         'publish_at': f'{a.date}T{time}:00+09:00', 'kind': c.get('kind', 'carousel'),
         # 12-09 사용자 확정: 사진 배경 + 숫자형이 기본 디자인 (content 에 theme/style 이 있으면 그것 사용)
-        'theme': c.get('theme', 'photo'), 'style': c.get('style', 'number'), 'cta': s['cta'],
+        'theme': c.get('theme', 'photo'), 'style': c.get('style', 'number'), 'cta': cta,
         'caption_type': cap_type, 'hashtag_type': tag_type, 'hashtags': tags,
         'title': c['title'], 'title_text': ' '.join(c['title']).replace('[[', '').replace(']]', ''), 'approved': bool(a.approved), 'status': 'scheduled',
     })
@@ -108,7 +111,7 @@ def main():
     json.dump(post, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     open(os.path.join(folder, 'caption.txt'), 'w', encoding='utf-8').write(caption + '\n')
     subprocess.run([sys.executable, os.path.join(ROOT, 'gen', 'make_carousel.py'), pj], check=True)
-    print(f"{a.date} {time} 슬롯{a.slot}: {post['theme']}/{post['style']}/CTA {s['cta']}/{cap_type}/{tag_type} 승인={post['approved']}")
+    print(f"{a.date} {time} 슬롯{a.slot}: {post['theme']}/{post['style']}/CTA {cta}/{cap_type}/{tag_type} 승인={post['approved']}")
 
 
 if __name__ == '__main__':
